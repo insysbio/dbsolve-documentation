@@ -22,3 +22,7 @@ This section presents automated format-conversion checks.
 | Test set | Conversion check | **Latest release** |
 | --- | --- | --- |
 | sbmlteam/sbml-test-suite | SBML L2V1 → DBSolve | [![SBML L3V1 conversion](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Finsysbio%2Fdbsolve-documentation%2Freports%2Fsbml-report%2Freleases%2Flatest%2Fl2v1%2Fbadge.json)](https://hetalang.github.io/format-conversion-test-suite/report/?ref=https%3A%2F%2Fraw.githubusercontent.com%2Finsysbio%2Fdbsolve-documentation%2Freports%2Fsbml-report%2Freleases%2Flatest%2Fl2v1%2Freport.json) |
+
+## License
+
+Documentation created for this repository is licensed under [CC BY 4.0](LICENSE), unless otherwise noted. DBSolve software and third-party materials are subject to their own terms.
