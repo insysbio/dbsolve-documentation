@@ -1,0 +1,14 @@
+[info]	No declaration file, running with defaults...
+[info]	Heta compiler v0.12.4 is initialized for the platform "undefined"
+[info]	Reading module of type "heta" from file "results\heta-dbsolve-l2v5-first\00198\input.heta"...
+[info]	Reading module of type "sbml" from file "cases\semantic\00198\00198-sbml-l2v5.xml"...
+[info]	Platform hash: 7ae83670238132d1dd0b67d200ce1a1f9b659351ef8999b7f903c6e2687bd811
+[info]	Setting references in elements, total length 105
+[info]	Checking for circular references in Records.
+[warn]	Units checking skipped. To turn it on set "unitsCheck: true" in declaration.
+[info]	Checking unit's terms.
+[info]	Start exporting to files, total: 1.
+[info]	Exporting to "results\heta-dbsolve-l2v5-first\00198\dbsolve" of format "dbsolve"...
+[error]	SLV format does not support boolean operators, got "(S2 > 4 and S1 < 5 and S2 < 8) ? p1 : p2"
+[error]	SLV format does not support boolean operators, got "(S2 > 4 and S1 < 5 and S2 < 8) ? p1 : p2"
+[error]	Compilation finished with ERRORS!
