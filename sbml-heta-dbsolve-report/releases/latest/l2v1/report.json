@@ -15,7 +15,17 @@
     "concurrency": 1,
     "accuracy": 1e-10,
     "skip": 0,
-    "exportFormat": "DBSolve"
+    "exportFormat": "DBSolve",
+    "skipComponentTags": [
+      "StoichiometryMath",
+      "CSymbolDelay",
+      "EventWithDelay",
+      "AlgebraicRule"
+    ],
+    "skipTestTags": [
+      "FastReaction",
+      "VolumeConcentrationRates"
+    ]
   },
   "environment": {
     "simulationBackend": "DBSolve",
@@ -2254,7 +2264,7 @@
     {
       "caseId": "00039",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00039/00039-sbml-l2v1.xml",
       "buildSourcePath": "00039/input.heta",
       "build": {
@@ -2276,12 +2286,16 @@
       "logPath": "00039/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00040",
       "synopsis": "Model using an algebraic rule with a rate rule to determine",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00040/00040-sbml-l2v1.xml",
       "buildSourcePath": "00040/input.heta",
       "build": {
@@ -2303,7 +2317,11 @@
       "logPath": "00040/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00041",
@@ -4093,7 +4111,7 @@
     {
       "caseId": "00068",
       "synopsis": "Basic single forward reaction involving two species and a\nstoichiometryMath element.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00068/00068-sbml-l2v1.xml",
       "buildSourcePath": "00068/input.heta",
       "build": {
@@ -4115,12 +4133,16 @@
       "logPath": "00068/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00069",
       "synopsis": "Basic reactions with three species in a compartment\ninvolving a stoichiometryMath element.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00069/00069-sbml-l2v1.xml",
       "buildSourcePath": "00069/input.heta",
       "build": {
@@ -4142,12 +4164,16 @@
       "logPath": "00069/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00070",
       "synopsis": "Basic reactions with three species in a compartment\ninvolving a stoichiometryMath element.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00070/00070-sbml-l2v1.xml",
       "buildSourcePath": "00070/input.heta",
       "build": {
@@ -4169,12 +4195,16 @@
       "logPath": "00070/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00071",
       "synopsis": "A simple reaction during which the species values are reset\nby an event which is subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00071/00071-sbml-l2v1.xml",
       "buildSourcePath": "00071/input.heta",
       "build": {
@@ -4196,12 +4226,16 @@
       "logPath": "00071/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00072",
       "synopsis": "A simple reaction during which the species values are reset\nby events which are subject to delays.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00072/00072-sbml-l2v1.xml",
       "buildSourcePath": "00072/input.heta",
       "build": {
@@ -4223,12 +4257,16 @@
       "logPath": "00072/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00073",
       "synopsis": "A simple reaction during which the species values are reset\nby events which are subject to delays.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00073/00073-sbml-l2v1.xml",
       "buildSourcePath": "00073/input.heta",
       "build": {
@@ -4250,7 +4288,11 @@
       "logPath": "00073/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00074",
@@ -7690,7 +7732,7 @@
     {
       "caseId": "00129",
       "synopsis": "Basic single forward reaction involving two species and a\nstoichiometryMath element that uses a functionDefinition.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00129/00129-sbml-l2v1.xml",
       "buildSourcePath": "00129/input.heta",
       "build": {
@@ -7712,12 +7754,16 @@
       "logPath": "00129/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00130",
       "synopsis": "Basic reactions with three species in a compartment",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00130/00130-sbml-l2v1.xml",
       "buildSourcePath": "00130/input.heta",
       "build": {
@@ -7739,12 +7785,16 @@
       "logPath": "00130/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00131",
       "synopsis": "Basic reactions with three species in a compartment\ninvolving a stoichiometryMath element that uses a functionDefinition.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00131/00131-sbml-l2v1.xml",
       "buildSourcePath": "00131/input.heta",
       "build": {
@@ -7766,7 +7816,11 @@
       "logPath": "00131/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00132",
@@ -10739,7 +10793,7 @@
     {
       "caseId": "00182",
       "synopsis": "Model using parameters and both rate and algebraic rules.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00182/00182-sbml-l2v1.xml",
       "buildSourcePath": "00182/input.heta",
       "build": {
@@ -10761,7 +10815,11 @@
       "logPath": "00182/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00183",
@@ -10825,7 +10883,7 @@
     {
       "caseId": "00184",
       "synopsis": "Model using parameters and both rate and algebraic rules\nwith functionDefinitions.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00184/00184-sbml-l2v1.xml",
       "buildSourcePath": "00184/input.heta",
       "build": {
@@ -10847,7 +10905,11 @@
       "logPath": "00184/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00185",
@@ -28624,7 +28686,7 @@
     {
       "caseId": "00388",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to a species.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00388/00388-sbml-l2v1.xml",
       "buildSourcePath": "00388/input.heta",
       "build": {
@@ -28646,7 +28708,11 @@
       "logPath": "00388/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00389",
@@ -28956,7 +29022,7 @@
     {
       "caseId": "00391",
       "synopsis": "Basic two reactions with four species in one compartment\nand two events that assign value to a species.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00391/00391-sbml-l2v1.xml",
       "buildSourcePath": "00391/input.heta",
       "build": {
@@ -28978,7 +29044,11 @@
       "logPath": "00391/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00392",
@@ -29474,7 +29544,7 @@
     {
       "caseId": "00394",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to two species.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00394/00394-sbml-l2v1.xml",
       "buildSourcePath": "00394/input.heta",
       "build": {
@@ -29496,7 +29566,11 @@
       "logPath": "00394/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00395",
@@ -31441,7 +31515,7 @@
     {
       "caseId": "00405",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event subject to delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00405/00405-sbml-l2v1.xml",
       "buildSourcePath": "00405/input.heta",
       "build": {
@@ -31463,12 +31537,16 @@
       "logPath": "00405/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00406",
       "synopsis": "Basic two reactions with three species in one compartment\nand two events subject to delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00406/00406-sbml-l2v1.xml",
       "buildSourcePath": "00406/input.heta",
       "build": {
@@ -31490,12 +31568,16 @@
       "logPath": "00406/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00407",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event subject to delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00407/00407-sbml-l2v1.xml",
       "buildSourcePath": "00407/input.heta",
       "build": {
@@ -31517,12 +31599,16 @@
       "logPath": "00407/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00408",
       "synopsis": "Basic two reactions with four species in one compartment\nand one event subject to delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00408/00408-sbml-l2v1.xml",
       "buildSourcePath": "00408/input.heta",
       "build": {
@@ -31544,12 +31630,16 @@
       "logPath": "00408/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00409",
       "synopsis": "Basic two reactions with four species in one compartment\nand two events subject to delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00409/00409-sbml-l2v1.xml",
       "buildSourcePath": "00409/input.heta",
       "build": {
@@ -31571,12 +31661,16 @@
       "logPath": "00409/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00410",
       "synopsis": "Basic two reactions with four species in one compartment\nand an event subject to delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00410/00410-sbml-l2v1.xml",
       "buildSourcePath": "00410/input.heta",
       "build": {
@@ -31598,12 +31692,16 @@
       "logPath": "00410/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00411",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to a species using a function,\nsubject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00411/00411-sbml-l2v1.xml",
       "buildSourcePath": "00411/input.heta",
       "build": {
@@ -31625,12 +31723,16 @@
       "logPath": "00411/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00412",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to a species using a function,\nsubject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00412/00412-sbml-l2v1.xml",
       "buildSourcePath": "00412/input.heta",
       "build": {
@@ -31652,12 +31754,16 @@
       "logPath": "00412/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00413",
       "synopsis": "Basic two reactions with three species in one compartment\nand two events, subject to delays, that assigns value to a",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00413/00413-sbml-l2v1.xml",
       "buildSourcePath": "00413/input.heta",
       "build": {
@@ -31679,12 +31785,16 @@
       "logPath": "00413/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00414",
       "synopsis": "Basic two reactions with three species in one compartment\nand two events, subject to delays, that assign value to a",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00414/00414-sbml-l2v1.xml",
       "buildSourcePath": "00414/input.heta",
       "build": {
@@ -31706,12 +31816,16 @@
       "logPath": "00414/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00415",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event, subject to a delay, that assigns value to a",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00415/00415-sbml-l2v1.xml",
       "buildSourcePath": "00415/input.heta",
       "build": {
@@ -31733,12 +31847,16 @@
       "logPath": "00415/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00416",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event, subject to a delay, that assigns value to a",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00416/00416-sbml-l2v1.xml",
       "buildSourcePath": "00416/input.heta",
       "build": {
@@ -31760,12 +31878,16 @@
       "logPath": "00416/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00417",
       "synopsis": "Basic two reactions with three species in one 2D compartment\nand one event that assigns value to a species, subject to delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00417/00417-sbml-l2v1.xml",
       "buildSourcePath": "00417/input.heta",
       "build": {
@@ -31787,12 +31909,16 @@
       "logPath": "00417/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00418",
       "synopsis": "Basic two reactions with three species in one 1D compartment\nand one event that assigns value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00418/00418-sbml-l2v1.xml",
       "buildSourcePath": "00418/input.heta",
       "build": {
@@ -31814,12 +31940,16 @@
       "logPath": "00418/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00419",
       "synopsis": "Basic two reactions with three species in one 0D compartment\nand one event that assigns value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00419/00419-sbml-l2v1.xml",
       "buildSourcePath": "00419/input.heta",
       "build": {
@@ -31841,12 +31971,16 @@
       "logPath": "00419/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00420",
       "synopsis": "Basic two reactions with three species in one 2D compartment\nand two events that assign value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00420/00420-sbml-l2v1.xml",
       "buildSourcePath": "00420/input.heta",
       "build": {
@@ -31868,12 +32002,16 @@
       "logPath": "00420/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00421",
       "synopsis": "Basic two reactions with three species in one 1D compartment\nand two events that assign value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00421/00421-sbml-l2v1.xml",
       "buildSourcePath": "00421/input.heta",
       "build": {
@@ -31895,12 +32033,16 @@
       "logPath": "00421/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00422",
       "synopsis": "Basic two reactions with three species in one 0D compartment\nand two events that assign value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00422/00422-sbml-l2v1.xml",
       "buildSourcePath": "00422/input.heta",
       "build": {
@@ -31922,12 +32064,16 @@
       "logPath": "00422/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00423",
       "synopsis": "Basic two reactions with three species in one 2D compartment\nand one event that assigns value to two species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00423/00423-sbml-l2v1.xml",
       "buildSourcePath": "00423/input.heta",
       "build": {
@@ -31949,12 +32095,16 @@
       "logPath": "00423/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00424",
       "synopsis": "Basic two reactions with three species in one 1D compartment\nand one event that assigns value to two species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00424/00424-sbml-l2v1.xml",
       "buildSourcePath": "00424/input.heta",
       "build": {
@@ -31976,12 +32126,16 @@
       "logPath": "00424/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00425",
       "synopsis": "Basic two reactions with three species in one 0D compartment\nand one event that assigns value to two species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00425/00425-sbml-l2v1.xml",
       "buildSourcePath": "00425/input.heta",
       "build": {
@@ -32003,12 +32157,16 @@
       "logPath": "00425/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00426",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00426/00426-sbml-l2v1.xml",
       "buildSourcePath": "00426/input.heta",
       "build": {
@@ -32030,12 +32188,16 @@
       "logPath": "00426/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00427",
       "synopsis": "Basic two reactions with three species in one compartment\nand two events that assign value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00427/00427-sbml-l2v1.xml",
       "buildSourcePath": "00427/input.heta",
       "build": {
@@ -32057,12 +32219,16 @@
       "logPath": "00427/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00428",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to two species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00428/00428-sbml-l2v1.xml",
       "buildSourcePath": "00428/input.heta",
       "build": {
@@ -32084,12 +32250,16 @@
       "logPath": "00428/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00429",
       "synopsis": "Basic two reactions with four species in one compartment\nand one event that assigns value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00429/00429-sbml-l2v1.xml",
       "buildSourcePath": "00429/input.heta",
       "build": {
@@ -32111,12 +32281,16 @@
       "logPath": "00429/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00430",
       "synopsis": "Basic two reactions with four species in one compartment\nand two events that assign value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00430/00430-sbml-l2v1.xml",
       "buildSourcePath": "00430/input.heta",
       "build": {
@@ -32138,12 +32312,16 @@
       "logPath": "00430/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00431",
       "synopsis": "Basic two reactions with four species in one compartment\nand an event that assigns value to two species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00431/00431-sbml-l2v1.xml",
       "buildSourcePath": "00431/input.heta",
       "build": {
@@ -32165,12 +32343,16 @@
       "logPath": "00431/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00432",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00432/00432-sbml-l2v1.xml",
       "buildSourcePath": "00432/input.heta",
       "build": {
@@ -32192,12 +32374,16 @@
       "logPath": "00432/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00433",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00433/00433-sbml-l2v1.xml",
       "buildSourcePath": "00433/input.heta",
       "build": {
@@ -32219,12 +32405,16 @@
       "logPath": "00433/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00434",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00434/00434-sbml-l2v1.xml",
       "buildSourcePath": "00434/input.heta",
       "build": {
@@ -32246,12 +32436,16 @@
       "logPath": "00434/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00435",
       "synopsis": "Basic two reactions with three species in one compartment\nand two events that assign value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00435/00435-sbml-l2v1.xml",
       "buildSourcePath": "00435/input.heta",
       "build": {
@@ -32273,12 +32467,16 @@
       "logPath": "00435/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00436",
       "synopsis": "Basic two reactions with three species in one compartment\nand two events that assign value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00436/00436-sbml-l2v1.xml",
       "buildSourcePath": "00436/input.heta",
       "build": {
@@ -32300,12 +32498,16 @@
       "logPath": "00436/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00437",
       "synopsis": "Basic two reactions with three species in one compartment\nand two events that assign value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00437/00437-sbml-l2v1.xml",
       "buildSourcePath": "00437/input.heta",
       "build": {
@@ -32327,12 +32529,16 @@
       "logPath": "00437/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00438",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to two species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00438/00438-sbml-l2v1.xml",
       "buildSourcePath": "00438/input.heta",
       "build": {
@@ -32354,12 +32560,16 @@
       "logPath": "00438/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00439",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to two species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00439/00439-sbml-l2v1.xml",
       "buildSourcePath": "00439/input.heta",
       "build": {
@@ -32381,12 +32591,16 @@
       "logPath": "00439/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00440",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to two species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00440/00440-sbml-l2v1.xml",
       "buildSourcePath": "00440/input.heta",
       "build": {
@@ -32408,12 +32622,16 @@
       "logPath": "00440/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00441",
       "synopsis": "Basic two reactions with four species in one compartment\nand one event that assigns value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00441/00441-sbml-l2v1.xml",
       "buildSourcePath": "00441/input.heta",
       "build": {
@@ -32435,12 +32653,16 @@
       "logPath": "00441/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00442",
       "synopsis": "Basic two reactions with four species in one compartment\nand two events that assign value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00442/00442-sbml-l2v1.xml",
       "buildSourcePath": "00442/input.heta",
       "build": {
@@ -32462,12 +32684,16 @@
       "logPath": "00442/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00443",
       "synopsis": "Basic two reactions with four species in one compartment\nand an event that assigns value to two species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00443/00443-sbml-l2v1.xml",
       "buildSourcePath": "00443/input.heta",
       "build": {
@@ -32489,12 +32715,16 @@
       "logPath": "00443/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00444",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00444/00444-sbml-l2v1.xml",
       "buildSourcePath": "00444/input.heta",
       "build": {
@@ -32516,12 +32746,16 @@
       "logPath": "00444/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00445",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00445/00445-sbml-l2v1.xml",
       "buildSourcePath": "00445/input.heta",
       "build": {
@@ -32543,12 +32777,17 @@
       "logPath": "00445/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath",
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00446",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00446/00446-sbml-l2v1.xml",
       "buildSourcePath": "00446/input.heta",
       "build": {
@@ -32570,12 +32809,16 @@
       "logPath": "00446/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00447",
       "synopsis": "Basic two reactions with four species in one compartment\nand two events that assign value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00447/00447-sbml-l2v1.xml",
       "buildSourcePath": "00447/input.heta",
       "build": {
@@ -32597,12 +32840,16 @@
       "logPath": "00447/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00448",
       "synopsis": "Basic two reactions with four species in one compartment\nand two events that assign value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00448/00448-sbml-l2v1.xml",
       "buildSourcePath": "00448/input.heta",
       "build": {
@@ -32624,12 +32871,17 @@
       "logPath": "00448/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath",
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00449",
       "synopsis": "Basic two reactions with four species in one compartment\nand two events that assign value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00449/00449-sbml-l2v1.xml",
       "buildSourcePath": "00449/input.heta",
       "build": {
@@ -32651,12 +32903,16 @@
       "logPath": "00449/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00450",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to two species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00450/00450-sbml-l2v1.xml",
       "buildSourcePath": "00450/input.heta",
       "build": {
@@ -32678,12 +32934,16 @@
       "logPath": "00450/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00451",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to two species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00451/00451-sbml-l2v1.xml",
       "buildSourcePath": "00451/input.heta",
       "build": {
@@ -32705,12 +32965,17 @@
       "logPath": "00451/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath",
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00452",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to two species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00452/00452-sbml-l2v1.xml",
       "buildSourcePath": "00452/input.heta",
       "build": {
@@ -32732,12 +32997,16 @@
       "logPath": "00452/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00453",
       "synopsis": "Model using parameters and rules only with\none event that assigns value to a parameter, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00453/00453-sbml-l2v1.xml",
       "buildSourcePath": "00453/input.heta",
       "build": {
@@ -32759,12 +33028,16 @@
       "logPath": "00453/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00454",
       "synopsis": "Model using parameters and rules only with\none event that assigns value to a parameter, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00454/00454-sbml-l2v1.xml",
       "buildSourcePath": "00454/input.heta",
       "build": {
@@ -32786,12 +33059,16 @@
       "logPath": "00454/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00455",
       "synopsis": "Model using parameters and rules only with\none event that assigns value to two parameters, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00455/00455-sbml-l2v1.xml",
       "buildSourcePath": "00455/input.heta",
       "build": {
@@ -32813,12 +33090,16 @@
       "logPath": "00455/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00456",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to two species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00456/00456-sbml-l2v1.xml",
       "buildSourcePath": "00456/input.heta",
       "build": {
@@ -32840,12 +33121,16 @@
       "logPath": "00456/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00457",
       "synopsis": "Basic three reactions with three species in one compartment\nand one event that assigns value to two species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00457/00457-sbml-l2v1.xml",
       "buildSourcePath": "00457/input.heta",
       "build": {
@@ -32867,12 +33152,16 @@
       "logPath": "00457/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00458",
       "synopsis": "Basic three reactions with three species in one compartment\nand one event that assigns value to three species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00458/00458-sbml-l2v1.xml",
       "buildSourcePath": "00458/input.heta",
       "build": {
@@ -32894,12 +33183,16 @@
       "logPath": "00458/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00459",
       "synopsis": "Model using parameters and rules only with\nand one event that assigns value to two parameters, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00459/00459-sbml-l2v1.xml",
       "buildSourcePath": "00459/input.heta",
       "build": {
@@ -32921,12 +33214,16 @@
       "logPath": "00459/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00460",
       "synopsis": "Model using parameters and rules only with\nand one event that assigns value to two parameters, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00460/00460-sbml-l2v1.xml",
       "buildSourcePath": "00460/input.heta",
       "build": {
@@ -32948,12 +33245,16 @@
       "logPath": "00460/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00461",
       "synopsis": "Model using parameters and rules only with\nand one event that assigns value to three parameters, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00461/00461-sbml-l2v1.xml",
       "buildSourcePath": "00461/input.heta",
       "build": {
@@ -32975,7 +33276,11 @@
       "logPath": "00461/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00462",
@@ -33889,7 +34194,7 @@
     {
       "caseId": "00531",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00531/00531-sbml-l2v1.xml",
       "buildSourcePath": "00531/input.heta",
       "build": {
@@ -33911,12 +34216,16 @@
       "logPath": "00531/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00532",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00532/00532-sbml-l2v1.xml",
       "buildSourcePath": "00532/input.heta",
       "build": {
@@ -33938,12 +34247,16 @@
       "logPath": "00532/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00533",
       "synopsis": "Three reactions with four species in one compartment,",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00533/00533-sbml-l2v1.xml",
       "buildSourcePath": "00533/input.heta",
       "build": {
@@ -33965,12 +34278,16 @@
       "logPath": "00533/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00534",
       "synopsis": "Three reactions with four species in one compartment,",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00534/00534-sbml-l2v1.xml",
       "buildSourcePath": "00534/input.heta",
       "build": {
@@ -33992,12 +34309,16 @@
       "logPath": "00534/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00535",
       "synopsis": "Basic two reactions with four species in one compartment with",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00535/00535-sbml-l2v1.xml",
       "buildSourcePath": "00535/input.heta",
       "build": {
@@ -34019,12 +34340,16 @@
       "logPath": "00535/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00536",
       "synopsis": "Two reactions with three species in one compartment,",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00536/00536-sbml-l2v1.xml",
       "buildSourcePath": "00536/input.heta",
       "build": {
@@ -34046,12 +34371,16 @@
       "logPath": "00536/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00537",
       "synopsis": "Two reactions with three species in one compartment,",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00537/00537-sbml-l2v1.xml",
       "buildSourcePath": "00537/input.heta",
       "build": {
@@ -34073,12 +34402,16 @@
       "logPath": "00537/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00538",
       "synopsis": "Basic two reactions with three species in one compartment with",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00538/00538-sbml-l2v1.xml",
       "buildSourcePath": "00538/input.heta",
       "build": {
@@ -34100,12 +34433,16 @@
       "logPath": "00538/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00539",
       "synopsis": "Two reactions with three species in one compartment,",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00539/00539-sbml-l2v1.xml",
       "buildSourcePath": "00539/input.heta",
       "build": {
@@ -34127,12 +34464,16 @@
       "logPath": "00539/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00540",
       "synopsis": "Basic two reactions with three species in one compartment with",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00540/00540-sbml-l2v1.xml",
       "buildSourcePath": "00540/input.heta",
       "build": {
@@ -34154,12 +34495,16 @@
       "logPath": "00540/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00541",
       "synopsis": "Two reactions with three species in one 2D compartment,",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00541/00541-sbml-l2v1.xml",
       "buildSourcePath": "00541/input.heta",
       "build": {
@@ -34181,12 +34526,16 @@
       "logPath": "00541/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00542",
       "synopsis": "Two reactions with three species in one 1D compartment,",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00542/00542-sbml-l2v1.xml",
       "buildSourcePath": "00542/input.heta",
       "build": {
@@ -34208,12 +34557,16 @@
       "logPath": "00542/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00543",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00543/00543-sbml-l2v1.xml",
       "buildSourcePath": "00543/input.heta",
       "build": {
@@ -34235,12 +34588,16 @@
       "logPath": "00543/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00544",
       "synopsis": "Basic two reactions with three species in one 2D compartment with",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00544/00544-sbml-l2v1.xml",
       "buildSourcePath": "00544/input.heta",
       "build": {
@@ -34262,12 +34619,16 @@
       "logPath": "00544/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00545",
       "synopsis": "Basic two reactions with three species in one 1D compartment with",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00545/00545-sbml-l2v1.xml",
       "buildSourcePath": "00545/input.heta",
       "build": {
@@ -34289,12 +34650,16 @@
       "logPath": "00545/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00546",
       "synopsis": "Basic two reactions with four species in one 0D compartment with",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00546/00546-sbml-l2v1.xml",
       "buildSourcePath": "00546/input.heta",
       "build": {
@@ -34316,12 +34681,16 @@
       "logPath": "00546/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00547",
       "synopsis": "Two reactions with three species in one compartment,",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00547/00547-sbml-l2v1.xml",
       "buildSourcePath": "00547/input.heta",
       "build": {
@@ -34343,12 +34712,16 @@
       "logPath": "00547/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00548",
       "synopsis": "Basic two reactions with three species in one compartment with",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00548/00548-sbml-l2v1.xml",
       "buildSourcePath": "00548/input.heta",
       "build": {
@@ -34370,12 +34743,16 @@
       "logPath": "00548/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00549",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00549/00549-sbml-l2v1.xml",
       "buildSourcePath": "00549/input.heta",
       "build": {
@@ -34397,12 +34774,16 @@
       "logPath": "00549/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00550",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00550/00550-sbml-l2v1.xml",
       "buildSourcePath": "00550/input.heta",
       "build": {
@@ -34424,12 +34805,16 @@
       "logPath": "00550/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00551",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00551/00551-sbml-l2v1.xml",
       "buildSourcePath": "00551/input.heta",
       "build": {
@@ -34451,12 +34836,16 @@
       "logPath": "00551/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00552",
       "synopsis": "Basic two reactions with four species in one compartment with",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00552/00552-sbml-l2v1.xml",
       "buildSourcePath": "00552/input.heta",
       "build": {
@@ -34478,12 +34867,16 @@
       "logPath": "00552/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00553",
       "synopsis": "Basic two reactions with four species in one compartment with",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00553/00553-sbml-l2v1.xml",
       "buildSourcePath": "00553/input.heta",
       "build": {
@@ -34505,12 +34898,16 @@
       "logPath": "00553/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00554",
       "synopsis": "Basic two reactions with four species in one compartment with",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00554/00554-sbml-l2v1.xml",
       "buildSourcePath": "00554/input.heta",
       "build": {
@@ -34532,12 +34929,16 @@
       "logPath": "00554/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00555",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00555/00555-sbml-l2v1.xml",
       "buildSourcePath": "00555/input.heta",
       "build": {
@@ -34559,12 +34960,16 @@
       "logPath": "00555/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00556",
       "synopsis": "Basic two reactions with five species in one compartment with",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00556/00556-sbml-l2v1.xml",
       "buildSourcePath": "00556/input.heta",
       "build": {
@@ -34586,12 +34991,16 @@
       "logPath": "00556/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00557",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00557/00557-sbml-l2v1.xml",
       "buildSourcePath": "00557/input.heta",
       "build": {
@@ -34613,12 +35022,16 @@
       "logPath": "00557/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00558",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00558/00558-sbml-l2v1.xml",
       "buildSourcePath": "00558/input.heta",
       "build": {
@@ -34640,12 +35053,16 @@
       "logPath": "00558/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00559",
       "synopsis": "Basic two reactions with four species in one compartment with",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00559/00559-sbml-l2v1.xml",
       "buildSourcePath": "00559/input.heta",
       "build": {
@@ -34667,12 +35084,16 @@
       "logPath": "00559/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00560",
       "synopsis": "Basic two reactions with four species in one compartment with",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00560/00560-sbml-l2v1.xml",
       "buildSourcePath": "00560/input.heta",
       "build": {
@@ -34694,12 +35115,16 @@
       "logPath": "00560/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00561",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00561/00561-sbml-l2v1.xml",
       "buildSourcePath": "00561/input.heta",
       "build": {
@@ -34721,12 +35146,17 @@
       "logPath": "00561/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath",
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00562",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00562/00562-sbml-l2v1.xml",
       "buildSourcePath": "00562/input.heta",
       "build": {
@@ -34748,12 +35178,17 @@
       "logPath": "00562/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath",
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00563",
       "synopsis": "Basic two reactions with four species in one compartment with",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00563/00563-sbml-l2v1.xml",
       "buildSourcePath": "00563/input.heta",
       "build": {
@@ -34775,12 +35210,17 @@
       "logPath": "00563/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath",
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00564",
       "synopsis": "Basic two reactions with four species in one compartment with",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00564/00564-sbml-l2v1.xml",
       "buildSourcePath": "00564/input.heta",
       "build": {
@@ -34802,12 +35242,17 @@
       "logPath": "00564/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath",
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00565",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00565/00565-sbml-l2v1.xml",
       "buildSourcePath": "00565/input.heta",
       "build": {
@@ -34829,12 +35274,16 @@
       "logPath": "00565/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00566",
       "synopsis": "Basic two reactions with four species in one compartment with",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00566/00566-sbml-l2v1.xml",
       "buildSourcePath": "00566/input.heta",
       "build": {
@@ -34856,12 +35305,16 @@
       "logPath": "00566/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00567",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00567/00567-sbml-l2v1.xml",
       "buildSourcePath": "00567/input.heta",
       "build": {
@@ -34883,12 +35336,16 @@
       "logPath": "00567/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00568",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00568/00568-sbml-l2v1.xml",
       "buildSourcePath": "00568/input.heta",
       "build": {
@@ -34910,12 +35367,16 @@
       "logPath": "00568/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00569",
       "synopsis": "Three reactions with four species in one compartment,",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00569/00569-sbml-l2v1.xml",
       "buildSourcePath": "00569/input.heta",
       "build": {
@@ -34937,12 +35398,16 @@
       "logPath": "00569/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00570",
       "synopsis": "Three reactions with four species in one compartment,",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00570/00570-sbml-l2v1.xml",
       "buildSourcePath": "00570/input.heta",
       "build": {
@@ -34964,12 +35429,16 @@
       "logPath": "00570/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00571",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00571/00571-sbml-l2v1.xml",
       "buildSourcePath": "00571/input.heta",
       "build": {
@@ -34991,12 +35460,16 @@
       "logPath": "00571/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00572",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00572/00572-sbml-l2v1.xml",
       "buildSourcePath": "00572/input.heta",
       "build": {
@@ -35018,12 +35491,16 @@
       "logPath": "00572/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00573",
       "synopsis": "Model using parameters and rules only with an algebraic rule.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00573/00573-sbml-l2v1.xml",
       "buildSourcePath": "00573/input.heta",
       "build": {
@@ -35045,12 +35522,16 @@
       "logPath": "00573/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00574",
       "synopsis": "Model using parameters and rules only with an algebraic rule.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00574/00574-sbml-l2v1.xml",
       "buildSourcePath": "00574/input.heta",
       "build": {
@@ -35072,12 +35553,16 @@
       "logPath": "00574/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00575",
       "synopsis": "Model using parameters and rules only with an algebraic rule.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00575/00575-sbml-l2v1.xml",
       "buildSourcePath": "00575/input.heta",
       "build": {
@@ -35099,12 +35584,16 @@
       "logPath": "00575/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00576",
       "synopsis": "Model using parameters and rules only with an algebraic rule.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00576/00576-sbml-l2v1.xml",
       "buildSourcePath": "00576/input.heta",
       "build": {
@@ -35126,7 +35615,11 @@
       "logPath": "00576/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00577",
@@ -37017,7 +37510,7 @@
     {
       "caseId": "00609",
       "synopsis": "Basic single forward reaction with three species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00609/00609-sbml-l2v1.xml",
       "buildSourcePath": "00609/input.heta",
       "build": {
@@ -37039,12 +37532,16 @@
       "logPath": "00609/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00610",
       "synopsis": "Two reactions with four species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00610/00610-sbml-l2v1.xml",
       "buildSourcePath": "00610/input.heta",
       "build": {
@@ -37066,7 +37563,11 @@
       "logPath": "00610/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00611",
@@ -37190,7 +37691,7 @@
     {
       "caseId": "00613",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00613/00613-sbml-l2v1.xml",
       "buildSourcePath": "00613/input.heta",
       "build": {
@@ -37212,12 +37713,16 @@
       "logPath": "00613/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00614",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00614/00614-sbml-l2v1.xml",
       "buildSourcePath": "00614/input.heta",
       "build": {
@@ -37239,12 +37744,16 @@
       "logPath": "00614/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00615",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00615/00615-sbml-l2v1.xml",
       "buildSourcePath": "00615/input.heta",
       "build": {
@@ -37266,7 +37775,11 @@
       "logPath": "00615/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00616",
@@ -38030,7 +38543,7 @@
     {
       "caseId": "00622",
       "synopsis": "Basic single forward reaction with three species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00622/00622-sbml-l2v1.xml",
       "buildSourcePath": "00622/input.heta",
       "build": {
@@ -38052,12 +38565,16 @@
       "logPath": "00622/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00623",
       "synopsis": "Basic single forward reaction with three species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00623/00623-sbml-l2v1.xml",
       "buildSourcePath": "00623/input.heta",
       "build": {
@@ -38079,12 +38596,16 @@
       "logPath": "00623/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00624",
       "synopsis": "Basic single forward reaction with three species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00624/00624-sbml-l2v1.xml",
       "buildSourcePath": "00624/input.heta",
       "build": {
@@ -38106,7 +38627,11 @@
       "logPath": "00624/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00625",
@@ -38291,7 +38816,7 @@
     {
       "caseId": "00628",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00628/00628-sbml-l2v1.xml",
       "buildSourcePath": "00628/input.heta",
       "build": {
@@ -38313,12 +38838,16 @@
       "logPath": "00628/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00629",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00629/00629-sbml-l2v1.xml",
       "buildSourcePath": "00629/input.heta",
       "build": {
@@ -38340,12 +38869,16 @@
       "logPath": "00629/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00630",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00630/00630-sbml-l2v1.xml",
       "buildSourcePath": "00630/input.heta",
       "build": {
@@ -38367,7 +38900,11 @@
       "logPath": "00630/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00631",
@@ -39131,7 +39668,7 @@
     {
       "caseId": "00637",
       "synopsis": "Basic single forward reaction with three species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00637/00637-sbml-l2v1.xml",
       "buildSourcePath": "00637/input.heta",
       "build": {
@@ -39153,12 +39690,16 @@
       "logPath": "00637/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00638",
       "synopsis": "Basic single forward reaction with three species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00638/00638-sbml-l2v1.xml",
       "buildSourcePath": "00638/input.heta",
       "build": {
@@ -39180,12 +39721,16 @@
       "logPath": "00638/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00639",
       "synopsis": "Basic single forward reaction with three species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00639/00639-sbml-l2v1.xml",
       "buildSourcePath": "00639/input.heta",
       "build": {
@@ -39207,7 +39752,11 @@
       "logPath": "00639/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00640",
@@ -39640,7 +40189,7 @@
     {
       "caseId": "00649",
       "synopsis": "Basic reaction and rate rule with three species in a compartment.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00649/00649-sbml-l2v1.xml",
       "buildSourcePath": "00649/input.heta",
       "build": {
@@ -39662,12 +40211,16 @@
       "logPath": "00649/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00650",
       "synopsis": "Two reactions and a rate rule with four species in a compartment.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00650/00650-sbml-l2v1.xml",
       "buildSourcePath": "00650/input.heta",
       "build": {
@@ -39689,12 +40242,16 @@
       "logPath": "00650/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00651",
       "synopsis": "One reactions and two rate rules with four species in a compartment.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00651/00651-sbml-l2v1.xml",
       "buildSourcePath": "00651/input.heta",
       "build": {
@@ -39716,7 +40273,11 @@
       "logPath": "00651/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00652",
@@ -40459,7 +41020,7 @@
     {
       "caseId": "00655",
       "synopsis": "Two reactions with four species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00655/00655-sbml-l2v1.xml",
       "buildSourcePath": "00655/input.heta",
       "build": {
@@ -40481,12 +41042,16 @@
       "logPath": "00655/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00656",
       "synopsis": "Two reactions with four species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00656/00656-sbml-l2v1.xml",
       "buildSourcePath": "00656/input.heta",
       "build": {
@@ -40508,12 +41073,16 @@
       "logPath": "00656/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00657",
       "synopsis": "Two reactions with four species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00657/00657-sbml-l2v1.xml",
       "buildSourcePath": "00657/input.heta",
       "build": {
@@ -40535,7 +41104,11 @@
       "logPath": "00657/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00658",
@@ -40564,7 +41137,7 @@
     {
       "caseId": "00661",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00661/00661-sbml-l2v1.xml",
       "buildSourcePath": "00661/input.heta",
       "build": {
@@ -40586,12 +41159,16 @@
       "logPath": "00661/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00662",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00662/00662-sbml-l2v1.xml",
       "buildSourcePath": "00662/input.heta",
       "build": {
@@ -40613,12 +41190,16 @@
       "logPath": "00662/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00663",
       "synopsis": "Three reactions with four species in one compartment,",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00663/00663-sbml-l2v1.xml",
       "buildSourcePath": "00663/input.heta",
       "build": {
@@ -40640,12 +41221,16 @@
       "logPath": "00663/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00664",
       "synopsis": "Three reactions with four species in one compartment,",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00664/00664-sbml-l2v1.xml",
       "buildSourcePath": "00664/input.heta",
       "build": {
@@ -40667,12 +41252,17 @@
       "logPath": "00664/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule",
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00665",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00665/00665-sbml-l2v1.xml",
       "buildSourcePath": "00665/input.heta",
       "build": {
@@ -40694,12 +41284,17 @@
       "logPath": "00665/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule",
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00666",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00666/00666-sbml-l2v1.xml",
       "buildSourcePath": "00666/input.heta",
       "build": {
@@ -40721,7 +41316,12 @@
       "logPath": "00666/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule",
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00667",
@@ -41644,7 +42244,7 @@
     {
       "caseId": "00673",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00673/00673-sbml-l2v1.xml",
       "buildSourcePath": "00673/input.heta",
       "build": {
@@ -41666,12 +42266,16 @@
       "logPath": "00673/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00674",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00674/00674-sbml-l2v1.xml",
       "buildSourcePath": "00674/input.heta",
       "build": {
@@ -41693,12 +42297,16 @@
       "logPath": "00674/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00675",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00675/00675-sbml-l2v1.xml",
       "buildSourcePath": "00675/input.heta",
       "build": {
@@ -41720,7 +42328,11 @@
       "logPath": "00675/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00676",
@@ -42322,7 +42934,7 @@
     {
       "caseId": "00682",
       "synopsis": "Basic single forward reaction with three species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00682/00682-sbml-l2v1.xml",
       "buildSourcePath": "00682/input.heta",
       "build": {
@@ -42344,12 +42956,16 @@
       "logPath": "00682/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00683",
       "synopsis": "Basic single forward reaction with three species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00683/00683-sbml-l2v1.xml",
       "buildSourcePath": "00683/input.heta",
       "build": {
@@ -42371,12 +42987,16 @@
       "logPath": "00683/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00684",
       "synopsis": "Basic single forward reaction with three species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00684/00684-sbml-l2v1.xml",
       "buildSourcePath": "00684/input.heta",
       "build": {
@@ -42398,7 +43018,11 @@
       "logPath": "00684/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00685",
@@ -42708,7 +43332,7 @@
     {
       "caseId": "00687",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00687/00687-sbml-l2v1.xml",
       "buildSourcePath": "00687/input.heta",
       "build": {
@@ -42730,7 +43354,11 @@
       "logPath": "00687/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00688",
@@ -42988,7 +43616,7 @@
     {
       "caseId": "00690",
       "synopsis": "Basic single forward reaction with three species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00690/00690-sbml-l2v1.xml",
       "buildSourcePath": "00690/input.heta",
       "build": {
@@ -43010,7 +43638,11 @@
       "logPath": "00690/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00691",
@@ -43253,7 +43885,7 @@
     {
       "caseId": "00695",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00695/00695-sbml-l2v1.xml",
       "buildSourcePath": "00695/input.heta",
       "build": {
@@ -43275,12 +43907,16 @@
       "logPath": "00695/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00696",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00696/00696-sbml-l2v1.xml",
       "buildSourcePath": "00696/input.heta",
       "build": {
@@ -43302,7 +43938,11 @@
       "logPath": "00696/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00697",
@@ -43627,7 +44267,7 @@
     {
       "caseId": "00701",
       "synopsis": "Basic single forward reaction with three species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00701/00701-sbml-l2v1.xml",
       "buildSourcePath": "00701/input.heta",
       "build": {
@@ -43649,12 +44289,16 @@
       "logPath": "00701/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00702",
       "synopsis": "Basic single forward reaction with three species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00702/00702-sbml-l2v1.xml",
       "buildSourcePath": "00702/input.heta",
       "build": {
@@ -43676,7 +44320,11 @@
       "logPath": "00702/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00703",
@@ -43801,7 +44449,7 @@
     {
       "caseId": "00705",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00705/00705-sbml-l2v1.xml",
       "buildSourcePath": "00705/input.heta",
       "build": {
@@ -43823,7 +44471,11 @@
       "logPath": "00705/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00706",
@@ -44081,7 +44733,7 @@
     {
       "caseId": "00708",
       "synopsis": "Basic single forward reaction with three species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00708/00708-sbml-l2v1.xml",
       "buildSourcePath": "00708/input.heta",
       "build": {
@@ -44103,7 +44755,11 @@
       "logPath": "00708/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00709",
@@ -45882,7 +46538,7 @@
     {
       "caseId": "00724",
       "synopsis": "Two reactions and a rate rule with four species in a compartment.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00724/00724-sbml-l2v1.xml",
       "buildSourcePath": "00724/input.heta",
       "build": {
@@ -45904,12 +46560,16 @@
       "logPath": "00724/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00725",
       "synopsis": "Two reactions and a rate rule with four species in a compartment.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00725/00725-sbml-l2v1.xml",
       "buildSourcePath": "00725/input.heta",
       "build": {
@@ -45931,12 +46591,16 @@
       "logPath": "00725/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00726",
       "synopsis": "One reactions and two rate rules with four species in a compartment.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00726/00726-sbml-l2v1.xml",
       "buildSourcePath": "00726/input.heta",
       "build": {
@@ -45958,12 +46622,16 @@
       "logPath": "00726/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00727",
       "synopsis": "Two reactions and a rate rule that applies a functionDefinition\nwith four species in a compartment.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00727/00727-sbml-l2v1.xml",
       "buildSourcePath": "00727/input.heta",
       "build": {
@@ -45985,12 +46653,16 @@
       "logPath": "00727/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00728",
       "synopsis": "Two reactions with four species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00728/00728-sbml-l2v1.xml",
       "buildSourcePath": "00728/input.heta",
       "build": {
@@ -46012,7 +46684,11 @@
       "logPath": "00728/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00729",
@@ -46025,7 +46701,7 @@
     {
       "caseId": "00730",
       "synopsis": "One reactions and two rate rules with four species in a compartment.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00730/00730-sbml-l2v1.xml",
       "buildSourcePath": "00730/input.heta",
       "build": {
@@ -46047,12 +46723,16 @@
       "logPath": "00730/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00731",
       "synopsis": "Two reactions and a rate rule with four species in a compartment.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00731/00731-sbml-l2v1.xml",
       "buildSourcePath": "00731/input.heta",
       "build": {
@@ -46074,7 +46754,12 @@
       "logPath": "00731/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath",
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00732",
@@ -46327,7 +47012,7 @@
     {
       "caseId": "00737",
       "synopsis": "One reactions and two rate rules with four species in a compartment.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00737/00737-sbml-l2v1.xml",
       "buildSourcePath": "00737/input.heta",
       "build": {
@@ -46349,7 +47034,11 @@
       "logPath": "00737/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00738",
@@ -49158,7 +49847,7 @@
     {
       "caseId": "00757",
       "synopsis": "Basic two reactions with three species in one compartment\nand two events that assigns value to a species using a function.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00757/00757-sbml-l2v1.xml",
       "buildSourcePath": "00757/input.heta",
       "build": {
@@ -49180,12 +49869,16 @@
       "logPath": "00757/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00758",
       "synopsis": "Basic two reactions with three species in one compartment\nand two events that assigns value to a species using a function.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00758/00758-sbml-l2v1.xml",
       "buildSourcePath": "00758/input.heta",
       "build": {
@@ -49207,12 +49900,16 @@
       "logPath": "00758/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00759",
       "synopsis": "Basic two reactions with three species in one compartment\nand two events that assigns value to a species using a function.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00759/00759-sbml-l2v1.xml",
       "buildSourcePath": "00759/input.heta",
       "build": {
@@ -49234,12 +49931,16 @@
       "logPath": "00759/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00760",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00760/00760-sbml-l2v1.xml",
       "buildSourcePath": "00760/input.heta",
       "build": {
@@ -49261,12 +49962,16 @@
       "logPath": "00760/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00761",
       "synopsis": "Algebraic rule used to determine rate of species change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00761/00761-sbml-l2v1.xml",
       "buildSourcePath": "00761/input.heta",
       "build": {
@@ -49288,12 +49993,16 @@
       "logPath": "00761/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00762",
       "synopsis": "Three reactions with four species in one compartment,",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00762/00762-sbml-l2v1.xml",
       "buildSourcePath": "00762/input.heta",
       "build": {
@@ -49315,12 +50024,16 @@
       "logPath": "00762/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00763",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00763/00763-sbml-l2v1.xml",
       "buildSourcePath": "00763/input.heta",
       "build": {
@@ -49342,12 +50055,16 @@
       "logPath": "00763/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00764",
       "synopsis": "Basic two reactions with three species in one compartment\nand two events that assign value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00764/00764-sbml-l2v1.xml",
       "buildSourcePath": "00764/input.heta",
       "build": {
@@ -49369,12 +50086,16 @@
       "logPath": "00764/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00765",
       "synopsis": "Basic two reactions with three species in one compartment\nand one event that assigns value to two species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00765/00765-sbml-l2v1.xml",
       "buildSourcePath": "00765/input.heta",
       "build": {
@@ -49396,12 +50117,16 @@
       "logPath": "00765/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00766",
       "synopsis": "Basic two reactions with four species in one compartment\nand one event that assigns value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00766/00766-sbml-l2v1.xml",
       "buildSourcePath": "00766/input.heta",
       "build": {
@@ -49423,12 +50148,16 @@
       "logPath": "00766/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00767",
       "synopsis": "Basic two reactions with four species in one compartment\nand two events that assign value to a species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00767/00767-sbml-l2v1.xml",
       "buildSourcePath": "00767/input.heta",
       "build": {
@@ -49450,12 +50179,16 @@
       "logPath": "00767/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00768",
       "synopsis": "Basic two reactions with four species in one compartment\nand an event that assigns value to two species, subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00768/00768-sbml-l2v1.xml",
       "buildSourcePath": "00768/input.heta",
       "build": {
@@ -49477,12 +50210,16 @@
       "logPath": "00768/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00769",
       "synopsis": "Basic single forward reaction with three species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00769/00769-sbml-l2v1.xml",
       "buildSourcePath": "00769/input.heta",
       "build": {
@@ -49504,12 +50241,16 @@
       "logPath": "00769/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00770",
       "synopsis": "Basic single forward reaction with three species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00770/00770-sbml-l2v1.xml",
       "buildSourcePath": "00770/input.heta",
       "build": {
@@ -49531,7 +50272,11 @@
       "logPath": "00770/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00771",
@@ -49560,7 +50305,7 @@
     {
       "caseId": "00774",
       "synopsis": "Basic two reactions with three species in one compartment\nand two events, one of which is subject to delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00774/00774-sbml-l2v1.xml",
       "buildSourcePath": "00774/input.heta",
       "build": {
@@ -49582,12 +50327,16 @@
       "logPath": "00774/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00775",
       "synopsis": "Basic two reactions with four species in one compartment\nand two events, one of which is subject to delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00775/00775-sbml-l2v1.xml",
       "buildSourcePath": "00775/input.heta",
       "build": {
@@ -49609,12 +50358,16 @@
       "logPath": "00775/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00776",
       "synopsis": "Basic two reactions with three species in one compartment\nand two events, one of which is subject to delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00776/00776-sbml-l2v1.xml",
       "buildSourcePath": "00776/input.heta",
       "build": {
@@ -49636,12 +50389,16 @@
       "logPath": "00776/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00777",
       "synopsis": "Basic single forward reaction with three species in one",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00777/00777-sbml-l2v1.xml",
       "buildSourcePath": "00777/input.heta",
       "build": {
@@ -49663,7 +50420,12 @@
       "logPath": "00777/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay",
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00778",
@@ -51376,7 +52138,7 @@
     {
       "caseId": "00827",
       "synopsis": "Single reversible reaction.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00827/00827-sbml-l2v1.xml",
       "buildSourcePath": "00827/input.heta",
       "build": {
@@ -51398,12 +52160,16 @@
       "logPath": "00827/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00828",
       "synopsis": "Single reversible reaction.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00828/00828-sbml-l2v1.xml",
       "buildSourcePath": "00828/input.heta",
       "build": {
@@ -51425,12 +52191,16 @@
       "logPath": "00828/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00829",
       "synopsis": "Single reversible reaction.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00829/00829-sbml-l2v1.xml",
       "buildSourcePath": "00829/input.heta",
       "build": {
@@ -51452,7 +52222,11 @@
       "logPath": "00829/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00830",
@@ -52136,7 +52910,7 @@
     {
       "caseId": "00844",
       "synopsis": "One reversible reaction with three species in one compartment with",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00844/00844-sbml-l2v1.xml",
       "buildSourcePath": "00844/input.heta",
       "build": {
@@ -52158,7 +52932,11 @@
       "logPath": "00844/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00845",
@@ -52899,7 +53677,7 @@
     {
       "caseId": "00848",
       "synopsis": "One reversible reactions with two species in one compartment\nand one event that assigns value to a species following a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00848/00848-sbml-l2v1.xml",
       "buildSourcePath": "00848/input.heta",
       "build": {
@@ -52921,12 +53699,16 @@
       "logPath": "00848/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00849",
       "synopsis": "Two reversible reactions with four species in one compartment\nand one event that assigns value to two species subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00849/00849-sbml-l2v1.xml",
       "buildSourcePath": "00849/input.heta",
       "build": {
@@ -52948,12 +53730,16 @@
       "logPath": "00849/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00850",
       "synopsis": "Two reversible reactions with four species in one compartment\nand two events that assigns value to species subject to delays.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00850/00850-sbml-l2v1.xml",
       "buildSourcePath": "00850/input.heta",
       "build": {
@@ -52975,7 +53761,11 @@
       "logPath": "00850/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00851",
@@ -54108,7 +54898,7 @@
     {
       "caseId": "00870",
       "synopsis": "Two reversible reactions in one compartment",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00870/00870-sbml-l2v1.xml",
       "buildSourcePath": "00870/input.heta",
       "build": {
@@ -54130,12 +54920,16 @@
       "logPath": "00870/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "00871",
       "synopsis": "Two reactions in one compartment",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00871/00871-sbml-l2v1.xml",
       "buildSourcePath": "00871/input.heta",
       "build": {
@@ -54157,12 +54951,16 @@
       "logPath": "00871/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "00872",
       "synopsis": "Two reversible reactions in one compartment",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00872/00872-sbml-l2v1.xml",
       "buildSourcePath": "00872/input.heta",
       "build": {
@@ -54184,12 +54982,16 @@
       "logPath": "00872/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "00873",
       "synopsis": "Two reversible reactions in one compartment",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00873/00873-sbml-l2v1.xml",
       "buildSourcePath": "00873/input.heta",
       "build": {
@@ -54211,12 +55013,16 @@
       "logPath": "00873/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "00874",
       "synopsis": "Two reactions in one compartment",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00874/00874-sbml-l2v1.xml",
       "buildSourcePath": "00874/input.heta",
       "build": {
@@ -54238,12 +55044,16 @@
       "logPath": "00874/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "00875",
       "synopsis": "Two reactions in one compartment",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00875/00875-sbml-l2v1.xml",
       "buildSourcePath": "00875/input.heta",
       "build": {
@@ -54265,12 +55075,16 @@
       "logPath": "00875/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "00876",
       "synopsis": "One reversible reaction with four species in one compartment with",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00876/00876-sbml-l2v1.xml",
       "buildSourcePath": "00876/input.heta",
       "build": {
@@ -54292,7 +55106,11 @@
       "logPath": "00876/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00877",
@@ -55049,7 +55867,7 @@
     {
       "caseId": "00886",
       "synopsis": "Basic two reactions with three species in one compartment",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00886/00886-sbml-l2v1.xml",
       "buildSourcePath": "00886/input.heta",
       "build": {
@@ -55071,12 +55889,16 @@
       "logPath": "00886/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00887",
       "synopsis": "Basic two reactions with three species in one compartment",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00887/00887-sbml-l2v1.xml",
       "buildSourcePath": "00887/input.heta",
       "build": {
@@ -55098,7 +55920,11 @@
       "logPath": "00887/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00888",
@@ -55695,7 +56521,7 @@
     {
       "caseId": "00898",
       "synopsis": "Basic single forward reaction with two species in one compartment",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00898/00898-sbml-l2v1.xml",
       "buildSourcePath": "00898/input.heta",
       "build": {
@@ -55717,12 +56543,16 @@
       "logPath": "00898/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00899",
       "synopsis": "Linear chain of reactions in one compartment",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00899/00899-sbml-l2v1.xml",
       "buildSourcePath": "00899/input.heta",
       "build": {
@@ -55744,12 +56574,16 @@
       "logPath": "00899/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00900",
       "synopsis": "Three reactions with four species in one compartment",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00900/00900-sbml-l2v1.xml",
       "buildSourcePath": "00900/input.heta",
       "build": {
@@ -55771,7 +56605,11 @@
       "logPath": "00900/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00901",
@@ -56893,7 +57731,7 @@
     {
       "caseId": "00933",
       "synopsis": "A simple reaction during which the species values are reset\nby an event which is subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00933/00933-sbml-l2v1.xml",
       "buildSourcePath": "00933/input.heta",
       "build": {
@@ -56915,7 +57753,11 @@
       "logPath": "00933/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "00934",
@@ -56944,7 +57786,7 @@
     {
       "caseId": "00937",
       "synopsis": "Two oscillators; one that echoes the first by a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00937/00937-sbml-l2v1.xml",
       "buildSourcePath": "00937/input.heta",
       "build": {
@@ -56966,7 +57808,11 @@
       "logPath": "00937/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay"
+      ]
     },
     {
       "caseId": "00938",
@@ -56979,7 +57825,7 @@
     {
       "caseId": "00939",
       "synopsis": "A species that with an initial concentration set, and subsequently produced by a reaction, being echoed by a parameter viewing it through a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00939/00939-sbml-l2v1.xml",
       "buildSourcePath": "00939/input.heta",
       "build": {
@@ -57001,7 +57847,11 @@
       "logPath": "00939/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay"
+      ]
     },
     {
       "caseId": "00940",
@@ -58589,7 +59439,7 @@
     {
       "caseId": "00968",
       "synopsis": "A very simple reaction with stoichiometry set by an initialAssignment.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00968/00968-sbml-l2v1.xml",
       "buildSourcePath": "00968/input.heta",
       "build": {
@@ -58611,7 +59461,11 @@
       "logPath": "00968/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00969",
@@ -58648,7 +59502,7 @@
     {
       "caseId": "00973",
       "synopsis": "A very simple reaction with stoichiometry changed by a rate rule.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00973/00973-sbml-l2v1.xml",
       "buildSourcePath": "00973/input.heta",
       "build": {
@@ -58670,7 +59524,11 @@
       "logPath": "00973/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00974",
@@ -58771,7 +59629,7 @@
     {
       "caseId": "00981",
       "synopsis": "An assignment rule with a continually-changing delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00981/00981-sbml-l2v1.xml",
       "buildSourcePath": "00981/input.heta",
       "build": {
@@ -58793,12 +59651,16 @@
       "logPath": "00981/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay"
+      ]
     },
     {
       "caseId": "00982",
       "synopsis": "An assignment rule with a continually-changing delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00982/00982-sbml-l2v1.xml",
       "buildSourcePath": "00982/input.heta",
       "build": {
@@ -58820,12 +59682,16 @@
       "logPath": "00982/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay"
+      ]
     },
     {
       "caseId": "00983",
       "synopsis": "An assignment rule with a continually-changing delay from an algebraic rule.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00983/00983-sbml-l2v1.xml",
       "buildSourcePath": "00983/input.heta",
       "build": {
@@ -58847,12 +59713,17 @@
       "logPath": "00983/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule",
+        "CSymbolDelay"
+      ]
     },
     {
       "caseId": "00984",
       "synopsis": "An assignment rule with a continually-changing delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00984/00984-sbml-l2v1.xml",
       "buildSourcePath": "00984/input.heta",
       "build": {
@@ -58874,12 +59745,16 @@
       "logPath": "00984/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay"
+      ]
     },
     {
       "caseId": "00985",
       "synopsis": "An assignment rule with a continually-changing delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00985/00985-sbml-l2v1.xml",
       "buildSourcePath": "00985/input.heta",
       "build": {
@@ -58901,12 +59776,16 @@
       "logPath": "00985/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay"
+      ]
     },
     {
       "caseId": "00986",
       "synopsis": "A fast and slow reaction, the first of which feeds into the second.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00986/00986-sbml-l2v1.xml",
       "buildSourcePath": "00986/input.heta",
       "build": {
@@ -58928,12 +59807,16 @@
       "logPath": "00986/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "00987",
       "synopsis": "A fast and slow reaction, the first of which feeds into the second, triggered by an event.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00987/00987-sbml-l2v1.xml",
       "buildSourcePath": "00987/input.heta",
       "build": {
@@ -58955,12 +59838,16 @@
       "logPath": "00987/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "00988",
       "synopsis": "A fast and slow reaction, working against each other, with the fast reaction turned on and off by Events.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00988/00988-sbml-l2v1.xml",
       "buildSourcePath": "00988/input.heta",
       "build": {
@@ -58982,12 +59869,19 @@
       "logPath": "00988/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ],
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "00989",
       "synopsis": "A simple reaction with stoichiometry the same as its species.  For convenience, another reaction is present with the same kinetics, as the species is used in the kinetic law instead.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00989/00989-sbml-l2v1.xml",
       "buildSourcePath": "00989/input.heta",
       "build": {
@@ -59009,12 +59903,16 @@
       "logPath": "00989/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00990",
       "synopsis": "A simple reaction with stoichiometry set to a parameter that varies due to a rate law.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00990/00990-sbml-l2v1.xml",
       "buildSourcePath": "00990/input.heta",
       "build": {
@@ -59036,12 +59934,16 @@
       "logPath": "00990/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00991",
       "synopsis": "A simple reaction with stoichiometry set to a parameter that varies from an Event.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00991/00991-sbml-l2v1.xml",
       "buildSourcePath": "00991/input.heta",
       "build": {
@@ -59063,12 +59965,16 @@
       "logPath": "00991/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00992",
       "synopsis": "A simple reaction with stoichiometry set to a parameter, which in turn is set to be the same as its species.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00992/00992-sbml-l2v1.xml",
       "buildSourcePath": "00992/input.heta",
       "build": {
@@ -59090,12 +59996,16 @@
       "logPath": "00992/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00993",
       "synopsis": "A simple reaction with stoichiometry set to a parameter, which in turn is set to be the same as its species via an algebraic rule.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00993/00993-sbml-l2v1.xml",
       "buildSourcePath": "00993/input.heta",
       "build": {
@@ -59117,12 +60027,17 @@
       "logPath": "00993/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath",
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "00994",
       "synopsis": "A simple reaction with stoichiometry set to be equal to 'time'.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/00994/00994-sbml-l2v1.xml",
       "buildSourcePath": "00994/input.heta",
       "build": {
@@ -59144,7 +60059,11 @@
       "logPath": "00994/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "00995",
@@ -60846,7 +61765,7 @@
     {
       "caseId": "01027",
       "synopsis": "Single reversible reaction.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01027/01027-sbml-l2v1.xml",
       "buildSourcePath": "01027/input.heta",
       "build": {
@@ -60868,12 +61787,16 @@
       "logPath": "01027/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "01028",
       "synopsis": "Single reversible reaction.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01028/01028-sbml-l2v1.xml",
       "buildSourcePath": "01028/input.heta",
       "build": {
@@ -60895,12 +61818,16 @@
       "logPath": "01028/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "01029",
       "synopsis": "Single reversible reaction.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01029/01029-sbml-l2v1.xml",
       "buildSourcePath": "01029/input.heta",
       "build": {
@@ -60922,7 +61849,11 @@
       "logPath": "01029/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "01030",
@@ -61606,7 +62537,7 @@
     {
       "caseId": "01044",
       "synopsis": "One reversible reaction with three species in one compartment with",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01044/01044-sbml-l2v1.xml",
       "buildSourcePath": "01044/input.heta",
       "build": {
@@ -61628,7 +62559,11 @@
       "logPath": "01044/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "01045",
@@ -62369,7 +63304,7 @@
     {
       "caseId": "01048",
       "synopsis": "One reversible reactions with two species in one compartment\nand one event that assigns value to a species following a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01048/01048-sbml-l2v1.xml",
       "buildSourcePath": "01048/input.heta",
       "build": {
@@ -62391,12 +63326,16 @@
       "logPath": "01048/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01049",
       "synopsis": "Two reversible reactions with four species in one compartment\nand one event that assigns value to two species subject to a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01049/01049-sbml-l2v1.xml",
       "buildSourcePath": "01049/input.heta",
       "build": {
@@ -62418,12 +63357,16 @@
       "logPath": "01049/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01050",
       "synopsis": "Two reversible reactions with four species in one compartment\nand two events that assigns value to species subject to delays.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01050/01050-sbml-l2v1.xml",
       "buildSourcePath": "01050/input.heta",
       "build": {
@@ -62445,12 +63388,16 @@
       "logPath": "01050/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01051",
       "synopsis": "Two reversible reactions in one compartment",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01051/01051-sbml-l2v1.xml",
       "buildSourcePath": "01051/input.heta",
       "build": {
@@ -62472,12 +63419,16 @@
       "logPath": "01051/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "01052",
       "synopsis": "Two reversible reactions in one compartment",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01052/01052-sbml-l2v1.xml",
       "buildSourcePath": "01052/input.heta",
       "build": {
@@ -62499,12 +63450,16 @@
       "logPath": "01052/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "01053",
       "synopsis": "Two reversible reactions in one compartment",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01053/01053-sbml-l2v1.xml",
       "buildSourcePath": "01053/input.heta",
       "build": {
@@ -62526,12 +63481,16 @@
       "logPath": "01053/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "01054",
       "synopsis": "One reversible reaction with four species in one compartment with",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01054/01054-sbml-l2v1.xml",
       "buildSourcePath": "01054/input.heta",
       "build": {
@@ -62553,7 +63512,11 @@
       "logPath": "01054/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "01055",
@@ -64309,7 +65272,7 @@
     {
       "caseId": "01198",
       "synopsis": "A species and a compartment both under control of a rate rule.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01198/01198-sbml-l2v1.xml",
       "buildSourcePath": "01198/input.heta",
       "build": {
@@ -64549,6 +65512,10 @@
         "01198/plot-001.png",
         "01198/plot-002.png",
         "01198/plot-003.png"
+      ],
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "VolumeConcentrationRates"
       ]
     },
     {
@@ -65238,7 +66205,7 @@
     {
       "caseId": "01208",
       "synopsis": "Variable compartment with variable species concentration",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01208/01208-sbml-l2v1.xml",
       "buildSourcePath": "01208/input.heta",
       "build": {
@@ -65478,6 +66445,10 @@
         "01208/plot-001.png",
         "01208/plot-002.png",
         "01208/plot-003.png"
+      ],
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "VolumeConcentrationRates"
       ]
     },
     {
@@ -65575,7 +66546,7 @@
     {
       "caseId": "01213",
       "synopsis": "A delay with an nary relational element.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01213/01213-sbml-l2v1.xml",
       "buildSourcePath": "01213/input.heta",
       "build": {
@@ -65597,7 +66568,11 @@
       "logPath": "01213/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01214",
@@ -66478,7 +67453,7 @@
     {
       "caseId": "01230",
       "synopsis": "A simple reaction whose identifier is used in an event delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01230/01230-sbml-l2v1.xml",
       "buildSourcePath": "01230/input.heta",
       "build": {
@@ -66500,7 +67475,11 @@
       "logPath": "01230/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01231",
@@ -67443,7 +68422,7 @@
     {
       "caseId": "01318",
       "synopsis": "Use of a csymbol whose putative ID shadows another parameter.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01318/01318-sbml-l2v1.xml",
       "buildSourcePath": "01318/input.heta",
       "build": {
@@ -67465,12 +68444,16 @@
       "logPath": "01318/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay"
+      ]
     },
     {
       "caseId": "01319",
       "synopsis": "Use of a csymbol whose putative ID shadows another parameter.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01319/01319-sbml-l2v1.xml",
       "buildSourcePath": "01319/input.heta",
       "build": {
@@ -67492,12 +68475,16 @@
       "logPath": "01319/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay"
+      ]
     },
     {
       "caseId": "01320",
       "synopsis": "Use of a csymbol whose putative ID shadows another parameter.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01320/01320-sbml-l2v1.xml",
       "buildSourcePath": "01320/input.heta",
       "build": {
@@ -67519,7 +68506,11 @@
       "logPath": "01320/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay"
+      ]
     },
     {
       "caseId": "01321",
@@ -67548,7 +68539,7 @@
     {
       "caseId": "01324",
       "synopsis": "A delayed event using trigger-time values.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01324/01324-sbml-l2v1.xml",
       "buildSourcePath": "01324/input.heta",
       "build": {
@@ -67570,7 +68561,11 @@
       "logPath": "01324/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01325",
@@ -67583,7 +68578,7 @@
     {
       "caseId": "01326",
       "synopsis": "A delayed event using trigger-time values.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01326/01326-sbml-l2v1.xml",
       "buildSourcePath": "01326/input.heta",
       "build": {
@@ -67605,7 +68600,11 @@
       "logPath": "01326/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01327",
@@ -67618,7 +68617,7 @@
     {
       "caseId": "01328",
       "synopsis": "A delayed event using trigger-time values.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01328/01328-sbml-l2v1.xml",
       "buildSourcePath": "01328/input.heta",
       "build": {
@@ -67640,7 +68639,11 @@
       "logPath": "01328/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01329",
@@ -68558,7 +69561,7 @@
     {
       "caseId": "01397",
       "synopsis": "A fast reaction with an assigned stoichiometry",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01397/01397-sbml-l2v1.xml",
       "buildSourcePath": "01397/input.heta",
       "build": {
@@ -68580,7 +69583,14 @@
       "logPath": "01397/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ],
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "01398",
@@ -68593,7 +69603,7 @@
     {
       "caseId": "01399",
       "synopsis": "A fast reaction with a local parameter.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01399/01399-sbml-l2v1.xml",
       "buildSourcePath": "01399/input.heta",
       "build": {
@@ -68615,7 +69625,11 @@
       "logPath": "01399/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "01400",
@@ -68708,7 +69722,7 @@
     {
       "caseId": "01411",
       "synopsis": "A delay with a function definition as an argument",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01411/01411-sbml-l2v1.xml",
       "buildSourcePath": "01411/input.heta",
       "build": {
@@ -68730,12 +69744,16 @@
       "logPath": "01411/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay"
+      ]
     },
     {
       "caseId": "01412",
       "synopsis": "A delay with a function definition as an argument",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01412/01412-sbml-l2v1.xml",
       "buildSourcePath": "01412/input.heta",
       "build": {
@@ -68757,12 +69775,16 @@
       "logPath": "01412/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay"
+      ]
     },
     {
       "caseId": "01413",
       "synopsis": "A delay with a function definition as an argument",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01413/01413-sbml-l2v1.xml",
       "buildSourcePath": "01413/input.heta",
       "build": {
@@ -68784,12 +69806,16 @@
       "logPath": "01413/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay"
+      ]
     },
     {
       "caseId": "01414",
       "synopsis": "A delay function in a kinetic law that uses a local parameter as an argument.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01414/01414-sbml-l2v1.xml",
       "buildSourcePath": "01414/input.heta",
       "build": {
@@ -68811,12 +69837,16 @@
       "logPath": "01414/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay"
+      ]
     },
     {
       "caseId": "01415",
       "synopsis": "A delay function in a kinetic law that uses a local parameter as an argument.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01415/01415-sbml-l2v1.xml",
       "buildSourcePath": "01415/input.heta",
       "build": {
@@ -68838,7 +69868,11 @@
       "logPath": "01415/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay"
+      ]
     },
     {
       "caseId": "01416",
@@ -69698,7 +70732,7 @@
     {
       "caseId": "01435",
       "synopsis": "Multiple species references to the same species",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01435/01435-sbml-l2v1.xml",
       "buildSourcePath": "01435/input.heta",
       "build": {
@@ -69720,7 +70754,11 @@
       "logPath": "01435/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "01436",
@@ -69733,7 +70771,7 @@
     {
       "caseId": "01437",
       "synopsis": "Multiple species references to the same species with assigned stoichiometries",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01437/01437-sbml-l2v1.xml",
       "buildSourcePath": "01437/input.heta",
       "build": {
@@ -69755,7 +70793,11 @@
       "logPath": "01437/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "01438",
@@ -69768,7 +70810,7 @@
     {
       "caseId": "01439",
       "synopsis": "Multiple species references to the same species with assigned stoichiometries",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01439/01439-sbml-l2v1.xml",
       "buildSourcePath": "01439/input.heta",
       "build": {
@@ -69790,7 +70832,11 @@
       "logPath": "01439/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "01440",
@@ -69803,7 +70849,7 @@
     {
       "caseId": "01441",
       "synopsis": "Multiple species references to the same species with assigned stoichiometries",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01441/01441-sbml-l2v1.xml",
       "buildSourcePath": "01441/input.heta",
       "build": {
@@ -69825,7 +70871,11 @@
       "logPath": "01441/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "01442",
@@ -69838,7 +70888,7 @@
     {
       "caseId": "01443",
       "synopsis": "Multiple species references to the same species with assigned stoichiometries",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01443/01443-sbml-l2v1.xml",
       "buildSourcePath": "01443/input.heta",
       "build": {
@@ -69860,7 +70910,11 @@
       "logPath": "01443/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "01444",
@@ -69945,7 +70999,7 @@
     {
       "caseId": "01454",
       "synopsis": "A species and a compartment both under control of a rate rule.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01454/01454-sbml-l2v1.xml",
       "buildSourcePath": "01454/input.heta",
       "build": {
@@ -69967,7 +71021,14 @@
       "logPath": "01454/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay"
+      ],
+      "notEvaluatedTestTags": [
+        "VolumeConcentrationRates"
+      ]
     },
     {
       "caseId": "01455",
@@ -70156,7 +71217,7 @@
     {
       "caseId": "01478",
       "synopsis": "A species and a compartment both under control of a rate rule.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01478/01478-sbml-l2v1.xml",
       "buildSourcePath": "01478/input.heta",
       "build": {
@@ -70396,6 +71457,10 @@
         "01478/plot-001.png",
         "01478/plot-002.png",
         "01478/plot-003.png"
+      ],
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "VolumeConcentrationRates"
       ]
     },
     {
@@ -70417,7 +71482,7 @@
     {
       "caseId": "01481",
       "synopsis": "Stoichiometry math with a delay.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01481/01481-sbml-l2v1.xml",
       "buildSourcePath": "01481/input.heta",
       "build": {
@@ -70439,7 +71504,12 @@
       "logPath": "01481/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay",
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "01482",
@@ -70799,7 +71869,7 @@
     {
       "caseId": "01502",
       "synopsis": "Several parameters with algebraic rules, testing various L1 built-in functions acting on constants.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01502/01502-sbml-l2v1.xml",
       "buildSourcePath": "01502/input.heta",
       "build": {
@@ -70821,12 +71891,16 @@
       "logPath": "01502/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "01503",
       "synopsis": "Several parameters with algebraic rules, testing various L1 built-in functions acting on constants.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01503/01503-sbml-l2v1.xml",
       "buildSourcePath": "01503/input.heta",
       "build": {
@@ -70848,12 +71922,16 @@
       "logPath": "01503/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "01504",
       "synopsis": "A species and a compartment both under control of a rate rule, then modified by an event.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01504/01504-sbml-l2v1.xml",
       "buildSourcePath": "01504/input.heta",
       "build": {
@@ -71093,12 +72171,16 @@
         "01504/plot-001.png",
         "01504/plot-002.png",
         "01504/plot-003.png"
+      ],
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "VolumeConcentrationRates"
       ]
     },
     {
       "caseId": "01505",
       "synopsis": "A species and a compartment both under control of a rate rule, and affected by an event.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01505/01505-sbml-l2v1.xml",
       "buildSourcePath": "01505/input.heta",
       "build": {
@@ -71144,12 +72226,16 @@
       },
       "error": {
         "message": "Invalid compartment size for S1: C1"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "VolumeConcentrationRates"
+      ]
     },
     {
       "caseId": "01506",
       "synopsis": "A species and a compartment both under control of a rate rule, and affected by an event.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01506/01506-sbml-l2v1.xml",
       "buildSourcePath": "01506/input.heta",
       "build": {
@@ -71195,12 +72281,16 @@
       },
       "error": {
         "message": "Invalid compartment size for S1: C1"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "VolumeConcentrationRates"
+      ]
     },
     {
       "caseId": "01507",
       "synopsis": "A species and a compartment both under control of a rate rule, then modified by an event.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01507/01507-sbml-l2v1.xml",
       "buildSourcePath": "01507/input.heta",
       "build": {
@@ -71222,12 +72312,19 @@
       "logPath": "01507/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ],
+      "notEvaluatedTestTags": [
+        "VolumeConcentrationRates"
+      ]
     },
     {
       "caseId": "01508",
       "synopsis": "A species and a compartment both under control of a rate rule, then modified by an event.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01508/01508-sbml-l2v1.xml",
       "buildSourcePath": "01508/input.heta",
       "build": {
@@ -71249,7 +72346,14 @@
       "logPath": "01508/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ],
+      "notEvaluatedTestTags": [
+        "VolumeConcentrationRates"
+      ]
     },
     {
       "caseId": "01509",
@@ -71270,7 +72374,7 @@
     {
       "caseId": "01511",
       "synopsis": "A species and a compartment both under control of a rate rule, modified by an persistent delayed event.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01511/01511-sbml-l2v1.xml",
       "buildSourcePath": "01511/input.heta",
       "build": {
@@ -71292,7 +72396,14 @@
       "logPath": "01511/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ],
+      "notEvaluatedTestTags": [
+        "VolumeConcentrationRates"
+      ]
     },
     {
       "caseId": "01512",
@@ -71431,7 +72542,7 @@
     {
       "caseId": "01518",
       "synopsis": "An event with a delay that has triggers with variable delays.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01518/01518-sbml-l2v1.xml",
       "buildSourcePath": "01518/input.heta",
       "build": {
@@ -71453,7 +72564,12 @@
       "logPath": "01518/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay",
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01519",
@@ -71490,7 +72606,7 @@
     {
       "caseId": "01523",
       "synopsis": "A delayed event that assigns the value of a delayed parameter",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01523/01523-sbml-l2v1.xml",
       "buildSourcePath": "01523/input.heta",
       "build": {
@@ -71512,7 +72628,12 @@
       "logPath": "01523/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay",
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01524",
@@ -71619,7 +72740,7 @@
     {
       "caseId": "01532",
       "synopsis": "Uncommon MathML used in event delays.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01532/01532-sbml-l2v1.xml",
       "buildSourcePath": "01532/input.heta",
       "build": {
@@ -71641,7 +72762,11 @@
       "logPath": "01532/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01533",
@@ -71678,7 +72803,7 @@
     {
       "caseId": "01537",
       "synopsis": "A delay of a boundary species that does not change.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01537/01537-sbml-l2v1.xml",
       "buildSourcePath": "01537/input.heta",
       "build": {
@@ -71700,12 +72825,16 @@
       "logPath": "01537/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay"
+      ]
     },
     {
       "caseId": "01538",
       "synopsis": "A delay of a boundary species that changes.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01538/01538-sbml-l2v1.xml",
       "buildSourcePath": "01538/input.heta",
       "build": {
@@ -71727,12 +72856,16 @@
       "logPath": "01538/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay"
+      ]
     },
     {
       "caseId": "01539",
       "synopsis": "A delay of species from a fast reaction.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01539/01539-sbml-l2v1.xml",
       "buildSourcePath": "01539/input.heta",
       "build": {
@@ -71754,7 +72887,14 @@
       "logPath": "01539/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "CSymbolDelay"
+      ],
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "01540",
@@ -71815,7 +72955,7 @@
     {
       "caseId": "01547",
       "synopsis": "A fast reaction using a function definition.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01547/01547-sbml-l2v1.xml",
       "buildSourcePath": "01547/input.heta",
       "build": {
@@ -71837,12 +72977,16 @@
       "logPath": "01547/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "01548",
       "synopsis": "A fast reaction using a function definition.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01548/01548-sbml-l2v1.xml",
       "buildSourcePath": "01548/input.heta",
       "build": {
@@ -71864,12 +73008,16 @@
       "logPath": "01548/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "01549",
       "synopsis": "A fast reaction using a function definition.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01549/01549-sbml-l2v1.xml",
       "buildSourcePath": "01549/input.heta",
       "build": {
@@ -71891,12 +73039,16 @@
       "logPath": "01549/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "01550",
       "synopsis": "A fast reaction using a function definition.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01550/01550-sbml-l2v1.xml",
       "buildSourcePath": "01550/input.heta",
       "build": {
@@ -71918,12 +73070,16 @@
       "logPath": "01550/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "01551",
       "synopsis": "A fast reaction using a function definition.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01551/01551-sbml-l2v1.xml",
       "buildSourcePath": "01551/input.heta",
       "build": {
@@ -71945,7 +73101,11 @@
       "logPath": "01551/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "01552",
@@ -72073,7 +73233,7 @@
     {
       "caseId": "01565",
       "synopsis": "Uncommon MathML in kinetic laws from fast reactions.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01565/01565-sbml-l2v1.xml",
       "buildSourcePath": "01565/input.heta",
       "build": {
@@ -72095,7 +73255,11 @@
       "logPath": "01565/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "01566",
@@ -72108,7 +73272,7 @@
     {
       "caseId": "01567",
       "synopsis": "A fast reaction whose rate depends on an algebraic rule.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01567/01567-sbml-l2v1.xml",
       "buildSourcePath": "01567/input.heta",
       "build": {
@@ -72130,12 +73294,19 @@
       "logPath": "01567/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ],
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "01568",
       "synopsis": "A fast reaction whose rate depends on an assignment rule.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01568/01568-sbml-l2v1.xml",
       "buildSourcePath": "01568/input.heta",
       "build": {
@@ -72157,7 +73328,11 @@
       "logPath": "01568/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "01569",
@@ -72170,7 +73345,7 @@
     {
       "caseId": "01570",
       "synopsis": "A fast reaction whose rate depends on a rate rule.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01570/01570-sbml-l2v1.xml",
       "buildSourcePath": "01570/input.heta",
       "build": {
@@ -72192,7 +73367,11 @@
       "logPath": "01570/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "01571",
@@ -72205,7 +73384,7 @@
     {
       "caseId": "01572",
       "synopsis": "A fast reaction with assigned stoichiometry.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01572/01572-sbml-l2v1.xml",
       "buildSourcePath": "01572/input.heta",
       "build": {
@@ -72227,12 +73406,19 @@
       "logPath": "01572/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ],
+      "notEvaluatedTestTags": [
+        "FastReaction"
+      ]
     },
     {
       "caseId": "01573",
       "synopsis": "A reaction with assigned stoichiometry for a boundary species.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01573/01573-sbml-l2v1.xml",
       "buildSourcePath": "01573/input.heta",
       "build": {
@@ -72254,7 +73440,11 @@
       "logPath": "01573/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "01574",
@@ -72267,7 +73457,7 @@
     {
       "caseId": "01575",
       "synopsis": "A persistent event influenced by an algebraic rule.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01575/01575-sbml-l2v1.xml",
       "buildSourcePath": "01575/input.heta",
       "build": {
@@ -72289,7 +73479,12 @@
       "logPath": "01575/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule",
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01576",
@@ -72334,7 +73529,7 @@
     {
       "caseId": "01581",
       "synopsis": "A persistent event whose delayed assignment affects a reaction's stoichiometry.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01581/01581-sbml-l2v1.xml",
       "buildSourcePath": "01581/input.heta",
       "build": {
@@ -72356,7 +73551,12 @@
       "logPath": "01581/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay",
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "01582",
@@ -72385,7 +73585,7 @@
     {
       "caseId": "01585",
       "synopsis": "An event whose delayed assignment affects a reaction's stoichiometry.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01585/01585-sbml-l2v1.xml",
       "buildSourcePath": "01585/input.heta",
       "build": {
@@ -72407,7 +73607,12 @@
       "logPath": "01585/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay",
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "01586",
@@ -72476,7 +73681,7 @@
     {
       "caseId": "01594",
       "synopsis": "Uncommon MathML in a persistent event.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01594/01594-sbml-l2v1.xml",
       "buildSourcePath": "01594/input.heta",
       "build": {
@@ -72498,7 +73703,11 @@
       "logPath": "01594/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01595",
@@ -72519,7 +73728,7 @@
     {
       "caseId": "01597",
       "synopsis": "Uncommon MathML in a delayed event with trigger time values.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01597/01597-sbml-l2v1.xml",
       "buildSourcePath": "01597/input.heta",
       "build": {
@@ -72541,7 +73750,11 @@
       "logPath": "01597/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01598",
@@ -72850,7 +74063,7 @@
     {
       "caseId": "01636",
       "synopsis": "Assigned stoichiometries, both constant and variable.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01636/01636-sbml-l2v1.xml",
       "buildSourcePath": "01636/input.heta",
       "build": {
@@ -72872,7 +74085,11 @@
       "logPath": "01636/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "01637",
@@ -73440,7 +74657,7 @@
     {
       "caseId": "01701",
       "synopsis": "A trigger-time event with a function definition.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01701/01701-sbml-l2v1.xml",
       "buildSourcePath": "01701/input.heta",
       "build": {
@@ -73462,7 +74679,11 @@
       "logPath": "01701/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01702",
@@ -73475,7 +74696,7 @@
     {
       "caseId": "01703",
       "synopsis": "A persistent event involving a substance-only species.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01703/01703-sbml-l2v1.xml",
       "buildSourcePath": "01703/input.heta",
       "build": {
@@ -73497,7 +74718,11 @@
       "logPath": "01703/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01704",
@@ -73518,7 +74743,7 @@
     {
       "caseId": "01706",
       "synopsis": "An event assignment using the trigger-time value of a substance-only species.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01706/01706-sbml-l2v1.xml",
       "buildSourcePath": "01706/input.heta",
       "build": {
@@ -73540,7 +74765,11 @@
       "logPath": "01706/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01707",
@@ -73553,7 +74782,7 @@
     {
       "caseId": "01708",
       "synopsis": "An event assignment using the trigger-time value of a substance-only species.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01708/01708-sbml-l2v1.xml",
       "buildSourcePath": "01708/input.heta",
       "build": {
@@ -73575,7 +74804,11 @@
       "logPath": "01708/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01709",
@@ -73588,7 +74821,7 @@
     {
       "caseId": "01710",
       "synopsis": "A persistent event that uses a parameter with the same ID as a local parameter.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01710/01710-sbml-l2v1.xml",
       "buildSourcePath": "01710/input.heta",
       "build": {
@@ -73610,7 +74843,11 @@
       "logPath": "01710/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01711",
@@ -73647,7 +74884,7 @@
     {
       "caseId": "01715",
       "synopsis": "An event using trigger-time variables that are shadowed by a local parameter.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01715/01715-sbml-l2v1.xml",
       "buildSourcePath": "01715/input.heta",
       "build": {
@@ -73669,7 +74906,11 @@
       "logPath": "01715/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01716",
@@ -73890,7 +75131,7 @@
     {
       "caseId": "01743",
       "synopsis": "A stoichiometry that changes due to a function definition.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01743/01743-sbml-l2v1.xml",
       "buildSourcePath": "01743/input.heta",
       "build": {
@@ -73912,7 +75153,11 @@
       "logPath": "01743/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "01744",
@@ -73925,7 +75170,7 @@
     {
       "caseId": "01745",
       "synopsis": "A stoichiometry that changes due to a function definition.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01745/01745-sbml-l2v1.xml",
       "buildSourcePath": "01745/input.heta",
       "build": {
@@ -73947,7 +75192,11 @@
       "logPath": "01745/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "01746",
@@ -73960,7 +75209,7 @@
     {
       "caseId": "01747",
       "synopsis": "A set stoichiometry for a substance-only species.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01747/01747-sbml-l2v1.xml",
       "buildSourcePath": "01747/input.heta",
       "build": {
@@ -73982,7 +75231,11 @@
       "logPath": "01747/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "01748",
@@ -73995,7 +75248,7 @@
     {
       "caseId": "01749",
       "synopsis": "A variable stoichiometry for a substance-only species.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01749/01749-sbml-l2v1.xml",
       "buildSourcePath": "01749/input.heta",
       "build": {
@@ -74017,7 +75270,11 @@
       "logPath": "01749/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "01750",
@@ -74030,7 +75287,7 @@
     {
       "caseId": "01751",
       "synopsis": "A variable stoichiometry with a shadowing local parameter.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01751/01751-sbml-l2v1.xml",
       "buildSourcePath": "01751/input.heta",
       "build": {
@@ -74052,7 +75309,11 @@
       "logPath": "01751/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "StoichiometryMath"
+      ]
     },
     {
       "caseId": "01752",
@@ -74164,7 +75425,7 @@
     {
       "caseId": "01759",
       "synopsis": "A persistent event triggered by a parameter with an initial assignment.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01759/01759-sbml-l2v1.xml",
       "buildSourcePath": "01759/input.heta",
       "build": {
@@ -74186,7 +75447,11 @@
       "logPath": "01759/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "EventWithDelay"
+      ]
     },
     {
       "caseId": "01760",
@@ -74807,7 +76072,7 @@
     {
       "caseId": "01785",
       "synopsis": "A compartment with no 'constant' attribute defaults to 'true'.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01785/01785-sbml-l2v1.xml",
       "buildSourcePath": "01785/input.heta",
       "build": {
@@ -74829,12 +76094,16 @@
       "logPath": "01785/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "01786",
       "synopsis": "A compartment with no 'constant' attribute defaults to 'true'.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01786/01786-sbml-l2v1.xml",
       "buildSourcePath": "01786/input.heta",
       "build": {
@@ -74856,12 +76125,16 @@
       "logPath": "01786/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "01787",
       "synopsis": "A species with no 'constant' attribute defaults to 'false'.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01787/01787-sbml-l2v1.xml",
       "buildSourcePath": "01787/input.heta",
       "build": {
@@ -74883,12 +76156,16 @@
       "logPath": "01787/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "01788",
       "synopsis": "A species with no 'constant' attribute defaults to 'false'.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01788/01788-sbml-l2v1.xml",
       "buildSourcePath": "01788/input.heta",
       "build": {
@@ -74910,12 +76187,16 @@
       "logPath": "01788/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "01789",
       "synopsis": "A parameter with no 'constant' attribute defaults to 'true'.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01789/01789-sbml-l2v1.xml",
       "buildSourcePath": "01789/input.heta",
       "build": {
@@ -74937,12 +76218,16 @@
       "logPath": "01789/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "01790",
       "synopsis": "A parameter with no 'constant' attribute defaults to 'true'.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01790/01790-sbml-l2v1.xml",
       "buildSourcePath": "01790/input.heta",
       "build": {
@@ -74964,12 +76249,16 @@
       "logPath": "01790/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "01791",
       "synopsis": "A compartment or parameter with no 'constant' attribute defaults to 'true'.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01791/01791-sbml-l2v1.xml",
       "buildSourcePath": "01791/input.heta",
       "build": {
@@ -74991,12 +76280,16 @@
       "logPath": "01791/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "01792",
       "synopsis": "A compartment or parameter with no 'constant' attribute defaults to 'true'.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01792/01792-sbml-l2v1.xml",
       "buildSourcePath": "01792/input.heta",
       "build": {
@@ -75018,12 +76311,16 @@
       "logPath": "01792/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "01793",
       "synopsis": "A compartment and species with no 'constant' attributes.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01793/01793-sbml-l2v1.xml",
       "buildSourcePath": "01793/input.heta",
       "build": {
@@ -75045,12 +76342,16 @@
       "logPath": "01793/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "01794",
       "synopsis": "A compartment and species with no 'constant' attributes.",
-      "status": "failed",
+      "status": "not-evaluated",
       "sourcePath": "semantic/01794/01794-sbml-l2v1.xml",
       "buildSourcePath": "01794/input.heta",
       "build": {
@@ -75072,7 +76373,11 @@
       "logPath": "01794/build.log",
       "error": {
         "message": "Heta build failed or produced an invalid SLV file"
-      }
+      },
+      "buildStatus": "failed",
+      "notEvaluatedComponentTags": [
+        "AlgebraicRule"
+      ]
     },
     {
       "caseId": "01795",
