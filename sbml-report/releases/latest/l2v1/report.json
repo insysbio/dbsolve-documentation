@@ -3,7 +3,7 @@
   "generator": {
     "type": "sbml-dbsolve-simulation",
     "packageName": "@hetalang/format-conversion-test-suite",
-    "packageVersion": "0.3.3"
+    "packageVersion": "0.3.4"
   },
   "status": "completed-with-errors",
   "startedAt": "2026-12-18T20:16:09.811Z",
