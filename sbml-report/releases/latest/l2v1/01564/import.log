@@ -1,0 +1,165 @@
+stdout:
+Imported SBML Level 2 Version 1. SLV: Y:\format-conversion-test-suite\results\dbsolve-simulation\01564\model.slv
+
+stderr:
+Reaction N1: J0, (null) 
+  -> S0
+Reaction N2: J1, (null) 
+  -> S1
+Reaction N3: J2, (null) 
+  -> S2
+Reaction N4: J3, (null) 
+  -> S3
+Reaction N5: J4, (null) 
+  -> S4
+Reaction N6: J5, (null) 
+  -> S5
+Reaction N7: J6, (null) 
+  -> S6
+Reaction N8: J7, (null) 
+  -> S7
+Reaction N9: J8, (null) 
+  -> S8
+Reaction N10: J9, (null) 
+  -> S9
+Reaction N11: J10, (null) 
+  -> S10
+Reaction N12: J11, (null) 
+  -> S11
+Reaction N13: J12, (null) 
+  -> S12
+Reaction N14: J13, (null) 
+  -> S13
+Reaction N15: J14, (null) 
+  -> S14
+Reaction N16: J15, (null) 
+  -> S15
+Reaction N17: J16, (null) 
+  -> S16
+Reaction N18: J17, (null) 
+  -> S17
+Reaction N19: J18, (null) 
+  -> S18
+Reaction N20: J19, (null) 
+  -> S19
+Reaction N21: J20, (null) 
+  -> S20
+Reaction N22: J21, (null) 
+  -> S21
+Reaction N23: J22, (null) 
+  -> S22
+Reaction N24: J23, (null) 
+  -> S23
+Reaction N25: J24, (null) 
+  -> S24
+Reaction N26: J25, (null) 
+  -> S25
+Reaction N27: J26, (null) 
+  -> S26
+Reaction N28: J27, (null) 
+  -> S27
+Reaction N29: J28, (null) 
+  -> S28
+Reaction N30: J29, (null) 
+  -> S29
+Reaction N31: J30, (null) 
+  -> S30
+Reaction N32: J31, (null) 
+  -> S31
+Reaction N33: J32, (null) 
+  -> S32
+Reaction N34: J33, (null) 
+  -> S33
+Reaction N35: J34, (null) 
+  -> S34
+Reaction N36: J35, (null) 
+  -> S35
+Reaction N37: J36, (null) 
+  -> S36
+Reaction N38: J37, (null) 
+  -> S37
+Reaction N39: J38, (null) 
+  -> S38
+Reaction N40: J39, (null) 
+  -> S39
+Reaction N41: J40, (null) 
+  -> S40
+Reaction N42: J41, (null) 
+  -> S41
+Reaction N43: J42, (null) 
+  -> S42
+Reaction N44: J43, (null) 
+  -> S43
+Reaction N45: J44, (null) 
+  -> S44
+Reaction N46: J45, (null) 
+  -> S45
+Reaction N47: J46, (null) 
+  -> S46
+Reaction N48: J47, (null) 
+  -> S47
+Reaction N49: J48, (null) 
+  -> S48
+Reaction N50: J49, (null) 
+  -> S49
+Reaction N51: J50, (null) 
+  -> S50
+Reaction N52: J51, (null) 
+  -> S51
+
+Rate Constants
+After model analysis
+//! Initial concentrations
+S0=0.000000e+00;
+S1=0.000000e+00;
+S2=0.000000e+00;
+S3=0.000000e+00;
+S4=0.000000e+00;
+S5=0.000000e+00;
+S6=0.000000e+00;
+S7=0.000000e+00;
+S8=0.000000e+00;
+S9=0.000000e+00;
+S10=0.000000e+00;
+S11=0.000000e+00;
+S12=0.000000e+00;
+S13=0.000000e+00;
+S14=0.000000e+00;
+S15=0.000000e+00;
+S16=0.000000e+00;
+S17=0.000000e+00;
+S18=0.000000e+00;
+S19=0.000000e+00;
+S20=0.000000e+00;
+S21=0.000000e+00;
+S22=0.000000e+00;
+S23=0.000000e+00;
+S24=0.000000e+00;
+S25=0.000000e+00;
+S26=0.000000e+00;
+S27=0.000000e+00;
+S28=0.000000e+00;
+S29=0.000000e+00;
+S30=0.000000e+00;
+S31=0.000000e+00;
+S32=0.000000e+00;
+S33=0.000000e+00;
+S34=0.000000e+00;
+S35=0.000000e+00;
+S36=0.000000e+00;
+S37=0.000000e+00;
+S38=0.000000e+00;
+S39=0.000000e+00;
+S40=0.000000e+00;
+S41=0.000000e+00;
+S42=0.000000e+00;
+S43=0.000000e+00;
+S44=0.000000e+00;
+S45=0.000000e+00;
+S46=0.000000e+00;
+S47=0.000000e+00;
+S48=0.000000e+00;
+S49=0.000000e+00;
+S50=0.000000e+00;
+S51=0.000000e+00;
+

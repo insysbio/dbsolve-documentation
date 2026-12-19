@@ -1,0 +1,14 @@
+stdout:
+
+stderr:
+Stopped (exit 4): DBSolve exceeded the 180-second worker timeout.
+Starting worker
+Opening shared memory
+Shared memory opened
+Application initialized
+Style initialized; creating main form
+Main form created
+Forms created
+Loading bl.slv
+Importing SBML L2V1
+

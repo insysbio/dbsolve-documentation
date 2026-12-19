@@ -1,0 +1,102 @@
+stdout:
+
+stderr:
+Reaction N1: reaction1, (null) 
+ S1 -> S3
+Reaction N2: reaction2, (null) 
+ S3 -> S1
+
+Rate Constants
+Total Pools 3
+The Matrix 
+1  0  1  0  
+0  0  0  1  
+0  1  0  0  
+Check Pool 1
+Check Pool 2
+Check Pool 3
+The Matrix 
+1  0  1  0  
+0  0  0  1  
+0  1  0  0  
+Check Pool 1
+Check Pool 2
+Check Pool 3
+The Matrix 
+1  0  1  0  
+0  0  0  1  
+0  1  0  0  
+Check Pool 1
+Check Pool 2
+Check Pool 3
+The Matrix 
+1  0  1  0  
+0  0  0  1  
+0  1  0  0  
+Check Pool 1
+Check Pool 2
+Check Pool 3
+The Matrix 
+1  0  1  0  
+0  0  0  1  
+0  1  0  0  
+Check Pool 1
+Check Pool 2
+Check Pool 3
+The Matrix 
+1  0  1  0  
+0  0  0  1  
+0  1  0  0  
+Check Pool 1
+Check Pool 2
+Check Pool 3
+The Matrix 
+1  0  1  0  
+0  0  0  1  
+0  1  0  0  
+Check Pool 1
+Check Pool 2
+Check Pool 3
+The Matrix 
+1  0  1  0  
+0  0  0  1  
+0  1  0  0  
+Check Pool 1
+Check Pool 2
+Check Pool 3
+The Matrix 
+1  0  1  0  
+0  0  0  1  
+0  1  0  0  
+Check Pool 1
+Check Pool 2
+Check Pool 3
+The Matrix 
+1  0  1  0  
+0  0  0  1  
+0  1  0  0  
+Check Pool 1
+Check Pool 2
+Check Pool 3
+S3=-S1+Pool[1];//=2.000000e-05
+S4=Pool[2];//=1.500000e-05
+S2=Pool[3];//=1.500000e-05
+After model analysis
+//! Initial concentrations
+S1=0.000000e+00;
+S2=0.000000e+00;
+S3=0.000000e+00;
+S4=0.000000e+00;
+
+Stopped (exit 1): DBSolve worker failed (worker exit 1).
+Starting worker
+Opening shared memory
+Shared memory opened
+Application initialized
+Style initialized; creating main form
+Main form created
+Forms created
+Loading bl.slv
+Importing SBML L2V1
+Access violation at address 00007FFB739A0368 in module 'LIBSBML.DLL'. Read of address FFFFFFFFFFFFFFFF
+

@@ -1,0 +1,94 @@
+stdout:
+Imported SBML Level 2 Version 1. SLV: Y:\format-conversion-test-suite\results\dbsolve-simulation\00324\model.slv
+
+stderr:
+Reaction N1: reaction1, (null) 
+ S1 + S2 -> S3
+Reaction N2: reaction2, (null) 
+ S3 -> S1 + S2
+
+Rate Constants
+Total Pools 3
+The Matrix 
+1  0  1  0  
+0  0  0  1  
+-1  1  0  0  
+Check Pool 1
+Check Pool 2
+Check Pool 3
+Negative element was found 1
+Element 1 in pool 1 found 
+Sum pools 3 pool 1 
+The Matrix 
+1  0  1  0  
+0  0  0  1  
+0  1  1  0  
+Check Pool 1
+Check Pool 2
+Check Pool 3
+The Matrix 
+1  0  1  0  
+0  0  0  1  
+0  1  1  0  
+Check Pool 1
+Check Pool 2
+Check Pool 3
+The Matrix 
+1  0  1  0  
+0  0  0  1  
+0  1  1  0  
+Check Pool 1
+Check Pool 2
+Check Pool 3
+The Matrix 
+1  0  1  0  
+0  0  0  1  
+0  1  1  0  
+Check Pool 1
+Check Pool 2
+Check Pool 3
+The Matrix 
+1  0  1  0  
+0  0  0  1  
+0  1  1  0  
+Check Pool 1
+Check Pool 2
+Check Pool 3
+The Matrix 
+1  0  1  0  
+0  0  0  1  
+0  1  1  0  
+Check Pool 1
+Check Pool 2
+Check Pool 3
+The Matrix 
+1  0  1  0  
+0  0  0  1  
+0  1  1  0  
+Check Pool 1
+Check Pool 2
+Check Pool 3
+The Matrix 
+1  0  1  0  
+0  0  0  1  
+0  1  1  0  
+Check Pool 1
+Check Pool 2
+Check Pool 3
+The Matrix 
+1  0  1  0  
+0  0  0  1  
+0  1  1  0  
+Check Pool 1
+Check Pool 2
+Check Pool 3
+S3=-S1+Pool[1];//=5.500000e-02
+S4=Pool[2];//=1.000000e-02
+S2=-S3+Pool[3];//=6.000000e-02
+After model analysis
+//! Initial concentrations
+S1=0.000000e+00;
+S2=0.000000e+00;
+S3=0.000000e+00;
+S4=0.000000e+00;
+

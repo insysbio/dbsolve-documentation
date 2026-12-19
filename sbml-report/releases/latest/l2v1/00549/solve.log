@@ -1,0 +1,44 @@
+stdout:
+Completed ODE simulation to t=20. Report: Y:\format-conversion-test-suite\results\dbsolve-simulation\00549\simulation.tsv
+
+stderr:
+SLV file has been read successfully
+
+ODE settings: accuracy=1e-10, end=20, initial-step=0.001, events=off, file-output=on, selected-variables=6, output-interval=0.4
+Time Limit=        20
+ EPS Relative=     1e-10
+ EPS Absolute=     1e-10
+ Initial Step=     0.001
+ Method =Stiff BDF, chord iterations, full jac
+ Initial Point
+//! initials:date:2026-12-18 time:11:10:42 PM
+X0=1.000000e+00;
+X1=0.000000e+00;
+T=0.000000e+00;
+S1=0.000000e+00;
+//! initials:date:2026-12-18 time:11:10:42 PM
+Initial RHS
+//! initials RHS:date:2026-12-18 time:11:10:42 PM
+F[1]=0.000000e+00;//X0
+F[2]=0.000000e+00;//X1
+F[3]=1.000000e-01;//T
+F[4]=0.000000e+00;//S1
+//! initials RHS:date:2026-12-18 time:11:10:42 PM
+V[1]=0.000000
+V[2]=0.000000
+ fcn= 13  jac= 2  step= 4
+Last Point
+X0=1.000000e+00;
+X1=0.000000e+00;
+T=2.000000e+00;
+S1=0.000000e+00;
+Last RHS
+F[1]=0.000000e+00;//X0
+F[2]=0.000000e+00;//X1
+F[3]=1.000000e-01;//T
+F[4]=0.000000e+00;//S1
+V[1]=0.000000e+00
+V[2]=0.000000e+00
+reaction1=1.000000e-01
+reaction2=0.000000e+00
+
