@@ -1,0 +1,20 @@
+stdout:
+
+stderr:
+
+Rate Constants
+After model analysis
+//! Initial concentrations
+
+Stopped (exit 1): DBSolve worker failed (worker exit 1).
+Starting worker
+Opening shared memory
+Shared memory opened
+Application initialized
+Style initialized; creating main form
+Main form created
+Forms created
+Loading bl.slv
+Importing SBML L2V1
+Access violation at address 00007FFB739A0368 in module 'LIBSBML.DLL'. Read of address FFFFFFFFFFFFFFFF
+

@@ -1,0 +1,21 @@
+stdout:
+Imported SBML Level 2 Version 1. SLV: Y:\format-conversion-test-suite\results\dbsolve-simulation\00895\model.slv
+
+stderr:
+Reaction N1: reaction1, (null) 
+ S1 -> S2
+Reaction N2: reaction2, (null) 
+ 2S2 -> S3
+Reaction N3: reaction3, (null) 
+ S3 -> S4
+
+Rate Constants
+Total Pools 1
+S4=-0.5000*S1-0.5000*S2-S3+Pool[1];//=5.000000e-03
+After model analysis
+//! Initial concentrations
+S1=0.000000e+00;
+S2=0.000000e+00;
+S3=0.000000e+00;
+S4=0.000000e+00;
+

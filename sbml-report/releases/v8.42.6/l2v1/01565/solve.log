@@ -1,0 +1,17 @@
+stdout:
+
+stderr:
+SLV file has been read successfully
+
+Stopped (exit 1): DBSolve worker failed (worker exit 1).
+Starting worker
+Opening shared memory
+Shared memory opened
+Application initialized
+Style initialized; creating main form
+Main form created
+Forms created
+Reading SLV
+SLV loaded
+Invalid initial values or RHS.
+

@@ -1,0 +1,12 @@
+stdout:
+Imported SBML Level 2 Version 1. SLV: Y:\format-conversion-test-suite\results\dbsolve-simulation\01806\model.slv
+
+stderr:
+
+Rate Constants
+After model analysis
+//! Initial concentrations
+spec=0.000000e+00;
+Spec=0.000000e+00;
+sPeC=0.000000e+00;
+

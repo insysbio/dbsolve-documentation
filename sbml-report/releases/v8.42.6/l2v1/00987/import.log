@@ -1,0 +1,29 @@
+stdout:
+
+stderr:
+Reaction N1: fast, (null) 
+ A -> B
+Reaction N2: slow, (null) 
+ B -> C
+
+Rate Constants
+Total Pools 1
+C=-A-B+Pool[1];//=1.000000e+00
+After model analysis
+//! Initial concentrations
+A=0.000000e+00;
+B=0.000000e+00;
+C=0.000000e+00;
+
+Stopped (exit 1): DBSolve worker failed (worker exit 1).
+Starting worker
+Opening shared memory
+Shared memory opened
+Application initialized
+Style initialized; creating main form
+Main form created
+Forms created
+Loading bl.slv
+Importing SBML L2V1
+Access violation at address 00007FFB739A0368 in module 'LIBSBML.DLL'. Read of address FFFFFFFFFFFFFFFF
+
