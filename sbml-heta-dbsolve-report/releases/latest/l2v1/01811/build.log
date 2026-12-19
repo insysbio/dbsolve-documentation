@@ -1,0 +1,13 @@
+[info]	No declaration file, running with defaults...
+[info]	Heta compiler v0.12.4 is initialized for the platform "undefined"
+[info]	Reading module of type "heta" from file "results\heta-dbsolve-l2v1-first\01811\input.heta"...
+[info]	Reading module of type "sbml" from file "cases\semantic\01811\01811-sbml-l2v1.xml"...
+[error]	d Some of properties do not satisfy requirements for class "Record"
+    1. /assignments/start_ must be string
+    2. /assignments/start_ should be a string, number or null.
+[info]	Platform hash: 139a6927190f4f9bba1fa242c924b71e19b0c374d18496575bf98bbb756caddb
+[info]	Setting references in elements, total length 102
+[error]	Record "d" requires a "start_" or "ode_" assignment in a concrete namespace.
+[info]	Checking for circular references in Records.
+[warn]	Units checking and export were skipped because of errors in compilation.
+[error]	Compilation finished with ERRORS!

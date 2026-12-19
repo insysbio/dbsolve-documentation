@@ -1,0 +1,44 @@
+stdout:
+Completed ODE simulation to t=0.5. Report: Y:\format-conversion-test-suite\results\heta-dbsolve-l2v1-first\01013\simulation.tsv
+
+stderr:
+SLV file has been read successfully
+
+ODE settings: accuracy=1e-10, end=0.5, initial-step=0.001, events=on, file-output=on, selected-variables=5, output-interval=0.01
+Time Limit=       0.5
+ EPS Relative=     1e-10
+ EPS Absolute=     1e-10
+ Initial Step=     0.001
+ Method =Stiff BDF, chord iterations, full jac
+ Initial Point
+//! initials:date:2026-12-19 time:1:41:58 PM
+S1_shift__=0.000000e+00;
+S2_shift__=0.000000e+00;
+S3_shift__=0.000000e+00;
+S4_shift__=0.000000e+00;
+//! initials:date:2026-12-19 time:1:41:58 PM
+Initial RHS
+//! initials RHS:date:2026-12-19 time:1:41:58 PM
+F[1]=-8.300000e-02;//S1_shift__
+F[2]=-8.300000e-02;//S2_shift__
+F[3]=8.300000e-02;//S3_shift__
+F[4]=8.300000e-02;//S4_shift__
+//! initials RHS:date:2026-12-19 time:1:41:58 PM
+V[1]=0.000000
+V[2]=0.000000
+ fcn= 193  jac= 14  step= 120
+Last Point
+S1_shift__=-3.240771e-03;
+S2_shift__=-3.240771e-03;
+S3_shift__=3.240771e-03;
+S4_shift__=3.240771e-03;
+Last RHS
+F[1]=-2.697501e-07;//S1_shift__
+F[2]=-2.697501e-07;//S2_shift__
+F[3]=2.697501e-07;//S3_shift__
+F[4]=2.697501e-07;//S4_shift__
+V[1]=0.000000e+00
+V[2]=0.000000e+00
+reaction1=4.927966e-02
+reaction2=4.927939e-02
+

@@ -1,0 +1,14 @@
+[info]	No declaration file, running with defaults...
+[info]	Heta compiler v0.12.4 is initialized for the platform "undefined"
+[info]	Reading module of type "heta" from file "results\heta-dbsolve-l2v1-first\00328\input.heta"...
+[info]	Reading module of type "sbml" from file "cases\semantic\00328\00328-sbml-l2v1.xml"...
+[warn]	SBML <rateRule variable="S3"> for concentration species "S3" was imported as Process "S3_proc". Simulation results may be incorrect if compartment "compartment" changes size.
+[warn]	SBML <rateRule variable="S4"> for concentration species "S4" was imported as Process "S4_proc". Simulation results may be incorrect if compartment "compartment" changes size.
+[info]	Platform hash: d281af61016e58fa646d836fe551d1189ed6a4f4f002ae233698c995255e4644
+[info]	Setting references in elements, total length 105
+[info]	Checking for circular references in Records.
+[warn]	Units checking skipped. To turn it on set "unitsCheck: true" in declaration.
+[info]	Checking unit's terms.
+[info]	Start exporting to files, total: 1.
+[info]	Exporting to "results\heta-dbsolve-l2v1-first\00328\dbsolve" of format "dbsolve"...
+[info]	Compilation finished with SUCCESS!
