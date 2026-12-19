@@ -1,0 +1,2317 @@
+DBSolve Optimum 2020 (new parser) 1 Jul 2006
+SLV26.00*
+Number of rows in matrix (Number of activities) #0
+Number of cols in matrix (Number of compounds) #0
+Initial System dimension #0
+Selected Variable(Always TIME for ODE) #3
+Maximum Value of the Selected Variable #1.000000e+02
+Minimum Value of the Selected Variable #0.000000e+00
+Initial Step #1.000000e-03
+Method Accuracy #1.000000e-05
+Maximum Number of Method Steps #10000
+1st Variale for plotting   #t
+2nd Variable for plotting: #
+1st Value Maximum for plotting #1.000000e+02
+1st Value Minimum for plotting #0.000000e+00
+2nd Value Maximum for plotting #1.000000e+00
+2nd Value Minimum for plotting #0.000000e+00
+Distance between Plotting points #1.000000e+02
+Step for Numerical derivation #1.000000e-05
+(Internal) DbsolveStep WWW Demo #2122
+Elementary Constant #1
+FileOutput #0
+TextOutput #1
+DrawOutput #1
+TransferLast #0
+Stoichiometric Matrix
+#0 0 0.0
+&
+Elementary Constants
+#1.944853e+00  1.931480e+00  1.147163e+00  1.263037e+00
+Initial concentrations
+#1.657051e+00  1.926045e+00  1.153910e+00
+Initial Stiffness
+#0.000000e+00 0.000000e+00 0.000000e+00
+Initial Family Steps
+#1.000000e+00  1.000000e+00  1.000000e+00
+Number of fitting parameters (Old Income Flux Constant Number)
+#0
+Number of scan parameters
+#0
+ABsolute Fitting
+#1
+Variables for FileOutput
+#t   #####
+Variables for FileOutputOn
+# #####
+(Internal) Temporary Print Option
+#0
+LeastFitting
+#1
+Output File Name
+#output.txt
+Experimental Data File Name
+#pw.dat
+Right Hand Sides &&
+Initial Values &&
+Comments Or Selkov DB record
+#
+
+#
+
+#
+
+#dbs#
+The Number of Active P[i] for fitting
+#0
+Relative step
+#1.000000e-01
+Tolerance for fitting sens
+#1.000000e-03
+Tolerance for fitting
+#1.000000e-05
+Step for fitting
+#1.000000e-03
+Indexes of P[i] for fitting
+#
+Minimum for fitting
+#
+Maximum for fitting
+#
+Step for fitting
+#
+IsLog flag for fitting
+#
+Use Implicit Solving Method  Flag
+#0
+Use Experimental Data Flag
+#1
+The Number of Active P[i] for scan
+#0
+Minimum for param scan
+#
+Maximum for param scan
+#
+Divisions for param scan
+#
+Iterations for param scan
+#
+Pathway Name
+#Name_of_the_process
+Chart file Name
+#tmp.bmp
+Compound index
+#0.000000e+00  0.000000e+00  0.000000e+00
+Compound Location
+#0.000000e+00  0.000000e+00  0.000000e+00
+EC code index
+#0.000000e+00  0.000000e+00
+Enzyme location
+#0.000000e+00  0.000000e+00
+Compound concentration
+#0.000000e+00  0.000000e+00  0.000000e+00
+Enzyme Concentrations
+#0.000000e+00  0.000000e+00
+Indexes of Mechanisms
+#0  0
+Cleland Indexes 1->A 2->B 3->C -1->P -2->Q
+#0 0 0
+Elementary constants
+Kinetic constants
+X Concentration
+#0.000000e+00  0.000000e+00  0.000000e+00
+Organism Indexes(only for Enzymes)
+#0 0
+>Tigr_Sequence_IDs
+>E.coli_Ids
+>Similarity_Comment_IDs
+#0 0
+FamilyOption
+#0
+FamilyTimes
+#1
+FamilyStep
+#1.000000e+00
+Title for X Axes
+#0
+Title for Y Axes
+#0
+Use ODE's Solver Flag for fitting
+#1
+Use Sensitivity coefficients
+#0
+Type of the bifurcation curve
+#0
+Indices of Active bifurcation parameters
+#1 0
+Minimum for Active bifurcation parameters
+#0.000000e+00 0.000000e+00
+Maximum for Active bifurcation parameters
+#1.000000e+02 1.000000e+02
+Initial Steps for Active bifurcation parameters
+#1.000000e+00 0.000000e+00
+Use Linlbf Solver Flag for fitting
+#0
+Redraw Plot Window
+#0
+Variable for Family
+#k1
+Sign for Family
+#+
+Initial  for Family
+#1.000000e+00
+Implicit Algebraic System Dimension
+#3
+Implicit Selected Variable
+#3
+Implicit Selected Variable Min
+#0.000000e+00
+Implicit Selected Variable Max
+#1.000000e+01
+Implicit Steps Number
+#10000
+Implicit Initial Step
+#1.000000
+Implicit Tolerance
+#1.000000e-03
+Explicit Selected Variable
+#5
+Explicit Selected Variable Min
+#-1.000000e+02
+Explicit Selected Variable Max
+#1.000000e+02
+Explicit Initial Step
+#1.000000
+Bifurcation Algebraic System Dimension
+#0
+Bifurcation Selected Variable
+#4
+Bifurcation Selected Variable Min
+#-1.000000e+01
+Bifurcation Selected Variable Max
+#1.000000e+01
+Bifurcation Steps Number
+#1
+Bifurcation Initial Step
+#0.100000
+Bifurcation Tolerance
+#1.000000e-03
+ODE 1st Variale for plotting  #t
+ODE 2nd Variable for plotting #
+ODE 1st Value Maximum for plotting #0.000000e+00
+ODE 1st Value Minimum for plotting #0.000000e+00
+ODE 2nd Value Maximum for plotting #0.000000e+00
+ODE 2nd Value Minimum for plotting #0.000000e+00
+ODE Title for X Axes
+#Time
+ODE Title for Y Axes
+#
+BET 1st Variale for plotting  #k1
+BET 2nd Variable for plotting #
+BET 1st Value Maximum for plotting #0.000000e+00
+BET 1st Value Minimum for plotting #0.000000e+00
+BET 2nd Value Maximum for plotting #0.000000e+00
+BET 2nd Value Minimum for plotting #0.000000e+00
+BET Title for X Axes
+#k1
+BET Title for Y Axes
+#
+ALG 1st Variale for plotting  #k1
+ALG 2nd Variable for plotting #F[1]
+ALG 1st Value Maximum for plotting #0.000000e+00
+ALG 1st Value Minimum for plotting #0.000000e+00
+ALG 2nd Value Maximum for plotting #0.000000e+00
+ALG 2nd Value Minimum for plotting #0.000000e+00
+ALG Title for X Axes
+#k1
+ALG Title for Y Axes
+#F[1]
+BIF 1st Variale for plotting  #k1
+BIF 2nd Variable for plotting #k2
+BIF 1st Value Maximum for plotting #0.000000e+00
+BIF 1st Value Minimum for plotting #0.000000e+00
+BIF 2nd Value Maximum for plotting #0.000000e+00
+BIF 2nd Value Minimum for plotting #0.000000e+00
+BIF Title for X Axes
+#k1
+BIF Title for Y Axes
+#k2
+FIT 1st Variale for plotting  #fitterIteration
+FIT 2nd Variable for plotting #F[0]
+FIT 1st Value Maximum for plotting #0.000000e+00
+FIT 1st Value Minimum for plotting #0.000000e+00
+FIT 2nd Value Maximum for plotting #0.000000e+00
+FIT 2nd Value Minimum for plotting #0.000000e+00
+FIT Title for X Axes
+#fitterIteration
+FIT Title for Y Axes
+#F[0]
+>Reaction Names
+>Compound Names
+>Mechanism Rate Low expression -Kinetic or Elementary constants
+#0 0
+>Mechanism  Rate (Fast)
+#0 0
+>Parameters for Fitting
+>Parameters for Scan
+>Parameters for Bifurcation
+>Parameters for Implicit
+>Parameters for Explicit
+Z axis ODE#
+Z axis BET#
+Z axis ALG#
+Z axis BIF#
+Z axis FIT#
+>Parameters for Sensitivity
+>Compound Selkov Names
+>Selkov Location
+>Selkov ReactionName
+Metabolic Regulation ReactionName
+#0 0
+Metabolic Regulation CompoundName
+MetabolicRegulation
+#0 0 0
+Operon Name Operon
+#0 0
+Gene Name Operon
+Operon Structure
+#0 0 0
+GeneticNetwork InteractionName
+#0 0
+GeneticNetwork GeneProductName
+Genetic Network
+#0 0 0
+Interaction ProcessName
+#0 0
+Interaction GeneProductName
+InteractionNetwork
+#0 0 0
+<Interaction Regulation ProcessName
+#0 0
+<Interaction Regulation GeneProductName
+<InteractionRegulation
+#0 0 0
+<PATH->ReverseReactionID
+#0 0
+<PATH->ExternalFluxID
+#0 0
+<PATH->Type
+#0 0 0
+<PON->Type
+#
+<PIN->Type
+#
+<Metabolic model Dimension
+#0 0
+<Total Cellular Model Dimension
+#0 0
+<Total Cellular Process Names
+<Total Entity Names
+<Index Link to metabolic
+#
+<Index Link to genetic
+#
+<Index Link to protein
+#
+<Total Network Matrix
+#0 0 0
+<Total Regulation Network
+#0 0 0
+<E Index Total
+#
+<P Index Total
+#
+<E Index Metabolic
+#0 0 0
+<P Index Metabolic
+#0 0
+<E Index Genetic
+#
+<P Index Genetic
+#
+<E Index Protein
+#
+<P Index Protein
+#
+<M Reaction Laws
+<P Use User's mechanisms
+#0 0
+
+<POOLS 0
+#
+
+#
+
+<POOLS 1
+#
+
+#
+
+<POOLS 2
+#
+
+#
+
+<POOLS 3
+#
+
+#
+
+<RHS 0
+#
+
+#
+
+<RHS 1
+#
+/*
+  This code is automatically generated by Heta compiler
+*/
+//! Pools
+// Pools are never generated by Heta compiler
+
+//! Initialization at start_
+if(t == 0){
+    // initialization of TimeScales
+    // initialization of Records
+    P0 = 0;
+    P1 = 0;
+    P2 = 0;
+    P3 = 0;
+    P4 = 0;
+    P5 = 0;
+    P6 = 0;
+    P7 = 0;
+    P8 = 0;
+    P9 = 0;
+    P10 = 0;
+    P11 = 0;
+    P12 = 0;
+    P13 = 0;
+    P14 = 0;
+    P15 = 0;
+    P16 = 0;
+    P17 = 0;
+    P18 = 0;
+    P19 = 0;
+    P20 = 0;
+    P21 = 0;
+    P22 = 0;
+    P23 = 0;
+    P24 = 0;
+    P25 = 0;
+    P26 = 0;
+    P27 = 0;
+    P28 = 0;
+    P29 = 0;
+    P30 = 0;
+    P31 = 0;
+    P32 = 0;
+    P33 = 0;
+    P34 = 0;
+    P35 = 0;
+    P36 = 0;
+    P37 = 0;
+    P38 = 0;
+    P39 = 0;
+    P40 = 0;
+    P41 = 0;
+    P42 = 0;
+    P43 = 0;
+    P44 = 0;
+    P45 = 0;
+    P46 = 0;
+    P47 = 0;
+    P48 = 0;
+    P49 = 0;
+    P50 = 0;
+    P51 = 0;
+    P52 = 0;
+    // calculate offsets for dynamic
+    // calculate amount from concentrations
+    // triggers, inverted atStart property
+    E0__pull__ = 1;
+    E1__pull__ = 1;
+    E2__pull__ = 1;
+    E3__pull__ = 1;
+    E4__pull__ = 1;
+    E5__pull__ = 1;
+    E6__pull__ = 1;
+    E7__pull__ = 1;
+    E8__pull__ = 1;
+    E9__pull__ = 1;
+    E10__pull__ = 1;
+    E11__pull__ = 1;
+    E12__pull__ = 1;
+    E13__pull__ = 1;
+    E14__pull__ = 1;
+    E15__pull__ = 1;
+    E16__pull__ = 1;
+    E17__pull__ = 1;
+    E18__pull__ = 1;
+    E19__pull__ = 1;
+    E20__pull__ = 1;
+    E21__pull__ = 1;
+    E22__pull__ = 1;
+    E23__pull__ = 1;
+    E24__pull__ = 1;
+    E25__pull__ = 1;
+    E26__pull__ = 1;
+    E27__pull__ = 1;
+    E28__pull__ = 1;
+    E29__pull__ = 1;
+    E30__pull__ = 1;
+    E31__pull__ = 1;
+    E32__pull__ = 1;
+    E33__pull__ = 1;
+    E34__pull__ = 1;
+    E35__pull__ = 1;
+    E36__pull__ = 1;
+    E37__pull__ = 1;
+    E38__pull__ = 1;
+    E39__pull__ = 1;
+    E40__pull__ = 1;
+    E41__pull__ = 1;
+    E42__pull__ = 1;
+    E43__pull__ = 1;
+    E44__pull__ = 1;
+    E45__pull__ = 1;
+    E46__pull__ = 1;
+    E47__pull__ = 1;
+    E48__pull__ = 1;
+    E49__pull__ = 1;
+    E50__pull__ = 1;
+    E51__pull__ = 1;
+    E52__pull__ = 1;
+    Ep0__pull__ = 1;
+    Ep1__pull__ = 1;
+    Ep2__pull__ = 1;
+    Ep3__pull__ = 1;
+    Ep4__pull__ = 1;
+    Ep5__pull__ = 1;
+    Ep6__pull__ = 1;
+    Ep7__pull__ = 1;
+    Ep8__pull__ = 1;
+    Ep9__pull__ = 1;
+    Ep10__pull__ = 1;
+    Ep11__pull__ = 1;
+    Ep12__pull__ = 1;
+    Ep13__pull__ = 1;
+    Ep14__pull__ = 1;
+    Ep15__pull__ = 1;
+    Ep16__pull__ = 1;
+    Ep17__pull__ = 1;
+    Ep18__pull__ = 1;
+    Ep19__pull__ = 1;
+    Ep20__pull__ = 1;
+    Ep21__pull__ = 1;
+    Ep22__pull__ = 1;
+    Ep23__pull__ = 1;
+    Ep24__pull__ = 1;
+    Ep25__pull__ = 1;
+    Ep26__pull__ = 1;
+    Ep27__pull__ = 1;
+    Ep28__pull__ = 1;
+    Ep29__pull__ = 1;
+    Ep30__pull__ = 1;
+    Ep31__pull__ = 1;
+    Ep32__pull__ = 1;
+    Ep33__pull__ = 1;
+    Ep34__pull__ = 1;
+    Ep35__pull__ = 1;
+    Ep36__pull__ = 1;
+    Ep37__pull__ = 1;
+    Ep38__pull__ = 1;
+    Ep39__pull__ = 1;
+    Ep40__pull__ = 1;
+    Ep41__pull__ = 1;
+    Ep42__pull__ = 1;
+    Ep43__pull__ = 1;
+    Ep44__pull__ = 1;
+    Ep45__pull__ = 1;
+    Ep46__pull__ = 1;
+    Ep47__pull__ = 1;
+    Ep48__pull__ = 1;
+    Ep49__pull__ = 1;
+    Ep50__pull__ = 1;
+    Ep51__pull__ = 1;
+    Ep52__pull__ = 1;
+}else{}
+
+//! Calculation of ode_ part, count: 53
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//! Differential equations, count: 0
+
+
+//! Discrete events
+if(E0_ > 0){
+if(t > 1.5){
+  if(E0__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E0__next_1__ = 2;
+    P0 = E0__next_1__;
+    E0__pull__ = 1;
+  }else{}
+}else{
+  E0__pull__ = 0;
+}
+}else{}
+if(E1_ > 0){
+if(t > 1.5){
+  if(E1__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E1__next_1__ = 2;
+    P1 = E1__next_1__;
+    E1__pull__ = 1;
+  }else{}
+}else{
+  E1__pull__ = 0;
+}
+}else{}
+if(E2_ > 0){
+if(t > 1.5){
+  if(E2__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E2__next_1__ = 2;
+    P2 = E2__next_1__;
+    E2__pull__ = 1;
+  }else{}
+}else{
+  E2__pull__ = 0;
+}
+}else{}
+if(E3_ > 0){
+if(t > 1.5){
+  if(E3__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E3__next_1__ = 2;
+    P3 = E3__next_1__;
+    E3__pull__ = 1;
+  }else{}
+}else{
+  E3__pull__ = 0;
+}
+}else{}
+if(E4_ > 0){
+if(t > 1.5){
+  if(E4__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E4__next_1__ = 2;
+    P4 = E4__next_1__;
+    E4__pull__ = 1;
+  }else{}
+}else{
+  E4__pull__ = 0;
+}
+}else{}
+if(E5_ > 0){
+if(t > 1.5){
+  if(E5__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E5__next_1__ = 2;
+    P5 = E5__next_1__;
+    E5__pull__ = 1;
+  }else{}
+}else{
+  E5__pull__ = 0;
+}
+}else{}
+if(E6_ > 0){
+if(t > 1.5){
+  if(E6__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E6__next_1__ = 2;
+    P6 = E6__next_1__;
+    E6__pull__ = 1;
+  }else{}
+}else{
+  E6__pull__ = 0;
+}
+}else{}
+if(E7_ > 0){
+if(t > 1.5){
+  if(E7__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E7__next_1__ = 2;
+    P7 = E7__next_1__;
+    E7__pull__ = 1;
+  }else{}
+}else{
+  E7__pull__ = 0;
+}
+}else{}
+if(E8_ > 0){
+if(t > 1.5){
+  if(E8__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E8__next_1__ = 2;
+    P8 = E8__next_1__;
+    E8__pull__ = 1;
+  }else{}
+}else{
+  E8__pull__ = 0;
+}
+}else{}
+if(E9_ > 0){
+if(t > 1.5){
+  if(E9__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E9__next_1__ = 2;
+    P9 = E9__next_1__;
+    E9__pull__ = 1;
+  }else{}
+}else{
+  E9__pull__ = 0;
+}
+}else{}
+if(E10_ > 0){
+if(t > 1.5){
+  if(E10__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E10__next_1__ = 2;
+    P10 = E10__next_1__;
+    E10__pull__ = 1;
+  }else{}
+}else{
+  E10__pull__ = 0;
+}
+}else{}
+if(E11_ > 0){
+if(t > 1.5){
+  if(E11__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E11__next_1__ = 2;
+    P11 = E11__next_1__;
+    E11__pull__ = 1;
+  }else{}
+}else{
+  E11__pull__ = 0;
+}
+}else{}
+if(E12_ > 0){
+if(t > 1.5){
+  if(E12__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E12__next_1__ = 2;
+    P12 = E12__next_1__;
+    E12__pull__ = 1;
+  }else{}
+}else{
+  E12__pull__ = 0;
+}
+}else{}
+if(E13_ > 0){
+if(t > 1.5){
+  if(E13__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E13__next_1__ = 2;
+    P13 = E13__next_1__;
+    E13__pull__ = 1;
+  }else{}
+}else{
+  E13__pull__ = 0;
+}
+}else{}
+if(E14_ > 0){
+if(t > 1.5){
+  if(E14__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E14__next_1__ = 2;
+    P14 = E14__next_1__;
+    E14__pull__ = 1;
+  }else{}
+}else{
+  E14__pull__ = 0;
+}
+}else{}
+if(E15_ > 0){
+if(t > 1.5){
+  if(E15__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E15__next_1__ = 2;
+    P15 = E15__next_1__;
+    E15__pull__ = 1;
+  }else{}
+}else{
+  E15__pull__ = 0;
+}
+}else{}
+if(E16_ > 0){
+if(t > 1.5){
+  if(E16__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E16__next_1__ = 2;
+    P16 = E16__next_1__;
+    E16__pull__ = 1;
+  }else{}
+}else{
+  E16__pull__ = 0;
+}
+}else{}
+if(E17_ > 0){
+if(t > 1.5){
+  if(E17__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E17__next_1__ = 2;
+    P17 = E17__next_1__;
+    E17__pull__ = 1;
+  }else{}
+}else{
+  E17__pull__ = 0;
+}
+}else{}
+if(E18_ > 0){
+if(t > 1.5){
+  if(E18__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E18__next_1__ = 2;
+    P18 = E18__next_1__;
+    E18__pull__ = 1;
+  }else{}
+}else{
+  E18__pull__ = 0;
+}
+}else{}
+if(E19_ > 0){
+if(t > 1.5){
+  if(E19__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E19__next_1__ = 2;
+    P19 = E19__next_1__;
+    E19__pull__ = 1;
+  }else{}
+}else{
+  E19__pull__ = 0;
+}
+}else{}
+if(E20_ > 0){
+if(t > 1.5){
+  if(E20__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E20__next_1__ = 2;
+    P20 = E20__next_1__;
+    E20__pull__ = 1;
+  }else{}
+}else{
+  E20__pull__ = 0;
+}
+}else{}
+if(E21_ > 0){
+if(t > 1.5){
+  if(E21__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E21__next_1__ = 2;
+    P21 = E21__next_1__;
+    E21__pull__ = 1;
+  }else{}
+}else{
+  E21__pull__ = 0;
+}
+}else{}
+if(E22_ > 0){
+if(t > 1.5){
+  if(E22__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E22__next_1__ = 2;
+    P22 = E22__next_1__;
+    E22__pull__ = 1;
+  }else{}
+}else{
+  E22__pull__ = 0;
+}
+}else{}
+if(E23_ > 0){
+if(t > 1.5){
+  if(E23__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E23__next_1__ = 2;
+    P23 = E23__next_1__;
+    E23__pull__ = 1;
+  }else{}
+}else{
+  E23__pull__ = 0;
+}
+}else{}
+if(E24_ > 0){
+if(t > 1.5){
+  if(E24__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E24__next_1__ = 2;
+    P24 = E24__next_1__;
+    E24__pull__ = 1;
+  }else{}
+}else{
+  E24__pull__ = 0;
+}
+}else{}
+if(E25_ > 0){
+if(t > 1.5){
+  if(E25__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E25__next_1__ = 2;
+    P25 = E25__next_1__;
+    E25__pull__ = 1;
+  }else{}
+}else{
+  E25__pull__ = 0;
+}
+}else{}
+if(E26_ > 0){
+if(t > 1.5){
+  if(E26__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E26__next_1__ = 2;
+    P26 = E26__next_1__;
+    E26__pull__ = 1;
+  }else{}
+}else{
+  E26__pull__ = 0;
+}
+}else{}
+if(E27_ > 0){
+if(t > 1.5){
+  if(E27__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E27__next_1__ = 2;
+    P27 = E27__next_1__;
+    E27__pull__ = 1;
+  }else{}
+}else{
+  E27__pull__ = 0;
+}
+}else{}
+if(E28_ > 0){
+if(t > 1.5){
+  if(E28__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E28__next_1__ = 2;
+    P28 = E28__next_1__;
+    E28__pull__ = 1;
+  }else{}
+}else{
+  E28__pull__ = 0;
+}
+}else{}
+if(E29_ > 0){
+if(t > 1.5){
+  if(E29__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E29__next_1__ = 2;
+    P29 = E29__next_1__;
+    E29__pull__ = 1;
+  }else{}
+}else{
+  E29__pull__ = 0;
+}
+}else{}
+if(E30_ > 0){
+if(t > 1.5){
+  if(E30__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E30__next_1__ = 2;
+    P30 = E30__next_1__;
+    E30__pull__ = 1;
+  }else{}
+}else{
+  E30__pull__ = 0;
+}
+}else{}
+if(E31_ > 0){
+if(t > 1.5){
+  if(E31__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E31__next_1__ = 2;
+    P31 = E31__next_1__;
+    E31__pull__ = 1;
+  }else{}
+}else{
+  E31__pull__ = 0;
+}
+}else{}
+if(E32_ > 0){
+if(t > 1.5){
+  if(E32__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E32__next_1__ = 2;
+    P32 = E32__next_1__;
+    E32__pull__ = 1;
+  }else{}
+}else{
+  E32__pull__ = 0;
+}
+}else{}
+if(E33_ > 0){
+if(t > 1.5){
+  if(E33__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E33__next_1__ = 2;
+    P33 = E33__next_1__;
+    E33__pull__ = 1;
+  }else{}
+}else{
+  E33__pull__ = 0;
+}
+}else{}
+if(E34_ > 0){
+if(t > 1.5){
+  if(E34__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E34__next_1__ = 2;
+    P34 = E34__next_1__;
+    E34__pull__ = 1;
+  }else{}
+}else{
+  E34__pull__ = 0;
+}
+}else{}
+if(E35_ > 0){
+if(t > 1.5){
+  if(E35__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E35__next_1__ = 2;
+    P35 = E35__next_1__;
+    E35__pull__ = 1;
+  }else{}
+}else{
+  E35__pull__ = 0;
+}
+}else{}
+if(E36_ > 0){
+if(t > 1.5){
+  if(E36__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E36__next_1__ = 2;
+    P36 = E36__next_1__;
+    E36__pull__ = 1;
+  }else{}
+}else{
+  E36__pull__ = 0;
+}
+}else{}
+if(E37_ > 0){
+if(t > 1.5){
+  if(E37__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E37__next_1__ = 2;
+    P37 = E37__next_1__;
+    E37__pull__ = 1;
+  }else{}
+}else{
+  E37__pull__ = 0;
+}
+}else{}
+if(E38_ > 0){
+if(t > 1.5){
+  if(E38__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E38__next_1__ = 2;
+    P38 = E38__next_1__;
+    E38__pull__ = 1;
+  }else{}
+}else{
+  E38__pull__ = 0;
+}
+}else{}
+if(E39_ > 0){
+if(t > 1.5){
+  if(E39__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E39__next_1__ = 2;
+    P39 = E39__next_1__;
+    E39__pull__ = 1;
+  }else{}
+}else{
+  E39__pull__ = 0;
+}
+}else{}
+if(E40_ > 0){
+if(t > 1.5){
+  if(E40__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E40__next_1__ = 2;
+    P40 = E40__next_1__;
+    E40__pull__ = 1;
+  }else{}
+}else{
+  E40__pull__ = 0;
+}
+}else{}
+if(E41_ > 0){
+if(t > 1.5){
+  if(E41__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E41__next_1__ = 2;
+    P41 = E41__next_1__;
+    E41__pull__ = 1;
+  }else{}
+}else{
+  E41__pull__ = 0;
+}
+}else{}
+if(E42_ > 0){
+if(t > 1.5){
+  if(E42__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E42__next_1__ = 2;
+    P42 = E42__next_1__;
+    E42__pull__ = 1;
+  }else{}
+}else{
+  E42__pull__ = 0;
+}
+}else{}
+if(E43_ > 0){
+if(t > 1.5){
+  if(E43__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E43__next_1__ = 2;
+    P43 = E43__next_1__;
+    E43__pull__ = 1;
+  }else{}
+}else{
+  E43__pull__ = 0;
+}
+}else{}
+if(E44_ > 0){
+if(t > 1.5){
+  if(E44__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E44__next_1__ = 2;
+    P44 = E44__next_1__;
+    E44__pull__ = 1;
+  }else{}
+}else{
+  E44__pull__ = 0;
+}
+}else{}
+if(E45_ > 0){
+if(t > 1.5){
+  if(E45__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E45__next_1__ = 2;
+    P45 = E45__next_1__;
+    E45__pull__ = 1;
+  }else{}
+}else{
+  E45__pull__ = 0;
+}
+}else{}
+if(E46_ > 0){
+if(t > 1.5){
+  if(E46__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E46__next_1__ = 2;
+    P46 = E46__next_1__;
+    E46__pull__ = 1;
+  }else{}
+}else{
+  E46__pull__ = 0;
+}
+}else{}
+if(E47_ > 0){
+if(t > 1.5){
+  if(E47__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E47__next_1__ = 2;
+    P47 = E47__next_1__;
+    E47__pull__ = 1;
+  }else{}
+}else{
+  E47__pull__ = 0;
+}
+}else{}
+if(E48_ > 0){
+if(t > 1.5){
+  if(E48__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E48__next_1__ = 2;
+    P48 = E48__next_1__;
+    E48__pull__ = 1;
+  }else{}
+}else{
+  E48__pull__ = 0;
+}
+}else{}
+if(E49_ > 0){
+if(t > 1.5){
+  if(E49__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E49__next_1__ = 2;
+    P49 = E49__next_1__;
+    E49__pull__ = 1;
+  }else{}
+}else{
+  E49__pull__ = 0;
+}
+}else{}
+if(E50_ > 0){
+if(t > 1.5){
+  if(E50__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E50__next_1__ = 2;
+    P50 = E50__next_1__;
+    E50__pull__ = 1;
+  }else{}
+}else{
+  E50__pull__ = 0;
+}
+}else{}
+if(E51_ > 0){
+if(t > 1.5){
+  if(E51__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E51__next_1__ = 2;
+    P51 = E51__next_1__;
+    E51__pull__ = 1;
+  }else{}
+}else{
+  E51__pull__ = 0;
+}
+}else{}
+if(E52_ > 0){
+if(t > 1.5){
+  if(E52__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    E52__next_1__ = 2;
+    P52 = E52__next_1__;
+    E52__pull__ = 1;
+  }else{}
+}else{
+  E52__pull__ = 0;
+}
+}else{}
+if(Ep0_ > 0){
+if(t > 1.5){
+  if(Ep0__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep0__next_1__ = 3;
+    P0 = Ep0__next_1__;
+    Ep0__pull__ = 1;
+  }else{}
+}else{
+  Ep0__pull__ = 0;
+}
+}else{}
+if(Ep1_ > 0){
+if(t > 1.5){
+  if(Ep1__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep1__next_1__ = 3;
+    P1 = Ep1__next_1__;
+    Ep1__pull__ = 1;
+  }else{}
+}else{
+  Ep1__pull__ = 0;
+}
+}else{}
+if(Ep2_ > 0){
+if(t > 1.5){
+  if(Ep2__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep2__next_1__ = 3;
+    P2 = Ep2__next_1__;
+    Ep2__pull__ = 1;
+  }else{}
+}else{
+  Ep2__pull__ = 0;
+}
+}else{}
+if(Ep3_ > 0){
+if(t > 1.5){
+  if(Ep3__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep3__next_1__ = 3;
+    P3 = Ep3__next_1__;
+    Ep3__pull__ = 1;
+  }else{}
+}else{
+  Ep3__pull__ = 0;
+}
+}else{}
+if(Ep4_ > 0){
+if(t > 1.5){
+  if(Ep4__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep4__next_1__ = 3;
+    P4 = Ep4__next_1__;
+    Ep4__pull__ = 1;
+  }else{}
+}else{
+  Ep4__pull__ = 0;
+}
+}else{}
+if(Ep5_ > 0){
+if(t > 1.5){
+  if(Ep5__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep5__next_1__ = 3;
+    P5 = Ep5__next_1__;
+    Ep5__pull__ = 1;
+  }else{}
+}else{
+  Ep5__pull__ = 0;
+}
+}else{}
+if(Ep6_ > 0){
+if(t > 1.5){
+  if(Ep6__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep6__next_1__ = 3;
+    P6 = Ep6__next_1__;
+    Ep6__pull__ = 1;
+  }else{}
+}else{
+  Ep6__pull__ = 0;
+}
+}else{}
+if(Ep7_ > 0){
+if(t > 1.5){
+  if(Ep7__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep7__next_1__ = 3;
+    P7 = Ep7__next_1__;
+    Ep7__pull__ = 1;
+  }else{}
+}else{
+  Ep7__pull__ = 0;
+}
+}else{}
+if(Ep8_ > 0){
+if(t > 1.5){
+  if(Ep8__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep8__next_1__ = 3;
+    P8 = Ep8__next_1__;
+    Ep8__pull__ = 1;
+  }else{}
+}else{
+  Ep8__pull__ = 0;
+}
+}else{}
+if(Ep9_ > 0){
+if(t > 1.5){
+  if(Ep9__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep9__next_1__ = 3;
+    P9 = Ep9__next_1__;
+    Ep9__pull__ = 1;
+  }else{}
+}else{
+  Ep9__pull__ = 0;
+}
+}else{}
+if(Ep10_ > 0){
+if(t > 1.5){
+  if(Ep10__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep10__next_1__ = 3;
+    P10 = Ep10__next_1__;
+    Ep10__pull__ = 1;
+  }else{}
+}else{
+  Ep10__pull__ = 0;
+}
+}else{}
+if(Ep11_ > 0){
+if(t > 1.5){
+  if(Ep11__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep11__next_1__ = 3;
+    P11 = Ep11__next_1__;
+    Ep11__pull__ = 1;
+  }else{}
+}else{
+  Ep11__pull__ = 0;
+}
+}else{}
+if(Ep12_ > 0){
+if(t > 1.5){
+  if(Ep12__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep12__next_1__ = 3;
+    P12 = Ep12__next_1__;
+    Ep12__pull__ = 1;
+  }else{}
+}else{
+  Ep12__pull__ = 0;
+}
+}else{}
+if(Ep13_ > 0){
+if(t > 1.5){
+  if(Ep13__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep13__next_1__ = 3;
+    P13 = Ep13__next_1__;
+    Ep13__pull__ = 1;
+  }else{}
+}else{
+  Ep13__pull__ = 0;
+}
+}else{}
+if(Ep14_ > 0){
+if(t > 1.5){
+  if(Ep14__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep14__next_1__ = 3;
+    P14 = Ep14__next_1__;
+    Ep14__pull__ = 1;
+  }else{}
+}else{
+  Ep14__pull__ = 0;
+}
+}else{}
+if(Ep15_ > 0){
+if(t > 1.5){
+  if(Ep15__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep15__next_1__ = 3;
+    P15 = Ep15__next_1__;
+    Ep15__pull__ = 1;
+  }else{}
+}else{
+  Ep15__pull__ = 0;
+}
+}else{}
+if(Ep16_ > 0){
+if(t > 1.5){
+  if(Ep16__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep16__next_1__ = 3;
+    P16 = Ep16__next_1__;
+    Ep16__pull__ = 1;
+  }else{}
+}else{
+  Ep16__pull__ = 0;
+}
+}else{}
+if(Ep17_ > 0){
+if(t > 1.5){
+  if(Ep17__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep17__next_1__ = 3;
+    P17 = Ep17__next_1__;
+    Ep17__pull__ = 1;
+  }else{}
+}else{
+  Ep17__pull__ = 0;
+}
+}else{}
+if(Ep18_ > 0){
+if(t > 1.5){
+  if(Ep18__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep18__next_1__ = 3;
+    P18 = Ep18__next_1__;
+    Ep18__pull__ = 1;
+  }else{}
+}else{
+  Ep18__pull__ = 0;
+}
+}else{}
+if(Ep19_ > 0){
+if(t > 1.5){
+  if(Ep19__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep19__next_1__ = 3;
+    P19 = Ep19__next_1__;
+    Ep19__pull__ = 1;
+  }else{}
+}else{
+  Ep19__pull__ = 0;
+}
+}else{}
+if(Ep20_ > 0){
+if(t > 1.5){
+  if(Ep20__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep20__next_1__ = 3;
+    P20 = Ep20__next_1__;
+    Ep20__pull__ = 1;
+  }else{}
+}else{
+  Ep20__pull__ = 0;
+}
+}else{}
+if(Ep21_ > 0){
+if(t > 1.5){
+  if(Ep21__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep21__next_1__ = 3;
+    P21 = Ep21__next_1__;
+    Ep21__pull__ = 1;
+  }else{}
+}else{
+  Ep21__pull__ = 0;
+}
+}else{}
+if(Ep22_ > 0){
+if(t > 1.5){
+  if(Ep22__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep22__next_1__ = 3;
+    P22 = Ep22__next_1__;
+    Ep22__pull__ = 1;
+  }else{}
+}else{
+  Ep22__pull__ = 0;
+}
+}else{}
+if(Ep23_ > 0){
+if(t > 1.5){
+  if(Ep23__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep23__next_1__ = 3;
+    P23 = Ep23__next_1__;
+    Ep23__pull__ = 1;
+  }else{}
+}else{
+  Ep23__pull__ = 0;
+}
+}else{}
+if(Ep24_ > 0){
+if(t > 1.5){
+  if(Ep24__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep24__next_1__ = 3;
+    P24 = Ep24__next_1__;
+    Ep24__pull__ = 1;
+  }else{}
+}else{
+  Ep24__pull__ = 0;
+}
+}else{}
+if(Ep25_ > 0){
+if(t > 1.5){
+  if(Ep25__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep25__next_1__ = 3;
+    P25 = Ep25__next_1__;
+    Ep25__pull__ = 1;
+  }else{}
+}else{
+  Ep25__pull__ = 0;
+}
+}else{}
+if(Ep26_ > 0){
+if(t > 1.5){
+  if(Ep26__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep26__next_1__ = 3;
+    P26 = Ep26__next_1__;
+    Ep26__pull__ = 1;
+  }else{}
+}else{
+  Ep26__pull__ = 0;
+}
+}else{}
+if(Ep27_ > 0){
+if(t > 1.5){
+  if(Ep27__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep27__next_1__ = 3;
+    P27 = Ep27__next_1__;
+    Ep27__pull__ = 1;
+  }else{}
+}else{
+  Ep27__pull__ = 0;
+}
+}else{}
+if(Ep28_ > 0){
+if(t > 1.5){
+  if(Ep28__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep28__next_1__ = 3;
+    P28 = Ep28__next_1__;
+    Ep28__pull__ = 1;
+  }else{}
+}else{
+  Ep28__pull__ = 0;
+}
+}else{}
+if(Ep29_ > 0){
+if(t > 1.5){
+  if(Ep29__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep29__next_1__ = 3;
+    P29 = Ep29__next_1__;
+    Ep29__pull__ = 1;
+  }else{}
+}else{
+  Ep29__pull__ = 0;
+}
+}else{}
+if(Ep30_ > 0){
+if(t > 1.5){
+  if(Ep30__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep30__next_1__ = 3;
+    P30 = Ep30__next_1__;
+    Ep30__pull__ = 1;
+  }else{}
+}else{
+  Ep30__pull__ = 0;
+}
+}else{}
+if(Ep31_ > 0){
+if(t > 1.5){
+  if(Ep31__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep31__next_1__ = 3;
+    P31 = Ep31__next_1__;
+    Ep31__pull__ = 1;
+  }else{}
+}else{
+  Ep31__pull__ = 0;
+}
+}else{}
+if(Ep32_ > 0){
+if(t > 1.5){
+  if(Ep32__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep32__next_1__ = 3;
+    P32 = Ep32__next_1__;
+    Ep32__pull__ = 1;
+  }else{}
+}else{
+  Ep32__pull__ = 0;
+}
+}else{}
+if(Ep33_ > 0){
+if(t > 1.5){
+  if(Ep33__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep33__next_1__ = 3;
+    P33 = Ep33__next_1__;
+    Ep33__pull__ = 1;
+  }else{}
+}else{
+  Ep33__pull__ = 0;
+}
+}else{}
+if(Ep34_ > 0){
+if(t > 1.5){
+  if(Ep34__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep34__next_1__ = 3;
+    P34 = Ep34__next_1__;
+    Ep34__pull__ = 1;
+  }else{}
+}else{
+  Ep34__pull__ = 0;
+}
+}else{}
+if(Ep35_ > 0){
+if(t > 1.5){
+  if(Ep35__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep35__next_1__ = 3;
+    P35 = Ep35__next_1__;
+    Ep35__pull__ = 1;
+  }else{}
+}else{
+  Ep35__pull__ = 0;
+}
+}else{}
+if(Ep36_ > 0){
+if(t > 1.5){
+  if(Ep36__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep36__next_1__ = 3;
+    P36 = Ep36__next_1__;
+    Ep36__pull__ = 1;
+  }else{}
+}else{
+  Ep36__pull__ = 0;
+}
+}else{}
+if(Ep37_ > 0){
+if(t > 1.5){
+  if(Ep37__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep37__next_1__ = 3;
+    P37 = Ep37__next_1__;
+    Ep37__pull__ = 1;
+  }else{}
+}else{
+  Ep37__pull__ = 0;
+}
+}else{}
+if(Ep38_ > 0){
+if(t > 1.5){
+  if(Ep38__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep38__next_1__ = 3;
+    P38 = Ep38__next_1__;
+    Ep38__pull__ = 1;
+  }else{}
+}else{
+  Ep38__pull__ = 0;
+}
+}else{}
+if(Ep39_ > 0){
+if(t > 1.5){
+  if(Ep39__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep39__next_1__ = 3;
+    P39 = Ep39__next_1__;
+    Ep39__pull__ = 1;
+  }else{}
+}else{
+  Ep39__pull__ = 0;
+}
+}else{}
+if(Ep40_ > 0){
+if(t > 1.5){
+  if(Ep40__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep40__next_1__ = 3;
+    P40 = Ep40__next_1__;
+    Ep40__pull__ = 1;
+  }else{}
+}else{
+  Ep40__pull__ = 0;
+}
+}else{}
+if(Ep41_ > 0){
+if(t > 1.5){
+  if(Ep41__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep41__next_1__ = 3;
+    P41 = Ep41__next_1__;
+    Ep41__pull__ = 1;
+  }else{}
+}else{
+  Ep41__pull__ = 0;
+}
+}else{}
+if(Ep42_ > 0){
+if(t > 1.5){
+  if(Ep42__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep42__next_1__ = 3;
+    P42 = Ep42__next_1__;
+    Ep42__pull__ = 1;
+  }else{}
+}else{
+  Ep42__pull__ = 0;
+}
+}else{}
+if(Ep43_ > 0){
+if(t > 1.5){
+  if(Ep43__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep43__next_1__ = 3;
+    P43 = Ep43__next_1__;
+    Ep43__pull__ = 1;
+  }else{}
+}else{
+  Ep43__pull__ = 0;
+}
+}else{}
+if(Ep44_ > 0){
+if(t > 1.5){
+  if(Ep44__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep44__next_1__ = 3;
+    P44 = Ep44__next_1__;
+    Ep44__pull__ = 1;
+  }else{}
+}else{
+  Ep44__pull__ = 0;
+}
+}else{}
+if(Ep45_ > 0){
+if(t > 1.5){
+  if(Ep45__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep45__next_1__ = 3;
+    P45 = Ep45__next_1__;
+    Ep45__pull__ = 1;
+  }else{}
+}else{
+  Ep45__pull__ = 0;
+}
+}else{}
+if(Ep46_ > 0){
+if(t > 1.5){
+  if(Ep46__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep46__next_1__ = 3;
+    P46 = Ep46__next_1__;
+    Ep46__pull__ = 1;
+  }else{}
+}else{
+  Ep46__pull__ = 0;
+}
+}else{}
+if(Ep47_ > 0){
+if(t > 1.5){
+  if(Ep47__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep47__next_1__ = 3;
+    P47 = Ep47__next_1__;
+    Ep47__pull__ = 1;
+  }else{}
+}else{
+  Ep47__pull__ = 0;
+}
+}else{}
+if(Ep48_ > 0){
+if(t > 1.5){
+  if(Ep48__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep48__next_1__ = 3;
+    P48 = Ep48__next_1__;
+    Ep48__pull__ = 1;
+  }else{}
+}else{
+  Ep48__pull__ = 0;
+}
+}else{}
+if(Ep49_ > 0){
+if(t > 1.5){
+  if(Ep49__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep49__next_1__ = 3;
+    P49 = Ep49__next_1__;
+    Ep49__pull__ = 1;
+  }else{}
+}else{
+  Ep49__pull__ = 0;
+}
+}else{}
+if(Ep50_ > 0){
+if(t > 1.5){
+  if(Ep50__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep50__next_1__ = 3;
+    P50 = Ep50__next_1__;
+    Ep50__pull__ = 1;
+  }else{}
+}else{
+  Ep50__pull__ = 0;
+}
+}else{}
+if(Ep51_ > 0){
+if(t > 1.5){
+  if(Ep51__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep51__next_1__ = 3;
+    P51 = Ep51__next_1__;
+    Ep51__pull__ = 1;
+  }else{}
+}else{
+  Ep51__pull__ = 0;
+}
+}else{}
+if(Ep52_ > 0){
+if(t > 1.5){
+  if(Ep52__pull__ == 0){
+    // Evaluate all assignments before changing the event state.
+    Ep52__next_1__ = 3;
+    P52 = Ep52__next_1__;
+    Ep52__pull__ = 1;
+  }else{}
+}else{
+  Ep52__pull__ = 0;
+}
+}else{}
+
+#
+
+<RHS 2
+#
+//! Pools
+
+#
+
+<RHS 3
+#
+
+#
+
+<INI 0
+#
+
+#
+
+<INI 1
+#
+/*
+  This code is automatically generated by Heta compiler
+*/
+
+//! Constants, count: 0
+
+//! Auxilary variables
+
+
+//! Switchers for discrete events, count 106
+E0_ = 1; // @DSwitcher { }
+E1_ = 1; // @DSwitcher { }
+E2_ = 1; // @DSwitcher { }
+E3_ = 1; // @DSwitcher { }
+E4_ = 1; // @DSwitcher { }
+E5_ = 1; // @DSwitcher { }
+E6_ = 1; // @DSwitcher { }
+E7_ = 1; // @DSwitcher { }
+E8_ = 1; // @DSwitcher { }
+E9_ = 1; // @DSwitcher { }
+E10_ = 1; // @DSwitcher { }
+E11_ = 1; // @DSwitcher { }
+E12_ = 1; // @DSwitcher { }
+E13_ = 1; // @DSwitcher { }
+E14_ = 1; // @DSwitcher { }
+E15_ = 1; // @DSwitcher { }
+E16_ = 1; // @DSwitcher { }
+E17_ = 1; // @DSwitcher { }
+E18_ = 1; // @DSwitcher { }
+E19_ = 1; // @DSwitcher { }
+E20_ = 1; // @DSwitcher { }
+E21_ = 1; // @DSwitcher { }
+E22_ = 1; // @DSwitcher { }
+E23_ = 1; // @DSwitcher { }
+E24_ = 1; // @DSwitcher { }
+E25_ = 1; // @DSwitcher { }
+E26_ = 1; // @DSwitcher { }
+E27_ = 1; // @DSwitcher { }
+E28_ = 1; // @DSwitcher { }
+E29_ = 1; // @DSwitcher { }
+E30_ = 1; // @DSwitcher { }
+E31_ = 1; // @DSwitcher { }
+E32_ = 1; // @DSwitcher { }
+E33_ = 1; // @DSwitcher { }
+E34_ = 1; // @DSwitcher { }
+E35_ = 1; // @DSwitcher { }
+E36_ = 1; // @DSwitcher { }
+E37_ = 1; // @DSwitcher { }
+E38_ = 1; // @DSwitcher { }
+E39_ = 1; // @DSwitcher { }
+E40_ = 1; // @DSwitcher { }
+E41_ = 1; // @DSwitcher { }
+E42_ = 1; // @DSwitcher { }
+E43_ = 1; // @DSwitcher { }
+E44_ = 1; // @DSwitcher { }
+E45_ = 1; // @DSwitcher { }
+E46_ = 1; // @DSwitcher { }
+E47_ = 1; // @DSwitcher { }
+E48_ = 1; // @DSwitcher { }
+E49_ = 1; // @DSwitcher { }
+E50_ = 1; // @DSwitcher { }
+E51_ = 1; // @DSwitcher { }
+E52_ = 1; // @DSwitcher { }
+Ep0_ = 1; // @DSwitcher { }
+Ep1_ = 1; // @DSwitcher { }
+Ep2_ = 1; // @DSwitcher { }
+Ep3_ = 1; // @DSwitcher { }
+Ep4_ = 1; // @DSwitcher { }
+Ep5_ = 1; // @DSwitcher { }
+Ep6_ = 1; // @DSwitcher { }
+Ep7_ = 1; // @DSwitcher { }
+Ep8_ = 1; // @DSwitcher { }
+Ep9_ = 1; // @DSwitcher { }
+Ep10_ = 1; // @DSwitcher { }
+Ep11_ = 1; // @DSwitcher { }
+Ep12_ = 1; // @DSwitcher { }
+Ep13_ = 1; // @DSwitcher { }
+Ep14_ = 1; // @DSwitcher { }
+Ep15_ = 1; // @DSwitcher { }
+Ep16_ = 1; // @DSwitcher { }
+Ep17_ = 1; // @DSwitcher { }
+Ep18_ = 1; // @DSwitcher { }
+Ep19_ = 1; // @DSwitcher { }
+Ep20_ = 1; // @DSwitcher { }
+Ep21_ = 1; // @DSwitcher { }
+Ep22_ = 1; // @DSwitcher { }
+Ep23_ = 1; // @DSwitcher { }
+Ep24_ = 1; // @DSwitcher { }
+Ep25_ = 1; // @DSwitcher { }
+Ep26_ = 1; // @DSwitcher { }
+Ep27_ = 1; // @DSwitcher { }
+Ep28_ = 1; // @DSwitcher { }
+Ep29_ = 1; // @DSwitcher { }
+Ep30_ = 1; // @DSwitcher { }
+Ep31_ = 1; // @DSwitcher { }
+Ep32_ = 1; // @DSwitcher { }
+Ep33_ = 1; // @DSwitcher { }
+Ep34_ = 1; // @DSwitcher { }
+Ep35_ = 1; // @DSwitcher { }
+Ep36_ = 1; // @DSwitcher { }
+Ep37_ = 1; // @DSwitcher { }
+Ep38_ = 1; // @DSwitcher { }
+Ep39_ = 1; // @DSwitcher { }
+Ep40_ = 1; // @DSwitcher { }
+Ep41_ = 1; // @DSwitcher { }
+Ep42_ = 1; // @DSwitcher { }
+Ep43_ = 1; // @DSwitcher { }
+Ep44_ = 1; // @DSwitcher { }
+Ep45_ = 1; // @DSwitcher { }
+Ep46_ = 1; // @DSwitcher { }
+Ep47_ = 1; // @DSwitcher { }
+Ep48_ = 1; // @DSwitcher { }
+Ep49_ = 1; // @DSwitcher { }
+Ep50_ = 1; // @DSwitcher { }
+Ep51_ = 1; // @DSwitcher { }
+Ep52_ = 1; // @DSwitcher { }
+
+#
+
+<INI 2
+#
+
+#
+
+<INI 3
+#
+
+#
+
+<POOLS 4
+#
+
+#
+
+<POOLS 5
+#
+
+#
+
+<POOLS 6
+#
+
+#
+
+<POOLS 7
+#
+
+#
+
+<RHS 4
+#
+
+#
+
+<RHS 5
+#
+
+#
+
+<RHS 6
+#
+
+#
+
+<RHS 7
+#
+
+#
+
+<INI 4
+#
+
+#
+
+<INI 5
+#
+
+#
+
+<INI 6
+#
+
+#
+
+<INI 7
+#
+
+#
+
+UseUsersPools[1]
+#0
+UseUsersPools[2]
+#0
+UseUsersPools[3]
+#0
+UseUsersPools[4]
+#0
+
+<NetworkID
+#0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+<ProcessID
+#0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+<RateLawID
+#0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+<ParameterID
+#0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+PATH->UserLaws
+<P Use User's mechanisms
+#0 0
+
+TCN->UserLaws
+<P Use User's mechanisms
+#
+
+PON->UserLaws
+<P Use User's mechanisms
+#
+
+PIN->UserLaws
+<P Use User's mechanisms
+#
+FBA internal fluxes constraints
+External metabolites
+#0  0  0
+Exchange fluxes direction
+#0  0  0
+Exchange fluxes constraints
+Metabolites biomass composition
+#0  0  0
+Metabolites maintenance energy requirements composition
+#0  0  0
+Use biomass flux
+#0
+Biomass constraint
+#0 0  0 0  0 0
+Use maintenance flux
+#0
+Maintenance energy requirements constraint
+#0 0  0 0  0 0
+Biomass objective function contribution
+#0
+Maintenance energy requirements objective function contribution
+#0
+Internal fluxes objective function contribution
+#0  0
+Exchange fluxes objective function contribution
+#0  0  0
+Maximize objective function
+#0
+
+<COMMENTS 0
+#
+
+#dbs#
+
+<COMMENTS 1
+#
+
+//! Annotation of model variables
+
+//! Literature cited
+
+//! Description of experimental data presented in .DAT files
+
+#dbs#
+
+<COMMENTS 2
+#
+
+#dbs#
+
+<COMMENTS 3
+#
+
+#dbs#
+
+<COMMENTS 4
+#
+
+#dbs#
+
+<COMMENTS 5
+#
+
+#dbs#
+
+<COMMENTS 6
+#
+
+#dbs#
+
+<COMMENTS 7
+#
+
+#dbs#
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+2
+r1
+r1
+1 0
+0
+r2
+r2
+1 0
+0
+0
+2
+mm
+mole
+1000
+15
+k1
+1.000000
+0.000000
+15
+1000
+k1
+1.000000
+0
+0
+1.000000e-06
+0
+0
+5
+k1
+0.001000
+k1
+0.001000
+0
+100
+0
+100
+2.000000
+-1
+-1
+0
+0
+1000
+1
+1.000000
+0.500000
+0
+0
+1
+0.000010
+1000000
+p1
+0.000000
+0.000000
+10
+1
+0
+<listModelData>
+   <item>
+      <name></name>
+      <organizm></organizm>
+      <modeltype>0</modeltype>
+      <expdata></expdata>
+   </item>
+</listModelData>
+<listUnits size="1">
+</listUnits>
+<listComp size="1">
+   <item>
+      <name>Default_mc</name>
+      <comment></comment>
+      <unit></unit>
+      <outside></outside>
+      <spdim>3</spdim>
+      <sizes>1</sizes>
+      <const>0</const>
+      <rrule></rrule>
+      <cdown></cdown>
+   </item>
+</listComp>
+<listSpecies size="0">
+</listSpecies>
+<listRepository size="1" default="List1">
+   <item>
+      <name>List1</name>
+      <comment></comment>
+      <listParameters size="0">
+      </listParameters>
+   </item>
+</listRepository>
+<listRules size="0">
+</listRules>
+<listReactions size="0">
+</listReactions>
+<listcontent size="0">
+</listcontent>
+22jun2007

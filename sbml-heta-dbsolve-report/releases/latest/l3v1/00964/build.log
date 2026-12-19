@@ -1,0 +1,13 @@
+[info]	No declaration file, running with defaults...
+[info]	Heta compiler v0.12.4 is initialized for the platform "undefined"
+[info]	Reading module of type "heta" from file "results\heta-dbsolve-l3v1-first\00964\input.heta"...
+[info]	Reading module of type "sbml" from file "cases\semantic\00964\00964-sbml-l3v1.xml"...
+[info]	Platform hash: 463070fb4d53a34204cb0be90b02cbbc4c584e191bed9c8260a987e06c82afe4
+[info]	Setting references in elements, total length 101
+[info]	Checking for circular references in Records.
+[warn]	Units checking skipped. To turn it on set "unitsCheck: true" in declaration.
+[info]	Checking unit's terms.
+[info]	Start exporting to files, total: 1.
+[info]	Exporting to "results\heta-dbsolve-l3v1-first\00964\dbsolve" of format "dbsolve"...
+[error]	DBSolve supports only simple comparison operators in DSwitcher trigger, got: "abs(Q - R) >= tolerance or abs(Q - T) >= tolerance or abs(T - R) >= tolerance"
+[error]	Compilation finished with ERRORS!

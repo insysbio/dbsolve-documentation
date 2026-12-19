@@ -1,0 +1,13 @@
+[info]	No declaration file, running with defaults...
+[info]	Heta compiler v0.12.4 is initialized for the platform "undefined"
+[info]	Reading module of type "heta" from file "results\heta-dbsolve-l3v1-first\01588\input.heta"...
+[info]	Reading module of type "sbml" from file "cases\semantic\01588\01588-sbml-l3v1.xml"...
+[info]	Platform hash: 6ddc18dce341ad04ebd248938f9bf62a545bf094a4356b87956adf93a8e5f424
+[info]	Setting references in elements, total length 103
+[info]	Checking for circular references in Records.
+[warn]	Units checking skipped. To turn it on set "unitsCheck: true" in declaration.
+[info]	Checking unit's terms.
+[info]	Start exporting to files, total: 1.
+[info]	Exporting to "results\heta-dbsolve-l3v1-first\01588\dbsolve" of format "dbsolve"...
+[error]	DBSolve supports only simple comparison operators in DSwitcher trigger, got: "t >= 99 and maxdiff < 0.2"
+[error]	Compilation finished with ERRORS!

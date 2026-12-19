@@ -1,0 +1,33 @@
+stdout:
+
+stderr:
+SLV file has been read successfully
+
+ODE settings: accuracy=1e-10, end=1, initial-step=0.001, events=on, file-output=on, selected-variables=4, output-interval=0.1
+Time Limit=         1
+ EPS Relative=     1e-10
+ EPS Absolute=     1e-10
+ Initial Step=     0.001
+ Method =Stiff BDF, chord iterations, full jac
+ Initial Point
+//! initials:date:2026-12-19 time:7:56:15 PM
+//! initials:date:2026-12-19 time:7:56:15 PM
+Initial RHS
+//! initials RHS:date:2026-12-19 time:7:56:15 PM
+//! initials RHS:date:2026-12-19 time:7:56:15 PM
+Last Point
+Last RHS
+
+Stopped (exit 1): DBSolve worker failed (worker exit 1).
+Starting worker
+Opening shared memory
+Shared memory opened
+Application initialized
+Style initialized; creating main form
+Main form created
+Forms created
+Reading SLV
+SLV loaded
+Running ODE solver
+ODE solver failed or stopped (solver status -3, runtime error 0).
+
