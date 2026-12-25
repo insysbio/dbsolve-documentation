@@ -1,14 +1,14 @@
 ---
-title: DBSolve
+title: DBSolve 8
 layout: default
 ---
 
-# DBSolve
+# DBSolve 8
 
-DBSolve is Windows software for building, analyzing, and simulating kinetic models of biological systems. It supports parameter fitting to experimental data and visualization of simulation results.
+DBSolve 8 is Windows software for building, analyzing, and simulating kinetic models of biological systems. It supports parameter fitting to experimental data and visualization of simulation results.
 
 ## Documentation and downloads
 
-- [Read the English practical guide for DBSolve Optimum r.33](DBSolve_33_manual_EN.html)
-- [Практическое руководство по DBSolve Optimum r.33 на русском языке](DBSolve_33_manual_RU.html)
-- [Download DBSolve Optimum from SourceForge](https://sourceforge.net/projects/dbsolve/)
+- [Read the English practical guide for DBSolve 8.42.6](DBSolve_33_manual_EN_draft.html)
+- [Практическое руководство по DBSolve 8.42.6 на русском языке](DBSolve_33_manual_RU.html)
+- [Download DBSolve from SourceForge](https://sourceforge.net/projects/dbsolve/)

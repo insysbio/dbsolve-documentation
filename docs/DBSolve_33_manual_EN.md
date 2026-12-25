@@ -1,28 +1,28 @@
 ---
-title: DBSolve Optimum Practical Guide
+title: DBSolve 8 Practical Guide
 layout: default
 permalink: /DBSolve_33_manual_EN_draft.html
 ---
 
-# DBSolve Optimum Practical Guide
+# DBSolve 8 Practical Guide
 
-Institute for Systems Biology Moscow
+InSysBio
 
-DBSolve Optimum r.33
+DBSolve 8.42.6
 
-2014
+2026
 
 <a id="brief-description-of-dbsolve-optimum-graphical-user-interface"></a>
 
-## 1 Brief description of DBSolve Optimum Graphical User Interface
+## 1 Brief description of DBSolve 8 Graphical User Interface
 
 <a id="main-window"></a>
 
 ### 1.1 Main window
 
-Main window of DBSolve Optimum GUI includes key control elements: main menu bar, tabs of the main window, active “buttons” to open windows with model code and other supporting info. Both buttons to start simulations in various modes of DBSolve operation (“Run” buttons) and control elements for configuring simulations are grouped into corresponding tabs of the main window.
+The main window of DBSolve 8 includes key control elements: main menu bar, tabs of the main window, active “buttons” to open windows with model code and other supporting info. Both buttons to start simulations in various modes of DBSolve operation (“Run” buttons) and control elements for configuring simulations are grouped into corresponding tabs of the main window.
 
-![DBSolve Optimum main window](img/figures/figure-004-annotated.png)
+![DBSolve 8 main window](img/figures/figure-004-annotated.png)
 
 <a id="edit-and-view-window"></a>
 
@@ -52,7 +52,7 @@ The herrarchy of navigation is controlled by the markup elements (see supplement
 
 “**Messages**” window displays information on the performed simulations including initial values of the model variables and parameters, final values of the model variables (*Last points*), final values of the parameters resulted from fitting the model against specified set of experimental data and corresponding value of discrepancy (F\[0\]) between model simulations and experimental data. “**Messages**” window also displays info about errors and warnings in the model code (syntax errors, warnings, etc).
 
-![DBSolve Optimum illustration](img/figures/manual-06.png)
+![DBSolve 8 illustration](img/figures/manual-06.png)
 
 <a id="comments-window"></a>
 
@@ -60,7 +60,7 @@ The herrarchy of navigation is controlled by the markup elements (see supplement
 
 This window is designed to comment the model code or simulations including model annotation, description of experimental data etc. The text here is not used for calculations.
 
-![DBSolve Optimum illustration](img/figures/manual-07.png)
+![DBSolve 8 illustration](img/figures/manual-07.png)
 
 <a id="creating-a-model-in-dbsolve"></a>
 
@@ -72,7 +72,7 @@ This window is designed to comment the model code or simulations including model
 
 This tab is designed to create and modify a model “manually”, by specifying the number of variables and processes in the model, manually entering the stoichiometry matrix and assigning variables of the model to indicated compartments. This tab facilitates the annotation of the model for creating a valid SBML code.
 
-![DBSolve Optimum illustration](img/figures/manual-08.png)
+![DBSolve 8 illustration](img/figures/manual-08.png)
 
 > Change in order of model variables (**“Change metabolites index”**) can be used to indicate the variable which is explicitly expressed in terms of other variables of the model included in a conservation law (i.e. Pool). Structure of the Pool is determined by stoichiometry matrix. DBSolve identifies all Pools of a model automatically and expresses one of the variables (dependent variable) of each Pool in terms of the others. The column of the Stoichiometry matrix corresponding to the “Dependent” variable should be positioned in the end of the matrix. To re-position the “dependent” variable column to the last place you can use “**Change metabolites index**” button.
 Settings of the “**Model designer**” tab
@@ -97,7 +97,7 @@ The direct method to create a model in DBSolve is via determining a stoichiometr
 - Open DBSolve
 - Select “**New…**” in the “**File**” menu and save the file of the model assigning a name to it. As a result the following information window will appear:
 
-![DBSolve Optimum illustration](img/figures/manual-09.png)
+![DBSolve 8 illustration](img/figures/manual-09.png)
 
 - Indicate the required numbers of variables and reactions in the “**Model designer”** tab, for example,
   - **Number of active metabolites** =4
@@ -105,7 +105,7 @@ The direct method to create a model in DBSolve is via determining a stoichiometr
 - Tick the “**Edit matrix**” box and open “**Edit and View**” window
 - Complete the stoichiometry matrix by entering relevant integer numbers. An empty cell by default corresponds to 0 (no reaction takes place).
 
-![DBSolve Optimum illustration](img/figures/manual-10.png)
+![DBSolve 8 illustration](img/figures/manual-10.png)
 
 Please note that when you click “**Create model**“ all previous changes to the model will be deleted.
 
@@ -114,9 +114,9 @@ Identifiers for the model variables (e.g. A, B, C, D) should be listed in the fi
 - Close “**Edit and View**” window and click “**Create model**” in “**Model designer**” tab. As a result a model is created. Reaction rates of the model are defined in accordance with the mass action law. The initial values for the model variables and parameter values are assigned some random values (positive real numbers).
 - Correctness of the model creation step can be tested by running a simulation in the “**ODE**” tab (to start simulation you should click “**Run**”):
 
-![DBSolve Optimum illustration](img/figures/manual-11.png)
+![DBSolve 8 illustration](img/figures/manual-11.png)
 
-![DBSolve Optimum illustration](img/figures/manual-12.png)
+![DBSolve 8 illustration](img/figures/manual-12.png)
 
 <a id="creation-of-a-model-based-on-the-list-of-reactions"></a>
 
@@ -130,9 +130,9 @@ To import the list of reactions from RCT file you should perform the following s
 - Select “ **Import RCT…**” in the “**File**” menu and then chose RCT file you have previously created
 - Choose a name of the model file and save the model in “**Save as**” window in SLV format. As a result the following information windows appear:
 
-![DBSolve Optimum illustration](img/figures/manual-09.png)
+![DBSolve 8 illustration](img/figures/manual-09.png)
 
-![DBSolve Optimum illustration](img/figures/manual-13.png)
+![DBSolve 8 illustration](img/figures/manual-13.png)
 
 - Click “**Create model**” in “**Model designer**” tab.
 - As a result a model is created. Reaction rates of the model are defined in accordance with the mass action law. The initial values for the model variables and parameter values are assigned some random values (positive real numbers).
@@ -145,7 +145,7 @@ To create a multi-compartment model you should define the number of compartments
 
 **“Compartments” tab of “Set multicompartment structure” window**
 
-![DBSolve Optimum illustration](img/figures/manual-14.png)
+![DBSolve 8 illustration](img/figures/manual-14.png)
 
 “**Compartments**” tab represents a table with its rows corresponding to different compartments. Each row includes information to define a compartment. By default, model has only one compartment (Default). To add a row in the table (and a new compartment in the model, correspondingly) you should click “**Add element**” button. To remove the selected row from the table you should click the “**Remove**” button.
 
@@ -160,7 +160,7 @@ Description of the columns in “**Compartments**” table:
 
 **“Species” tab of “Set multicompartment structure” window**
 
-![DBSolve Optimum illustration](img/figures/manual-15.png)
+![DBSolve 8 illustration](img/figures/manual-15.png)
 
 This tab allows user to assign each variable to one of the model compartments.
 
@@ -192,7 +192,7 @@ This tab is designed to configure and perform simulations corresponding to time 
 
 ### 3.1 Settings of “ODE solver” tab
 
-![DBSolve Optimum illustration](img/figures/manual-16.png)
+![DBSolve 8 illustration](img/figures/manual-16.png)
 
 **Settings**
 
@@ -255,7 +255,7 @@ Let us consider a model encoded in the file Example1.slv and described in [Suppl
 - Click the “**Run**” button
 - Open “[**Edit and View**](#edit-and-view-window)” window
 
-![DBSolve Optimum illustration](img/figures/manual-17.png)
+![DBSolve 8 illustration](img/figures/manual-17.png)
 
 This graph can be saved as a file (use button ![Save graph button](img/figures/manual-18.png) in “**Edit and View**” window).
 
@@ -273,7 +273,7 @@ DBSolve allows saving the results of numerical solution of ODE system as a text 
 
 Choosing these settings allows recording the ODE calculations in the indicated *TXT* file after each start of the simulations (clicking “**Run”** button).
 
-![DBSolve Optimum illustration](img/figures/manual-19.png)
+![DBSolve 8 illustration](img/figures/manual-19.png)
 
 <a id="example-of-local-sensitivity-analysis-of-model-variables"></a>
 
@@ -286,14 +286,14 @@ Choosing these settings allows recording the ODE calculations in the indicated *
   - Number of divisions: *100*
 - Specify *B* in the field “**Y- Variable**” of “**Plot 2D**” section.
 
-![DBSolve Optimum illustration](img/figures/manual-20.png)
+![DBSolve 8 illustration](img/figures/manual-20.png)
 
 - Click the “**Run**” button in the section ”**Sensitivity analysis with respect to**”
 - Open the “**Edit and View**” window
 
 Resulted graph represents time dependence of the local sensitivity coefficient of variable *B* with respect to changes in parameter *k1*.
 
-![DBSolve Optimum illustration](img/figures/manual-21.png)
+![DBSolve 8 illustration](img/figures/manual-21.png)
 
 <a id="usage-of-events-in-ode-solution"></a>
 
@@ -301,7 +301,7 @@ Resulted graph represents time dependence of the local sensitivity coefficient o
 
 Periodic or single perturbation of the ODE system during (numerical) experiment can be described in terms of Events. For example, single or multiple administration of a substance can be modeled in such a way. Combination of several events allows implementation of quite complex programs of external perturbation in the system under consideration.
 
-![DBSolve Optimum illustration](img/figures/manual-22.png)
+![DBSolve 8 illustration](img/figures/manual-22.png)
 
 - Button “**Add event**“ serves to add a new row in the “**Events**“ table
 - Button “**Delete event**“ allows deleting current row from the “**Events**” table
@@ -347,7 +347,7 @@ Click “**Set Events”**
 
 The time-course graph for variable B is presented in the following figure:
 
-![DBSolve Optimum illustration](img/figures/manual-23.png)
+![DBSolve 8 illustration](img/figures/manual-23.png)
 
 <a id="_Toc403148018"></a>
 
@@ -361,7 +361,7 @@ This tab provides functionality for calculating the values of explicit functions
 
 ### 4.1 Settings of Explicit solver
 
-![DBSolve Optimum illustration](img/figures/manual-24.png)
+![DBSolve 8 illustration](img/figures/manual-24.png)
 
 Left boundary of the interval of change of parameter for variation is determined as maximum of two values: value specified in “**Min value”** field of “**Explicit solver**” tab and value of the parameter indicated in “**Initial values**” window. You should correct the value of the parameter in “**Initial values**” window if it is necessary.
 
@@ -402,12 +402,12 @@ Let us consider the model encoded in file Example2.slv and described in [Supplem
   - **Max value** - *3*
   - **Initial step** – *0.01*
 
-![DBSolve Optimum illustration](img/figures/manual-25.png)
+![DBSolve 8 illustration](img/figures/manual-25.png)
 
 - Click “**Run**” button
 - Open “[**Edit and View**](#edit-and-view-window)” window. Simulated dependence of function *v1* on parameter *S* is presented in the following figure
 
-![DBSolve Optimum illustration](img/figures/manual-26.png)
+![DBSolve 8 illustration](img/figures/manual-26.png)
 
 <a id="example-of-simulation-of-explicit-function-and-output-of-the-results-to-the-file"></a>
 
@@ -454,7 +454,7 @@ This tab is intended for to studying the ODE system at steady state. It allows y
 
 ### 5.1 Settings of Implicit solver tab
 
-![DBSolve Optimum illustration](img/figures/manual-27.png)
+![DBSolve 8 illustration](img/figures/manual-27.png)
 
 **Settings**
 
@@ -495,7 +495,7 @@ Formulas underlying calculation of local sensitivity coefficients are presented 
 - Open the “**ODE solver**” tab and click ![Run button](img/figures/manual-29.png)
 - Open “[**Edit and View**](#edit-and-view-window)” window and make sure that variable *A* reaches the steady state (check the values of F\[i\] in the “Last RHS” section in “Messages” window – they should be close to 0).
 
-![DBSolve Optimum illustration](img/figures/manual-30.png)
+![DBSolve 8 illustration](img/figures/manual-30.png)
 
 - Open “**Messages”** window clicking the “**Messages”** button in the “**Main**” window
 - In the “**Messages**” window find the lines with the values of model variables (A, B, C, D) corresponding to the right boundary value of the time interval specified in the “**ODE solver**” tab. These values of the variables represent a point which is close enough to the steady state of the ODE system. These values are shown in the section entitled “Last Points”. Then, select and copy the values:
@@ -538,7 +538,7 @@ Pool[1]=D+C;
 tt=0;
 ```
 
-![DBSolve Optimum illustration](img/figures/manual-31.png)
+![DBSolve 8 illustration](img/figures/manual-31.png)
 
 - To save all changes, click “Save” in “**Initial values**” window
 - Open “**Implicit solver”** tab and specify the following settings:
@@ -555,7 +555,7 @@ tt=0;
 
 As a result you obtain graphical representation of the steady state dependence of variable *A* on parameter *k1*:
 
-![DBSolve Optimum illustration](img/figures/manual-32.png)
+![DBSolve 8 illustration](img/figures/manual-32.png)
 
 <a id="_Toc403148025"></a>
 
@@ -569,7 +569,7 @@ This tab is designed to identify the parameters values that correspond to bifurc
 
 ### 6.1 Settings of Bifurcation tab
 
-![DBSolve Optimum illustration](img/figures/manual-33.png)
+![DBSolve 8 illustration](img/figures/manual-33.png)
 
 - **Bifurcation analysis settings**
   - “**ODE system dimension”** specifies dimension of the system for finding the bifurcation points. The value of the field is determined automatically when the model is created and usually should not be changed.
@@ -630,13 +630,13 @@ This section describes parameters and intervals for their variations. These inte
   - **Variable – X** – *i_icl*
   - **Variable – Y** – *i_ms*
 
-![DBSolve Optimum illustration](img/figures/manual-34.png)
+![DBSolve 8 illustration](img/figures/manual-34.png)
 
 - Click “**Run**” button
 - Open “**Edit and View**” window**.**
-- **The figure below displays the** **calculated bifurcation curve of the “Fold Curve”** **type.** Black squares located on the bifurcation curve indicate cross sections of the bifurcation curve of **“**Fold Curve” type with those of other types.
+- The figure below shows the calculated **Fold Curve**. Black squares mark intersections with other bifurcation curves.
 
-![DBSolve Optimum illustration](img/figures/manual-35.png)
+![DBSolve 8 illustration](img/figures/manual-35.png)
 
 <a id="fitter-tab"></a>
 
@@ -652,7 +652,7 @@ DBSolve uses Hooke-Jeeves algorithm (see [Supplementary](#optimization-algorithm
 
 Additionally, sub-tab “**Parameter scan**“ allows initiation of the **bootstrapping** procedure. Algorithm of the procedure is described in [Supplementary](#bootstrapping-algorithm).
 
-![DBSolve Optimum illustration](img/figures/manual-36.png)
+![DBSolve 8 illustration](img/figures/manual-36.png)
 
 <a id="settings-of-sub-tab-fitter-main"></a>
 
@@ -692,7 +692,7 @@ Below we describe criteria for fitting termination
 
 ### 7.2 Settings of sub- tab Fitter → Advanced options
 
-![DBSolve Optimum illustration](img/figures/manual-37.png)
+![DBSolve 8 illustration](img/figures/manual-37.png)
 
 This tab allows user to specify the type of objective function to calculate the deviations between simulated curves adn experimental data.
 
@@ -716,7 +716,7 @@ Settings of Hooke-Jeeves algorithm
 
 ### 7.3 Set fitted parameters window
 
-![DBSolve Optimum illustration](img/figures/manual-38.png)
+![DBSolve 8 illustration](img/figures/manual-38.png)
 
 If you change set of fitted parameters you should click “**Permutation**” and then “**OK**” buttons to save changes introduced.
 
@@ -745,30 +745,30 @@ Clicking “**Permutation**“ button calculates the number of fitted parameters
 - Open file **Example4.slv** (see **Supplementary**)
 - Open “**Experimental data”** tab and plot the data set for variable *C1*. This data set includes *3* experimentally measured curves (sets of experimentally measured points). More detailed instruction on how to plot experimental data versus model simulations can be found in the “**Experimental data tab**” section.
 
-![DBSolve Optimum illustration](img/figures/manual-39.png)
+![DBSolve 8 illustration](img/figures/manual-39.png)
 
 - Open the “**Fitter → Main**” tab
 - Click “**Set fitted parameter**”
 
-![DBSolve Optimum illustration](img/figures/manual-40.png)
+![DBSolve 8 illustration](img/figures/manual-40.png)
 
 - Check that 4 parameters (kcat, Vd, Km, kabs) are included in the set of fitted parameters, i.e. “1” is specified in the corresponding fields of “ON”. If you have changed the set of fitted parameters, you should click “**Permutation”** and then “**OK”** buttons to save the changes
 - Click “**Set initial steps**“ and check that initial steps for all fitted parameters are not equal to zero.
 - Click “**ОК**“ button to save new settings
 - Click “**Calc F\[0\]**” button. As a result the current discrepancy value is displayed in the “**info panel**” of the “**Main**” window :
 
-![DBSolve Optimum illustration](img/figures/manual-41.png)
+![DBSolve 8 illustration](img/figures/manual-41.png)
 
 - Click “**Fit**“ to start fitting. When fitting is completed, the information window is displayed that indicates the criterion used for fitting termination. “**Info panel**” of “**Main**” window displays the number of fitter iterations, elapsed time and final value of the discrepancy F\[0\].
 
-![DBSolve Optimum illustration](img/figures/manual-42.png)
+![DBSolve 8 illustration](img/figures/manual-42.png)
 
 - Click “**ОК”** button in the information window and open “**Messages**” window**.**
 - Find final values of the fitted parameters at the end of “**Messages**“ window and copy them to clipboard . Then, open the “**Initial values**” window and paste the values of the fitted parameters at the end of the window.
 - Click **“Save”** in the **“Initial values”** window.
 - Open **“Experimental data”** tab and plot the data for variable *С1*:
 
-![DBSolve Optimum illustration](img/figures/manual-43.png)
+![DBSolve 8 illustration](img/figures/manual-43.png)
 
 This figure demonstrates that after the fitting procedure the model simulated curves describe experimental data much better than before fitting (compare with the previous graph). The same conclusion can be done based on the comparison of F\[0\] values before and after the fitting: *0.399* vs *0.020*.
 
@@ -776,7 +776,7 @@ This figure demonstrates that after the fitting procedure the model simulated cu
 
 ### 7.5 Settings of Fitter → Parameter scan tab
 
-![DBSolve Optimum illustration](img/figures/manual-44.png)
+![DBSolve 8 illustration](img/figures/manual-44.png)
 
 - Section “**Input”** allows choosing between different ways of generating parameter values for simulations
   - **“Exact”** is consecutive uniform scanning of parameter intervals specified in “**Scan parameters**” table. The step of parameter scanning is indicated in “**Scan parameters**” table.
@@ -804,7 +804,7 @@ In framework of “**Fitter”** method output file includes both functions/vari
 
 ### 7.6 Table Parameters for scan
 
-![DBSolve Optimum illustration](img/figures/manual-45.png)
+![DBSolve 8 illustration](img/figures/manual-45.png)
 
 If you change set of fitted parameters you should click “**Permutation**” and then “**OK**” buttons to save changes introduced.
 
@@ -830,18 +830,18 @@ Fields of “**Parameters”** table:
 - Download the model **Example4.slv**
 - Open “**Fitter → Parameter scan**” tab
 
-![DBSolve Optimum illustration](img/figures/manual-46.png)
+![DBSolve 8 illustration](img/figures/manual-46.png)
 
 - Specify the following settings: **Input** = Exact, **Method** = ODE.
 - Tick the “**Last point only**” field
 - Click “**Scan parameters…**“ and choose parameter “*Dose*” for scan:
 
-![DBSolve Optimum illustration](img/figures/manual-47.png)
+![DBSolve 8 illustration](img/figures/manual-47.png)
 
 - Click “**ОК**“ and open the “**Options → Report**” tab.
 - Tick the fields indicating *С0* and *С1* variables for output:
 
-![DBSolve Optimum illustration](img/figures/manual-48.png)
+![DBSolve 8 illustration](img/figures/manual-48.png)
 
 - Open the “**Fitter → Parameter scan**” tab and click **“Run**“
 - Indicate a file name and a folder for output file when requested
@@ -903,7 +903,7 @@ As shown above only the last points (corresponding to time equal to the value in
 
 ## 8 Experimental data tab
 
-![DBSolve Optimum illustration](img/figures/manual-49.png)
+![DBSolve 8 illustration](img/figures/manual-49.png)
 
 “**Experimental data**“ tab includes the tools for operating the sets of experimental data. Indeed, the experimental data can be downloaded, edited and saved as DAT file (internal DBSolve format of files with experimental data). You can also plot experimental data (dots) together with the model generated curves corresponding to these experimental data. Maximal number of experimental sets you can download in the “**Experimental data**“ tab (and, correspondently, save within a single DAT file) equals to 52.
 
@@ -947,13 +947,13 @@ In order to assign the set of experimental data to a particular function/variabl
 
 To plot a graph of experimental data you should click “**Plot**” button which opens the ”**Enter Column number to plot**” window. This window allows you to specify or select one (“**Single plot**” tab) or several (“**Multi Plot**” tab) experimental datasets for plotting:
 
-![DBSolve Optimum illustration](img/figures/manual-50.png)
+![DBSolve 8 illustration](img/figures/manual-50.png)
 
-![DBSolve Optimum illustration](img/figures/manual-51.png)
+![DBSolve 8 illustration](img/figures/manual-51.png)
 
 In both cases clicking “**OK**” button results in plotting the indicated sets of experimental data and their corresponding model generated curves:
 
-![DBSolve Optimum illustration](img/figures/manual-52.png)
+![DBSolve 8 illustration](img/figures/manual-52.png)
 
 <a id="options-tab"></a>
 
@@ -965,7 +965,7 @@ In both cases clicking “**OK**” button results in plotting the indicated set
 
 This tab allows users to specify parameter values for generating several consecutive simulations. To simulate a family of curves, you should tick the “**Plot family of curves**” field, set the parameter which value should vary from curve to curve and click the “**Run**” button in one of the following tabs: “**ODE solver**”, “**Explicit solver**” or “**Implicit** **solver**”. As a result you will obtain a family of curves.
 
-![DBSolve Optimum illustration](img/figures/manual-53.png)
+![DBSolve 8 illustration](img/figures/manual-53.png)
 
 Settings of “**Multiplot**” tab:
 
@@ -984,7 +984,7 @@ Settings of “**Multiplot**” tab:
 
 This tab allows you to control the output of simulations to a text file and specify a number of other auxiliary settings. If you indicate the variable identifiers in the “**Variables for output**” table and tick corresponding “**Plot**” fields, this will result in plotting of the variables. For simulations executed in the framework of “**Parameter scan**” technique (see description above) all variables specified in the “**Variables for output**” table are included in the output file specified in **“Parameter scan”** tab.
 
-![DBSolve Optimum illustration](img/figures/manual-54.png)
+![DBSolve 8 illustration](img/figures/manual-54.png)
 
 Settings of “**Report**” tab:
 
@@ -1005,7 +1005,7 @@ If the file with the same name already exists in the folder it will be overwritt
 
 > Clicking “**Show variables**” button creates the table where current values of all variables are displayed:
 >
-![DBSolve Optimum illustration](img/figures/manual-55.png)
+![DBSolve 8 illustration](img/figures/manual-55.png)
 
 <a id="settings-of-dbsolve-tools-preferences"></a>
 
@@ -1019,7 +1019,7 @@ If the file with the same name already exists in the folder it will be overwritt
 - ”**Default font**” field specifies the type and size of the default font.
 - ”**Fixed width font**” field specifies the type and size of the current font.
 
-![DBSolve Optimum illustration](img/figures/manual-56.png)
+![DBSolve 8 illustration](img/figures/manual-56.png)
 
 <a id="supplementary-1.-examples-of-models-considered-in-the-practical-guide"></a>
 
@@ -1097,7 +1097,7 @@ k4=1.541431e+00;//V_out
 Pool[1]=D+C;
 ```
 
-![DBSolve Optimum illustration](img/figures/manual-57.png)
+![DBSolve 8 illustration](img/figures/manual-57.png)
 
 <a id="example2.slv"></a>
 
@@ -1148,7 +1148,7 @@ Pool[1]=P+S;
 
 ### Example3.slv
 
-The model encoded in the file describes glyoxilate bypass of the Krebs cycle of Micobacterium Tuberculosis. Glyoxilate pathway (glyoxylate bypass) includes the processes catalyzed be the following enzymes: isocitrate lyase (ICL) and malate synthase (MS). This model has bifurcation points and, consequently, is designed to exemplify simulations in the framework of “**Bifurcation**” tab.
+The model encoded in the file describes the glyoxylate bypass of the Krebs cycle in *Mycobacterium tuberculosis*. The glyoxylate pathway includes the reactions catalyzed by the following enzymes: isocitrate lyase (ICL) and malate synthase (MS). This model has bifurcation points and, consequently, is designed to exemplify simulations in the framework of “**Bifurcation**” tab.
 
 **Scheme of the model:**
 
@@ -1273,13 +1273,13 @@ The model encoded in the file describes a one-compartment pharmacokinetic model 
 
 Compartments of the model are set in the following manner:
 
-![DBSolve Optimum illustration](img/figures/manual-59.png)
+![DBSolve 8 illustration](img/figures/manual-59.png)
 
-![DBSolve Optimum illustration](img/figures/manual-60.png)
+![DBSolve 8 illustration](img/figures/manual-60.png)
 
 The event describing periodic changes in the variable *С0* is defined in the following way:
 
-![DBSolve Optimum illustration](img/figures/manual-61.png)
+![DBSolve 8 illustration](img/figures/manual-61.png)
 
 **RHS**
 
@@ -1375,7 +1375,7 @@ When simulation starts, the code of “**Initial value**” window is primarily 
 - “**Differential equations**” is the section describing right hand sides of differential equations in terms of the rate laws
 - “**Explicit functions**” is the section describing the expressions for explicit functions
 
-![DBSolve Optimum illustration](img/figures/manual-62.png)
+![DBSolve 8 illustration](img/figures/manual-62.png)
 
 **Automatically created elements of “Initial value” syntax markup**
 
@@ -1389,17 +1389,17 @@ When simulation starts, the code of “**Initial value**” window is primarily 
 - “**Parameters for fitting**” is the section for indicating current values for fitted parameters
 - “**Pools initial**” is the section for initializing the Pool values
 
-![DBSolve Optimum illustration](img/figures/manual-63.png)
+![DBSolve 8 illustration](img/figures/manual-63.png)
 
 <a id="supplementary-3.-algorithms-and-equations-used-in-dbsolve-optimum"></a>
 
-## Supplementary 3. Algorithms and equations used in DBSolve Optimum
+## Supplementary 3. Algorithms and equations used in DBSolve 8
 
 <a id="algorithm-for-ode-system-numerical-solution"></a>
 
 ### Algorithm for ODE system numerical solution
 
-To solve ODE system numerically the DBSolve Optimum uses LSODE (Livermore Solver for Ordinary Differential Equations) algorithm with adaptive step of integration [\[2\]](#supplementary-4.-other-information).
+To solve ODE system numerically DBSolve 8 uses LSODE (Livermore Solver for Ordinary Differential Equations) algorithm with adaptive step of integration [\[2\]](#supplementary-4.-other-information).
 
 <a id="local-control-coefficients"></a>
 
@@ -1460,13 +1460,13 @@ An modified version of optimization algorithm of Hooke-Jeeves \[3\] is implement
 
 ### Description of possible types of Objective Function
 
-For fitting the experimental data with different types of measurement errors the DBSolve Optimum allows user to choose the type of the objective function (F\[0\]). F\[0\] consists of partial discrepancies calculated individually for each set of experimental data. The set of experimental data is represented either by a set of points measured in a single experiment or by an experimentally measured curve.
+For fitting the experimental data with different types of measurement errors DBSolve 8 allows the user to choose the type of the objective function (F\[0\]). F\[0\] consists of partial discrepancies calculated individually for each set of experimental data. The set of experimental data is represented either by a set of points measured in a single experiment or by an experimentally measured curve.
 
 **Partial discrepancy of j-th set of experimental data**
 
 Partial discrepancy is calculated on the basis of the following values: $${\hat{y}}_{ij}$$ (experimentally measured values of variable/function “*y*“ specified in j-th column of the table in “**Experimental Data**” tab), $$y_{ij}$$ (calculated values of variable/function “*y*“ corresponding to those specified in j-th column of the table of “**Experimental Data**” tab), $$weight_{ij}$$ (weight of each experimentally measured point included in j-th column of the table of “**Experimental Data**” tab). Here, “*i”* is the index of the point in j-th experimental set, “*j”* is the index of the experimental set.
 
-DBSolve Optimum offers a choice of 4 different types of expressions for calculating partial discrepancy. Each particular type of the discrepancy can be chosen on the basis of settings in **Fitter → Advanced options → Objective function** section in the way indicated below:
+DBSolve 8 offers a choice of 4 different types of expressions for calculating partial discrepancy. Each particular type of the discrepancy can be chosen on the basis of settings in **Fitter → Advanced options → Objective function** section in the way indicated below:
 
 1.  Absolute = *ON*, Square = *ON*. → $$OFV_{j} = \sum_{i}^{}{\left( {\hat{y}}_{ij} - y_{ij} \right)^{2} \bullet weight_{ij}}$$
 2.  Absolute = *OFF*, Square = *ON*. → $$OFV_{j} = \sum_{i}^{}{\left( \frac{ {\hat{y}}_{ij} - y_{ij}}{ {\hat{y}}_{ij}} \right)^{2} \bullet weight_{ij}}$$
@@ -1542,7 +1542,7 @@ As a result of using the algorithm you can obtain a set of objective function va
 
 **Bifurcation** is a qualitative change in the structure of phase space of ODE system resulted from changes in some parameter.
 
-**Fold bifurcation** is the bifurcation the consists in merging of two steady states (stable and unstable) of an ODE system into a single one followed by its disappearance.
+**Fold bifurcation** is the bifurcation that consists in merging of two steady states (stable and unstable) of an ODE system into a single one followed by its disappearance.
 
 **Hopf bifurcation** is the bifurcation when a stable steady state of the ODE system loses its stability and a stable “limit cycle” appears nearby.
 

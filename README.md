@@ -2,7 +2,7 @@
 
 This repository is intended for creating and storing DBSolve documentation, as well as tests and benchmarks for model conversion and simulation.
 
-DBSolve Optimum is software for building, analyzing, and simulating kinetic models of biological systems. It is used in systems biology and quantitative systems pharmacology (QSP), including model calibration and visualization of simulation results.
+DBSolve 8 is software for building, analyzing, and simulating kinetic models of biological systems. It is used in systems biology and quantitative systems pharmacology (QSP), including model calibration and visualization of simulation results.
 
 ## Repository structure
 
