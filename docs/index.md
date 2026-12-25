@@ -9,6 +9,6 @@ DBSolve is Windows software for building, analyzing, and simulating kinetic mode
 
 ## Documentation and downloads
 
-- [Read the English practical guide for DBSolve Optimum r.33](DBSolve_33_manual_EN_draft.html)
+- [Read the English practical guide for DBSolve Optimum r.33](DBSolve_33_manual_EN.html)
 - [Практическое руководство по DBSolve Optimum r.33 на русском языке](DBSolve_33_manual_RU.html)
 - [Download DBSolve Optimum from SourceForge](https://sourceforge.net/projects/dbsolve/)

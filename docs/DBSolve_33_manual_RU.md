@@ -609,9 +609,9 @@ tt=0;
   - **Min value** – *0*
   - **Max value** – *95*
   - **Method tolerance** – *1E-07*
-  - **Initial step** –*0*
+  - **Initial step** – *0.01*
   - **Parameter for continuation 1**
-    - **Parameter ID** – *i_isl*
+    - **Parameter ID** – *i_icl*
     - **Min** - *0*
     - **Max** – *100*
   - **Parameter for continuation 2**
@@ -619,7 +619,7 @@ tt=0;
     - **Min** - *0*
     - **Max** – *100*
   - Вид кривой – *Fold Curve*
-  - **Variable – X** – *i_isl*
+  - **Variable – X** – *i_icl*
   - **Variable – Y** – *i_ms*
 
 ![Иллюстрация к руководству DBSolve Optimum](img/figures/manual-34.png)

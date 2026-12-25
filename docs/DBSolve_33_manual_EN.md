@@ -617,9 +617,9 @@ This section describes parameters and intervals for their variations. These inte
   - **Min value** – *0*
   - **Max value** – *95*
   - **Method tolerance** – *1E-07*
-  - **Initial step** –*0*
+  - **Initial step** – *0.01*
   - **Parameter for continuation 1**
-    - **Parameter ID** – *i_isl*
+    - **Parameter ID** – *i_icl*
     - **Min** - *0*
     - **Max** – *100*
   - **Parameter for continuation 2**
@@ -627,7 +627,7 @@ This section describes parameters and intervals for their variations. These inte
     - **Min** - *0*
     - **Max** – *100*
   - Choose “*Fold Curve”* from the drop-down list of bifurcation analysis types:
-  - **Variable – X** – *i_isl*
+  - **Variable – X** – *i_icl*
   - **Variable – Y** – *i_ms*
 
 ![DBSolve Optimum illustration](img/figures/manual-34.png)
