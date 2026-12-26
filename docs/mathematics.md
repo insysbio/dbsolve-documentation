@@ -8,6 +8,30 @@ lang: en
 
 Use these expressions in model code such as **Initial values** and **RHS**. Use a decimal point and scientific notation such as `1e-6`. End assignments with a semicolon.
 
+## Model variables and solver symbols
+
+| Name | Meaning |
+| --- | --- |
+| `X[0]`, `t` | Current simulation time in an ODE calculation. Use the Latin letter X in `X[0]`. |
+| `X[1]`, `X[2]`, ... | ODE state variables in solver order. Models generated from a reaction network can also refer to states by their compound names. |
+| `F[1]`, `F[2]`, ... | ODE right-hand sides. In RHS, assign `F[i]` the derivative of `X[i]` with respect to time. |
+| `F[0]` | User-defined residual or objective value. The genetic algorithm fitter reads this value. |
+| `V[1]`, `V[2]`, ... | Reaction rates in models that use numbered rates. Define each rate before using it in an equation. |
+| `Pool[1]`, `Pool[2]`, ... | Conserved pool totals in models that use conservation relations. Set their initial values in **Initial values**. |
+| `realTime` | Elapsed computation time measured by DBSolve. |
+| `nleq[1]` through `nleq[10]` and `nlineq[1]` through `nlineq[10]` | Equality and inequality constraints for genetic algorithm fitting. The fitter checks equality against a tolerance and expects inequality values to be nonnegative. |
+
+For a one-state model, set the initial value with `X[1] = 1;` in **Initial values** and use `F[1] = -k * X[1];` in **RHS**, with `k` defined in **Initial values**.
+
+During fitting, DBSolve can populate `fitterIteration` with the number of objective-function calls. This symbol is created during fitting output and may be unavailable before the first update. In scan and fitting reports, `scanIteration` is the scan index, and the reported `fitterIteration` counts fitting iterations.
+
+## Reserved names
+
+- Use names such as `k1` or `initial_rate` for your own variables. Start with a letter, then use letters, digits or underscores.
+- Reserve `t`, `realTime`, and the solver's indexed names shown above for their intended roles. `Boris[1]` is also registered internally.
+- You cannot use the exact name of a built-in function as a variable name. For example, `sin = 2;` and `max2 = 2;` are invalid assignments. Names such as `sin_value` and `maxn_result` are valid. Control-flow keywords recognized by the lexer include `if`, `else`, `do`, `for`, `goto`, `return`, `switch` and `while`.
+- `F` and `V` **can be used as scalar variable names**. `F` is a separate identifier from `F[0]` or `V[1]`.
+
 ## Operators
 
 | Syntax | Meaning |
