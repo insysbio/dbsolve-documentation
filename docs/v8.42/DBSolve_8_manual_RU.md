@@ -2,14 +2,14 @@
 title: Практическое руководство DBSolve 8
 layout: default
 lang: ru
-permalink: /DBSolve_33_manual_RU.html
+permalink: /v8.42/DBSolve_8_manual_RU.html
 ---
 
 # Практическое руководство DBSolve 8
 
 InSysBio
 
-DBSolve 8.42.6
+DBSolve 8.42
 
 2026
 

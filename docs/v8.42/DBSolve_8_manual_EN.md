@@ -1,14 +1,14 @@
 ---
 title: DBSolve 8 Practical Guide
 layout: default
-permalink: /DBSolve_33_manual_EN_draft.html
+permalink: /v8.42/DBSolve_8_manual_EN.html
 ---
 
 # DBSolve 8 Practical Guide
 
 InSysBio
 
-DBSolve 8.42.6
+DBSolve 8.42
 
 2026
 
